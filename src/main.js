@@ -1069,23 +1069,26 @@ function renderLive() {
       metas.forEach(m => { m.textContent = '最新：' + (j.items[0].icon || '') + ' ' + j.items[0].meal + ' ' + j.items[0].date.slice(5) + ' 已送达'; });
       const todayStr = new Date().toISOString().slice(0, 10);
       const todayItems = j.items.filter(it => it.date === todayStr);
-      const pastItems = j.items.filter(it => it.date !== todayStr);
+      // 2026-12-02 老板令：净系今日 + 三餐各一行（三语收埋一餐入面），唔好成碌咁长
       const showItems = todayItems.length ? todayItems : j.items.slice(0, 3);
-      const html = showItems.map((it, i) => {
-        const d = new Date(it.date + 'T00:00:00');
-        const wd = isNaN(d) ? '' : '（周' + WD[d.getDay()] + '）';
-        const audio = it.audio
-          ? '<div style="margin:12px 0 2px;background:rgba(184,145,47,.08);border-radius:10px;padding:8px 12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap"><button class="mp-handoff" data-mp-date="' + it.date + '" data-mp-meal="' + it.meal + '" style="font-size:13px;padding:5px 14px;border-radius:8px;border:1px solid rgba(212,175,55,.45);background:none;color:#c8a445;cursor:pointer">🎧 听呢段（右下角随身听）</button><span style="font-size:12px;color:var(--text-3)">文字照睇，声交畀随身听</span><div class="vrate" data-rate-id="bc-' + it.date + '-' + it.meal + '" style="margin-top:2px"></div></div>'
-          : '';
-        return '<details class="bc-item"><summary><span>' + (it.icon || '📻') + ' ' + it.meal + ' · ' + it.date.slice(5) + wd + '</span><span class="bc-arrow">▾ 点击展开</span></summary><div class="bc-body">' + audio + it.html + '</div></details>';
+      const MEAL_ORDER = ['晨报', '午报', '晚餐', '晚报', '特别播报'];
+      const groups = {};
+      showItems.forEach(it => { const b = it.meal.split('·')[0]; (groups[b] = groups[b] || []).push(it); });
+      const d0 = new Date(todayStr + 'T00:00:00');
+      const wd = isNaN(d0) ? '' : '（周' + WD[d0.getDay()] + '）';
+      const html = Object.keys(groups).sort((a, b) => MEAL_ORDER.indexOf(a) - MEAL_ORDER.indexOf(b)).map(base => {
+        const items = groups[base];
+        const inner = items.map(it => {
+          const lang = it.meal.includes('·') ? it.meal.split('·')[1] : it.meal;
+          const audio = it.audio
+            ? '<div style="margin:10px 0 2px;background:rgba(184,145,47,.08);border-radius:10px;padding:8px 12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap"><button class="mp-handoff" data-mp-date="' + it.date + '" data-mp-meal="' + it.meal + '" style="font-size:13px;padding:5px 14px;border-radius:8px;border:1px solid rgba(212,175,55,.45);background:none;color:#c8a445;cursor:pointer">🎧 听呢段（右下角随身听）</button><div class="vrate" data-rate-id="bc-' + it.date + '-' + it.meal + '" style="margin-top:2px"></div></div>'
+            : '';
+          return '<details class="bc-item" style="margin:4px 0"><summary><span>' + (it.icon || '📻') + ' ' + lang + '</span><span class="bc-arrow">▾</span></summary><div class="bc-body">' + audio + it.html + '</div></details>';
+        }).join('');
+        return '<details class="bc-item"><summary><span>' + (items[0].icon || '📻') + ' ' + base + ' · ' + todayStr.slice(5) + wd + '</span><span class="bc-arrow">▾ 点击展开</span></summary><div class="bc-body">' + inner + '</div></details>';
       }).join('');
-      // 往日存档折叠收埋（老板 2026-11-24：唔好今日昨日堆埋一齊）
-      const pastHtml = pastItems.length && todayItems.length
-        ? '<details class="bc-item" style="opacity:.75"><summary><span>🗂 往日存档（' + pastItems.length + ' 期）</span><span class="bc-arrow">▾ 点击展开</span></summary><div class="bc-body">'
-          + pastItems.map(it => '<div style="margin:6px 0;font-size:13.5px">· ' + (it.icon || '📻') + ' ' + it.meal + ' · ' + it.date.slice(5) + '</div>').join('')
-          + '</div></details>' : '';
       boxes.forEach(box => {
-        box.innerHTML = __stripDanger(html + pastHtml);
+        box.innerHTML = __stripDanger(html);
         // 展开限高：正文太长就夹短，想读全文先揿掣（老板 11-21：唔好成屏长文）
         box.querySelectorAll('.bc-body').forEach(bd => {
           if (bd.scrollHeight > 240) {
