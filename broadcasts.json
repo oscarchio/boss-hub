@@ -67,14 +67,26 @@
    "meal": "晚餐·粤语",
    "icon": "🌅",
    "html": "<h2>晚餐 · 粤语足本（5 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 生成，质检 18.55%（large-v3 官尺）</p>",
-   "audio": "assets/audio/bc-2026-12-02-晚餐-粤-full.mp3"
+   "audio": "assets/audio/bc-2026-12-02-晚餐-粤-full.mp3",
+   "qa": {
+    "cer": 14.35,
+    "verdict": "PASS",
+    "threshold": 15.0,
+    "from": "qa-2026-12-02-晚餐-yue.json"
+   }
   },
   {
    "date": "2026-12-02",
    "meal": "晚餐·English",
    "icon": "🌐",
    "html": "<h2>晚餐 · English足本（21 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 自家引擎生成（克隆 Andrew 声），质检 WER 8.19%</p>",
-   "audio": "assets/audio/bc-2026-12-02-晚餐-en-full.mp3"
+   "audio": "assets/audio/bc-2026-12-02-晚餐-en-full.mp3",
+   "qa": {
+    "cer": 8.19,
+    "verdict": "PASS",
+    "threshold": 15.0,
+    "from": "qa-2026-12-02-晚餐-en.json"
+   }
   },
   {
    "date": "2026-12-02",
