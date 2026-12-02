@@ -1,10 +1,10 @@
 {
- "audio": "bc-2026-12-02-晚报.mp3",
- "cer_percent": 7.56,
+ "audio": "bc-2026-12-02-午报.mp3",
+ "cer_percent": 6.69,
  "threshold": 10.0,
  "verdict": "PASS",
- "ref_chars": 6576,
- "hyp_chars": 6536,
+ "ref_chars": 6116,
+ "hyp_chars": 6091,
  "model": "small",
  "lang": "zh"
 }
