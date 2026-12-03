@@ -1067,7 +1067,8 @@ function renderLive() {
         return;
       }
       metas.forEach(m => { m.textContent = '最新：' + (j.items[0].icon || '') + ' ' + j.items[0].meal + ' ' + j.items[0].date.slice(5) + ' 已送达'; });
-      const todayStr = new Date().toISOString().slice(0, 10);
+      const _d = new Date();
+      const todayStr = _d.getFullYear() + '-' + String(_d.getMonth() + 1).padStart(2, '0') + '-' + String(_d.getDate()).padStart(2, '0'); // 2026-12-04 修：原来用 toISOString（UTC），澳门早上 8 点前会算成昨天
       const todayItems = j.items.filter(it => it.date === todayStr);
       // 2026-12-02 老板令：净系今日 + 三餐各一行（三语收埋一餐入面），唔好成碌咁长
       const showItems = todayItems.length ? todayItems : j.items.slice(0, 3);
