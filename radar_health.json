@@ -1,151 +1,151 @@
 {
  "IT之家": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "Solidot": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "量子位": {
   "streak": 0,
-  "ok_total": 70,
+  "ok_total": 71,
   "fail_total": 1,
   "last_error": ""
  },
  "36氪": {
   "streak": 0,
-  "ok_total": 66,
+  "ok_total": 67,
   "fail_total": 3,
   "last_error": ""
  },
  "少数派": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "Hugging Face": {
   "streak": 0,
-  "ok_total": 70,
+  "ok_total": 71,
   "fail_total": 1,
   "last_error": ""
  },
  "arXiv语音论文": {
-  "streak": 1,
+  "streak": 2,
   "ok_total": 33,
-  "fail_total": 4,
+  "fail_total": 5,
   "last_error": "空结果"
  },
  "FT中文网": {
   "streak": 0,
-  "ok_total": 69,
+  "ok_total": 70,
   "fail_total": 2,
   "last_error": ""
  },
  "BBC 中文": {
   "streak": 0,
-  "ok_total": 70,
+  "ok_total": 71,
   "fail_total": 1,
   "last_error": ""
  },
  "RTHK 國際": {
   "streak": 0,
-  "ok_total": 70,
+  "ok_total": 71,
   "fail_total": 1,
   "last_error": ""
  },
  "澳門政府新聞": {
   "streak": 0,
-  "ok_total": 70,
+  "ok_total": 71,
   "fail_total": 1,
   "last_error": ""
  },
  "澳門日報": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "澳廣視TDM": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "聚合·澳門": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "RTHK 本地": {
   "streak": 0,
-  "ok_total": 68,
+  "ok_total": 69,
   "fail_total": 3,
   "last_error": ""
  },
  "TVB新聞": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "明報": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "聚合·香港": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "聚合·珠海": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "聚合·横琴": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "聚合·广州": {
   "streak": 0,
-  "ok_total": 70,
+  "ok_total": 71,
   "fail_total": 1,
   "last_error": ""
  },
  "聚合·大湾区": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "行业·AI语音": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "行业·AI歌手": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
  "行业·对手动向": {
   "streak": 0,
-  "ok_total": 71,
+  "ok_total": 72,
   "fail_total": 0,
   "last_error": ""
  },
@@ -271,7 +271,7 @@
  },
  "行业·视频翻译配音": {
   "streak": 0,
-  "ok_total": 62,
+  "ok_total": 63,
   "fail_total": 0,
   "last_error": ""
  },
@@ -379,7 +379,7 @@
  },
  "香港政府新聞": {
   "streak": 0,
-  "ok_total": 8,
+  "ok_total": 9,
   "fail_total": 0,
   "last_error": ""
  }
