@@ -39,6 +39,13 @@
   },
   {
    "date": "2026-12-05",
+   "meal": "晚餐·粤语",
+   "icon": "🌅",
+   "html": "<h2>晚餐 · 粤语足本（23 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 生成，质检 9.57%（large-v3 官尺）</p>",
+   "audio": "assets/audio/bc-2026-12-05-晚餐-粤-full.mp3"
+  },
+  {
+   "date": "2026-12-05",
    "meal": "晚餐·English",
    "icon": "🌐",
    "html": "<h2>晚餐 · English足本（17 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 自家引擎生成（克隆 Andrew 声），质检 WER 9.57%</p>",
@@ -53,9 +60,16 @@
   },
   {
    "date": "2026-12-05",
+   "meal": "晚报·粤语",
+   "icon": "🌅",
+   "html": "<h2>晚报 · 粤语足本（24 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 生成，质检 8.56%（large-v3 官尺）</p>",
+   "audio": "assets/audio/bc-2026-12-05-晚报-粤-full.mp3"
+  },
+  {
+   "date": "2026-12-05",
    "meal": "晚报·English",
    "icon": "🌐",
-   "html": "<h2>晚报 · English足本（17 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 自家引擎生成（克隆 Andrew 声），质检 WER 8.56%</p>",
+   "html": "<h2>晚报 · English足本（17 分）</h2>\n<p>同普通话版同一截稿、同一内容。DeepSeek 翻译 + edge-tts</p>",
    "audio": "assets/audio/bc-2026-12-05-晚报-en-full.mp3"
   },
   {
