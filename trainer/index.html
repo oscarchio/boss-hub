@@ -158,6 +158,12 @@
         </div>
       </div>
     </div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <h2 class="text-lg font-bold text-slate-900">情境判斷練習（6 題・練習用）</h2>
+      <p class="text-sm text-slate-600 mt-1 mb-3">每題為執勤情境，先自己想，再按「顯示建議回應」對照。此為練習情境，<strong>不是官方真題</strong>。</p>
+      <div id="sjt-list" class="space-y-3"></div>
+    </div>
   </section>
 
   <!-- TAB 3: ENGLISH DICTATION -->
@@ -199,6 +205,12 @@
         <h3 class="text-sm font-bold text-slate-900 mb-2">保安部隊高頻易錯單字（點擊可發音）</h3>
         <div id="vocab-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
       </div>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <h2 class="text-lg font-bold text-slate-900">詞彙讀默（20 個・可朗讀例句）</h2>
+      <p class="text-sm text-slate-600 mt-1 mb-3">先按「朗讀例句」聽一次，再自己默寫；下方可核對中文意思。</p>
+      <div id="vocab-readlist" class="space-y-2"></div>
     </div>
   </section>
 
@@ -955,6 +967,59 @@
       dataWarning = '題庫載入失敗：' + e.message + '（請確認 questions.json 與 index.html 同目錄）';
     }
   }
+  let EXTRAS = { writing: [], sjt: [], vocab: [] };
+  async function loadExtras() {
+    try {
+      const r = await fetch('extras.json', { cache: 'no-cache' });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      EXTRAS = await r.json();
+      (EXTRAS.writing || []).forEach((w, i) => {
+        ESSAYS.push({
+          id: w.id || ('w' + i),
+          meta: (w.exam || '') + ' · ' + (w.type || '作文'),
+          prompt: (w.title ? w.title + '｜' : '') + (w.prompt || ''),
+          scaffold: '大綱：' + (w.outline || []).join(' → '),
+          sample: '【評分重點】' + (w.marking || '（未提供）')
+        });
+      });
+    } catch (e) {
+      console.error('extras.json 載入失敗', e);
+    }
+  }
+  function renderExtras() {
+    const sjtBox = document.getElementById('sjt-list');
+    if (sjtBox) {
+      sjtBox.innerHTML = (EXTRAS.sjt || []).map((s, i) => `
+        <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+          <div class="text-xs font-bold text-sky-800 mb-1">${s.topic || '情境'} · ${s.id || ('SJT' + (i + 1))}</div>
+          <div class="text-sm text-slate-900 leading-relaxed">${s.scenario || ''}</div>
+          <button type="button" data-sjt="${i}" class="mt-2 text-xs font-bold px-3 py-1.5 rounded-lg border border-sky-700 text-sky-800 hover:bg-sky-50 cursor-pointer">顯示建議回應</button>
+          <div id="sjt-ans-${i}" class="hidden mt-2 p-3 rounded-lg bg-white border border-emerald-200 text-sm leading-relaxed">
+            <div class="font-bold text-emerald-800 mb-1">建議回應</div>
+            <div>${s.best_response || ''}</div>
+            <div class="mt-2 text-xs text-slate-600"><strong>原因：</strong>${s.reason || ''}</div>
+          </div>
+        </div>`).join('');
+      sjtBox.querySelectorAll('button[data-sjt]').forEach(b => b.addEventListener('click', () => {
+        const box = document.getElementById('sjt-ans-' + b.dataset.sjt);
+        if (box) box.classList.toggle('hidden');
+      }));
+    }
+    const vBox = document.getElementById('vocab-readlist');
+    if (vBox) {
+      vBox.innerHTML = (EXTRAS.vocab || []).map((v, i) => `
+        <div class="p-3 rounded-xl border border-slate-200 bg-slate-50 flex flex-wrap items-center gap-x-3 gap-y-1">
+          <span class="text-sm font-bold text-slate-900">${v.word || ''}</span>
+          <span class="text-xs text-slate-600">${v.meaning || ''}</span>
+          <span class="text-xs text-slate-500 italic">${v.example || ''}</span>
+          <button type="button" data-vocab="${i}" class="ml-auto text-xs font-bold px-2.5 py-1 rounded-lg border border-slate-300 text-slate-700 hover:bg-white cursor-pointer">朗讀例句</button>
+        </div>`).join('');
+      vBox.querySelectorAll('button[data-vocab]').forEach(b => b.addEventListener('click', () => {
+        const v = (EXTRAS.vocab || [])[Number(b.dataset.vocab)];
+        if (v && v.example) speakText(v.example, 0.9);
+      }));
+    }
+  }
   async function loadSources() {
     try {
       const r = await fetch('sources.json', { cache: 'no-cache' });
@@ -993,6 +1058,7 @@
   // INIT
   async function boot() {
     await loadQuestions();
+    await loadExtras();
     await loadSources();
     if (dataWarning) {
       const w = document.getElementById('data-warning');
@@ -1003,6 +1069,7 @@
     renderWriting();
     renderDictation();
     renderFitness();
+    renderExtras();
     updateTimerDisplay();
     updateGlobalProgress();
   }

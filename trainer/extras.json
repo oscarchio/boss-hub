@@ -1,0 +1,427 @@
+{
+  "writing": [
+    {
+      "id": "WR001",
+      "exam": "保安部隊第36屆（上屆範圍參考）",
+      "type": "議論文",
+      "title": "科技發展能否取代人與人之間的溝通？",
+      "prompt": "請以「科技發展能否取代人與人之間的溝通？」為題，撰寫一篇議論文。建議字數：400至600字。",
+      "outline": [
+        "引言：說明科技提升效率，但人際溝通仍涉及情感、信任與理解。",
+        "論點一：科技有助跨地域聯繫、資訊傳遞及應急協作。",
+        "論點二：過度依賴科技可能造成誤解、孤立及資訊判斷失準。",
+        "論點三：公共服務與紀律部隊工作需要面對面理解市民需要。",
+        "結論：科技應輔助而非取代有責任感的人際溝通。"
+      ],
+      "marking": [
+        "中心論點清晰",
+        "至少兩個具體例子",
+        "正反分析完整",
+        "段落銜接自然",
+        "語句準確及字數達標"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR002",
+      "exam": "保安部隊第36屆（上屆範圍參考）",
+      "type": "議論文",
+      "title": "守法精神與社會秩序",
+      "prompt": "有人認為社會秩序主要依靠執法部門維持，也有人認為市民自律更為重要。試談談你的看法。建議字數：400至600字。",
+      "outline": [
+        "界定守法及社會秩序的關係。",
+        "論述執法部門依法執行職務的重要性。",
+        "論述市民自律、守法及互相尊重的作用。",
+        "以交通、公共空間或防騙等生活例子支持論點。",
+        "指出執法與公民責任互相配合，不能互相取代。"
+      ],
+      "marking": [
+        "論點明確",
+        "例證貼近澳門生活",
+        "能分析雙方作用",
+        "結論有綜合性"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR003",
+      "exam": "保安部隊第36屆（上屆範圍參考）",
+      "type": "議論文",
+      "title": "青年如何承擔社會責任",
+      "prompt": "請以「青年如何承擔社會責任」為題撰文，並從個人、家庭及社會三個層面分析。建議字數：400至600字。",
+      "outline": [
+        "開篇說明青年是社會持續發展的重要力量。",
+        "個人層面：自律、學習、誠信及守法。",
+        "家庭層面：尊重長輩、分擔責任、關心家人。",
+        "社會層面：守秩序、參與義工、協助弱勢及防騙宣傳。",
+        "總結由日常行動累積責任感。"
+      ],
+      "marking": [
+        "三個層面均有涵蓋",
+        "例子具體",
+        "避免空泛口號"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR004",
+      "exam": "保安部隊第36屆（上屆範圍參考）",
+      "type": "議論文",
+      "title": "逆境與成長",
+      "prompt": "有人認為逆境是成長的必要條件。你是否同意？請提出理由及例子。建議字數：400至600字。",
+      "outline": [
+        "說明逆境不必然帶來成功，但能提供磨練機會。",
+        "分析逆境如何訓練耐性、解難及情緒管理。",
+        "指出適當支援、反思及方法調整同樣重要。",
+        "用學習、工作或體能訓練的例子說明。",
+        "結論：逆境的價值取決於如何面對及吸取經驗。"
+      ],
+      "marking": [
+        "立場一致",
+        "有反面思考",
+        "例子合理",
+        "結論扣題"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR005",
+      "exam": "保安部隊第36屆（上屆範圍參考）",
+      "type": "議論文",
+      "title": "公共安全與個人便利如何取得平衡？",
+      "prompt": "在城市管理中，公共安全措施有時會影響個人便利。試討論如何在兩者之間取得平衡。建議字數：400至600字。",
+      "outline": [
+        "提出公共安全與個人便利並非必然對立。",
+        "說明風險評估、比例原則及資訊透明的重要性。",
+        "舉例口岸查驗、交通管制或大型活動安排。",
+        "分析政府、機構及市民的共同責任。",
+        "結論：以依法、適度、有效及尊重市民為原則。"
+      ],
+      "marking": [
+        "概念準確",
+        "能提出平衡方法",
+        "例子與澳門情境相關"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR006",
+      "exam": "司警50缺（一般知識／寫作延伸）",
+      "type": "短文論述",
+      "title": "誠信對公共服務的重要性",
+      "prompt": "請論述誠信為何是公共服務人員不可或缺的品格，並提出日常工作中實踐誠信的具體方法。建議字數：350至500字。",
+      "outline": [
+        "誠信是公信力與依法履職的基礎。",
+        "如實記錄、保護資料、避免利益衝突。",
+        "遇到錯誤應及時更正及按程序報告。",
+        "舉例說明隱瞞資料或濫用職權可能造成的後果。",
+        "總結誠信須落實於細節，而非口號。"
+      ],
+      "marking": [
+        "定義清楚",
+        "例子具體",
+        "提出可執行做法"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR007",
+      "exam": "司警50缺（一般知識／寫作延伸）",
+      "type": "短文論述",
+      "title": "網絡詐騙的預防與公眾教育",
+      "prompt": "網絡詐騙手法不斷變化。試分析市民、金融機構及執法部門可以如何合作防範詐騙。建議字數：350至500字。",
+      "outline": [
+        "說明常見風險：假冒身份、投資陷阱、釣魚訊息等。",
+        "市民：核實身份、勿提供驗證碼、延遲轉帳並求證。",
+        "機構：風險提示、可疑交易監察、帳戶安全。",
+        "執法部門：宣傳、情報分析、跨部門及跨境合作。",
+        "結論：多方合作與及早通報可減少損失。"
+      ],
+      "marking": [
+        "風險說明準確",
+        "三類主體均有分析",
+        "建議實際可行"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR008",
+      "exam": "司警50缺（一般知識／寫作延伸）",
+      "type": "短文論述",
+      "title": "人工智能對公共安全工作的機遇與挑戰",
+      "prompt": "試分析人工智能在公共安全工作中的應用機遇，以及私隱、準確性和人為監督方面的挑戰。建議字數：350至500字。",
+      "outline": [
+        "AI可協助分析大量資訊及辨識風險。",
+        "影像、語音及文字生成技術亦可能被濫用。",
+        "資料品質、偏差、私隱和錯誤判斷是主要風險。",
+        "需要合法依據、權限管理、人工覆核及審計。",
+        "結論：科技應在法律和專業監督下使用。"
+      ],
+      "marking": [
+        "能同時分析機遇與風險",
+        "不把AI描述為萬能",
+        "提出監督機制"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR009",
+      "exam": "司警50缺（一般知識／寫作延伸）",
+      "type": "短文論述",
+      "title": "尊重程序與執法效率",
+      "prompt": "執法工作既要有效率，也要遵守法律程序。試說明兩者如何兼顧。建議字數：350至500字。",
+      "outline": [
+        "程序保障權利及證據可靠性。",
+        "效率可透過分工、科技和訓練提升。",
+        "不能以效率為由省略必要程序或不實記錄。",
+        "可用案件資料管理、清晰通報及跨部門協作作例。",
+        "結論：依法且專業的程序本身有助提升長遠效率。"
+      ],
+      "marking": [
+        "法律程序概念準確",
+        "提出平衡方法",
+        "論述有層次"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR010",
+      "exam": "兩考共通",
+      "type": "應用寫作",
+      "title": "公共安全宣傳活動建議書",
+      "prompt": "假設你要向社區團體提交一份防騙宣傳活動建議書，請包括活動目的、對象、內容、安排及成效評估。建議字數：350至500字。",
+      "outline": [
+        "標題及目的。",
+        "目標對象及主要風險。",
+        "活動內容：案例講解、辨識訊息、求助流程。",
+        "安排：場地、時間、講者、宣傳物料。",
+        "評估：參與人數、前後測、舉報或查詢情況。"
+      ],
+      "marking": [
+        "格式完整",
+        "對象明確",
+        "安排可執行",
+        "成效指標可量度"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR011",
+      "exam": "保安部隊第36屆（上屆範圍參考）",
+      "type": "議論文",
+      "title": "紀律與自我管理",
+      "prompt": "試論述紀律如何影響個人學習、團隊合作及公共服務質素。建議字數：400至600字。",
+      "outline": [
+        "說明紀律不只是服從，也包括自我管理。",
+        "個人層面：守時、持續學習、遵守安全規範。",
+        "團隊層面：按程序協作、交接清楚、互相支援。",
+        "公共服務層面：公平、穩定及可預期。",
+        "結論：紀律應內化為習慣。"
+      ],
+      "marking": [
+        "有三層分析",
+        "例子具體",
+        "避免把紀律等同盲從"
+      ],
+      "status": "practice_prompt"
+    },
+    {
+      "id": "WR012",
+      "exam": "司警50缺（一般知識／寫作延伸）",
+      "type": "短文論述",
+      "title": "保護個人資料與社會信任",
+      "prompt": "個人資料外洩會對市民及社會造成甚麼影響？政府、企業和個人應如何降低風險？建議字數：350至500字。",
+      "outline": [
+        "說明身份盜用、精準詐騙及信任受損。",
+        "政府及企業：權限控制、加密、監察、備份、通報。",
+        "個人：密碼管理、雙重驗證、慎防釣魚連結。",
+        "發現事故時及早通報及保留資料。",
+        "結論：資料保護需要制度與個人習慣共同支撐。"
+      ],
+      "marking": [
+        "影響分析具體",
+        "三類主體均有措施",
+        "結論完整"
+      ],
+      "status": "practice_prompt"
+    }
+  ],
+  "sjt": [
+    {
+      "id": "SJT001",
+      "exam": "司警50缺／保安部隊通用（情境練習）",
+      "topic": "誠信與紀錄",
+      "scenario": "行動結束後，你發現紀錄中漏寫一項重要時間資料。上級尚未提交報告，你應如何處理？",
+      "best_response": "立即核實資料來源，按程序補充或更正，清楚標示更正內容及原因，並向負責人報告。",
+      "reason": "正式紀錄必須準確、可追溯；不能為省事而隱瞞或自行改動而不作交代。",
+      "status": "practice_scenario"
+    },
+    {
+      "id": "SJT002",
+      "exam": "司警50缺／保安部隊通用（情境練習）",
+      "topic": "利益衝突",
+      "scenario": "你被安排處理一宗事件，發現當事人是你的親密朋友。你應如何處理？",
+      "best_response": "主動向上級申報關係，按規定由上級評估是否需要迴避或重新分派。",
+      "reason": "主動申報可維護公正及公信力；不應自行判斷沒有影響便繼續處理。",
+      "status": "practice_scenario"
+    },
+    {
+      "id": "SJT003",
+      "exam": "司警50缺／保安部隊通用（情境練習）",
+      "topic": "生命安全優先",
+      "scenario": "你在公共場所巡查時，發現有人突然倒地，同時附近有人因口角爭執。你應如何分配優先次序？",
+      "best_response": "先評估即時生命危險並呼叫救護支援，同時在安全可行情況下請旁人協助控制爭執及維持現場秩序。",
+      "reason": "對即時生命健康的風險應優先處理，並同步呼叫支援，不宜單獨冒險。",
+      "status": "practice_scenario"
+    },
+    {
+      "id": "SJT004",
+      "exam": "司警50缺／保安部隊通用（情境練習）",
+      "topic": "保密與資料安全",
+      "scenario": "同事在非工作群組要求你傳送含個人資料的案件截圖以便討論，你應如何處理？",
+      "best_response": "不在未經授權的群組傳送資料，改用獲批准的工作渠道並按權限分享必要內容。",
+      "reason": "案件資料涉及保密及個人資料保護，分享須有工作需要、合法依據及適當渠道。",
+      "status": "practice_scenario"
+    },
+    {
+      "id": "SJT005",
+      "exam": "司警50缺／保安部隊通用（情境練習）",
+      "topic": "市民溝通",
+      "scenario": "市民情緒激動並提高聲量，但沒有暴力行為。你應如何回應？",
+      "best_response": "保持安全距離及冷靜語氣，聆聽對方訴求，清楚說明可採取的程序，必要時呼叫支援。",
+      "reason": "專業溝通應兼顧安全、尊重和程序，避免挑釁或不必要升級衝突。",
+      "status": "practice_scenario"
+    },
+    {
+      "id": "SJT006",
+      "exam": "司警50缺／保安部隊通用（情境練習）",
+      "topic": "網絡詐騙處理",
+      "scenario": "市民收到自稱執法人員的電話，對方要求提供銀行驗證碼並立即轉帳。你應如何提醒？",
+      "best_response": "不要提供驗證碼或轉帳；透過官方公開渠道自行聯絡相關機構或警方核實，保留訊息及通話資料並求助。",
+      "reason": "不應依來電者提供的電話或連結核實身份；驗證碼及轉帳要求是高風險警號。",
+      "status": "practice_scenario"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "investigation",
+      "meaning": "調查；偵查",
+      "example": "The investigation is ongoing.",
+      "level": "中等"
+    },
+    {
+      "word": "evidence",
+      "meaning": "證據",
+      "example": "The officers collected evidence from the scene.",
+      "level": "基礎"
+    },
+    {
+      "word": "witness",
+      "meaning": "證人；目擊者",
+      "example": "The witness gave a clear statement.",
+      "level": "基礎"
+    },
+    {
+      "word": "suspect",
+      "meaning": "嫌疑人；懷疑",
+      "example": "The suspect was questioned according to procedure.",
+      "level": "基礎"
+    },
+    {
+      "word": "procedure",
+      "meaning": "程序；步驟",
+      "example": "All staff must follow the proper procedure.",
+      "level": "基礎"
+    },
+    {
+      "word": "confidential",
+      "meaning": "機密的；保密的",
+      "example": "Confidential information must be protected.",
+      "level": "中等"
+    },
+    {
+      "word": "prevention",
+      "meaning": "預防",
+      "example": "Crime prevention requires public participation.",
+      "level": "基礎"
+    },
+    {
+      "word": "emergency",
+      "meaning": "緊急情況",
+      "example": "Call for assistance in an emergency.",
+      "level": "基礎"
+    },
+    {
+      "word": "cooperation",
+      "meaning": "合作；協作",
+      "example": "Cooperation improves public safety.",
+      "level": "基礎"
+    },
+    {
+      "word": "regulation",
+      "meaning": "規例；規定",
+      "example": "The regulation applies to all applicants.",
+      "level": "中等"
+    },
+    {
+      "word": "fraudulent",
+      "meaning": "欺詐的",
+      "example": "Do not respond to fraudulent messages.",
+      "level": "進階"
+    },
+    {
+      "word": "verify",
+      "meaning": "核實；查證",
+      "example": "Verify the identity before sharing information.",
+      "level": "中等"
+    },
+    {
+      "word": "authority",
+      "meaning": "權限；當局",
+      "example": "The competent authority will review the case.",
+      "level": "中等"
+    },
+    {
+      "word": "responsibility",
+      "meaning": "責任",
+      "example": "Every public servant has professional responsibilities.",
+      "level": "基礎"
+    },
+    {
+      "word": "surveillance",
+      "meaning": "監察；監視",
+      "example": "The law regulates surveillance activities.",
+      "level": "進階"
+    },
+    {
+      "word": "preliminary",
+      "meaning": "初步的",
+      "example": "The preliminary list will be published later.",
+      "level": "中等"
+    },
+    {
+      "word": "eligible",
+      "meaning": "符合資格的",
+      "example": "Only eligible candidates may proceed.",
+      "level": "中等"
+    },
+    {
+      "word": "submit",
+      "meaning": "提交",
+      "example": "Please submit the required documents before the deadline.",
+      "level": "基礎"
+    },
+    {
+      "word": "assessment",
+      "meaning": "評估",
+      "example": "The assessment includes several components.",
+      "level": "中等"
+    },
+    {
+      "word": "integrity",
+      "meaning": "誠信；正直",
+      "example": "Integrity is essential in public service.",
+      "level": "中等"
+    }
+  ]
+}

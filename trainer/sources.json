@@ -88,12 +88,12 @@
     "dead": false
   },
   "cyber_notice_2026": {
-    "title": "司警局呼籲企業及機構加強網絡安全防護（2026年12月10日）",
-    "url": "https://www.gov.mo/zh-hant/news/1288183/",
+    "title": "警情通告：司警局呼籲企業及機構加強網絡安全防護（2026-12-10）",
+    "url": "https://www.gov.mo/zh-hant/news/1288251/",
     "kind": "official_notice",
     "note": null,
     "verified_at": "2026-12-11",
-    "dead": true
+    "dead": false
   },
   "macau_geography": {
     "title": "澳門地理位置及時間－旅遊局",
