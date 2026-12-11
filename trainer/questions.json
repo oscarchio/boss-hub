@@ -458,8 +458,9 @@
     "ans": 0,
     "exp": "第5/2006號法律第二條稱司法警察局為刑事警察機關。",
     "source_id": "pj_law_5_2006",
-    "status": "official_law",
-    "last_verified": "2026-12-11"
+    "status": "verified",
+    "last_verified": "2026-12-11",
+    "verify_note": "第5/2006號法律 第二條第一款（性質：刑事警察機關）"
   },
   {
     "id": "PJ023",
@@ -479,8 +480,9 @@
     "ans": 0,
     "exp": "法律第二條列明司警局預防及調查犯罪，以及協助司法當局。",
     "source_id": "pj_law_5_2006",
-    "status": "official_law",
-    "last_verified": "2026-12-11"
+    "status": "verified",
+    "last_verified": "2026-12-11",
+    "verify_note": "第5/2006號法律 第二條第一款（職責：預防及調查犯罪、協助司法當局）"
   },
   {
     "id": "PJ024",
@@ -500,8 +502,9 @@
     "ans": 0,
     "exp": "第5/2006號法律第二條第二款列明，司警局在刑事訴訟程序中須遵照司法當局指引，並在職務上從屬於司法當局。",
     "source_id": "pj_law_5_2006",
-    "status": "official_law",
-    "last_verified": "2026-12-11"
+    "status": "verified",
+    "last_verified": "2026-12-11",
+    "verify_note": "第5/2006號法律 第二條第二款（遵照司法當局指引、職務上從屬）"
   },
   {
     "id": "PJ025",
@@ -521,8 +524,9 @@
     "ans": 0,
     "exp": "法律列出的預防犯罪監察場所包括押店、珠寶店、酒店、娛樂消遣場所、博彩場所及其他容易發生犯罪的地點。",
     "source_id": "pj_law_5_2006",
-    "status": "official_law",
-    "last_verified": "2026-12-11"
+    "status": "verified",
+    "last_verified": "2026-12-11",
+    "verify_note": "第5/2006號法律 第四條第一款（監察場所：押店、珠寶店、酒店、娛樂場所、博彩場所）"
   },
   {
     "id": "PJ026",
@@ -542,8 +546,9 @@
     "ans": 0,
     "exp": "第5/2006號法律列明司警局尤其有職權實施減少犯罪行動，促使居民採取預防措施或減少易引起犯罪的行為及情況。",
     "source_id": "pj_law_5_2006",
-    "status": "official_law",
-    "last_verified": "2026-12-11"
+    "status": "verified",
+    "last_verified": "2026-12-11",
+    "verify_note": "第5/2006號法律 第四條第二款（減少犯罪行動、促使居民採取預防措施）"
   },
   {
     "id": "FSM001",

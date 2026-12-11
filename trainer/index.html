@@ -520,6 +520,7 @@
       const srcInfo = item.source_id ? SOURCES[item.source_id] : null;
       if (srcInfo && srcInfo.url && !srcInfo.dead) {
         html += `<div class="mt-2 text-xs"><a class="text-sky-700 underline" href="${srcInfo.url}" target="_blank" rel="noopener">${srcInfo.title || '官方來源'}</a>${item.last_verified ? ' · 核實於 ' + item.last_verified : ''}</div>`;
+        if (item.verify_note) html += `<div class="mt-1 text-xs text-emerald-700">核對依據：${item.verify_note}</div>`;
       } else if (srcInfo && srcInfo.dead) {
         html += `<div class="mt-2 text-xs text-rose-600">來源已失效（${srcInfo.title || item.source_id}），此題需重新核實</div>`;
       } else {
@@ -1044,7 +1045,8 @@
       'official_reference': ['官方參考', 'bg-sky-50 text-sky-800 border-sky-200'],
       'official_portal_status': ['官方公告', 'bg-sky-50 text-sky-800 border-sky-200'],
       'previous_cycle_official_scope': ['上屆參考', 'bg-amber-50 text-amber-900 border-amber-200'],
-      'unverified': ['待核實', 'bg-rose-50 text-rose-800 border-rose-200']
+      'unverified': ['待核實', 'bg-rose-50 text-rose-800 border-rose-200'],
+      'verified': ['已核實', 'bg-emerald-600 text-white border-emerald-700']
     };
     const hit = map[item.status] || map['unverified'];
     let out = '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border ' + hit[1] + '">' + hit[0] + '</span>';
