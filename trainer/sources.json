@@ -1,0 +1,106 @@
+{
+  "pj_notice_2026": {
+    "title": "司法警察局二等刑事偵查員五十缺招考通告（2026年11月）",
+    "url": "https://www.pj.gov.mo/Web/u/cms/www/202611/30121628mpyg.pdf",
+    "kind": "official_notice",
+    "note": "官方招聘通告；可支持資格、考核方式、職務、權重及培訓規定。",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "pj_law_5_2006": {
+    "title": "第5/2006號法律《司法警察局》（經修改）",
+    "url": "https://bo.dsaj.gov.mo/bo/i/2006/24/lei05_cn.asp?printer=1",
+    "kind": "official_law",
+    "note": "出題時須以現行整合文本核對修法。",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "fsm_schedule_36": {
+    "title": "第三十六屆澳門保安部隊保安學員培訓課程考試時間表（2026年12月9日）",
+    "url": "https://www.fsm.gov.mo/docPublisher/showcfi.aspx?id=4470DPDKQCDSFSM",
+    "kind": "official_notice",
+    "note": "只支持日期、流程及地點等已公布日程。",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "fsm_portal": {
+    "title": "澳門保安部隊事務局保安學員招考官方專頁",
+    "url": "https://www.fsm.gov.mo/cfi/",
+    "kind": "official_portal",
+    "note": "第36屆已公布招考通告及考試時間表；截至本版製作日，詳細常識測試範圍頁面仍顯示第35屆資料。",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "fsm_scope_35": {
+    "title": "第三十五屆中文常識測試考試範圍",
+    "url": "https://www.fsm.gov.mo/docPublisher/showcfi.aspx?id=4446FOIBICDSFSM",
+    "kind": "previous_cycle_official_scope",
+    "note": "上屆官方範圍；只作第36屆備考參考，並非第36屆已確認範圍。列明中文作文、英文讀默、中文常識及中文數學；數學含代數、三角、解析幾何，並註明禁止使用計算機。",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "macau_basic_law": {
+    "title": "《澳門特別行政區基本法》",
+    "url": "https://www.al.gov.mo/zh-hant/basic-law.html",
+    "kind": "official_law",
+    "note": null,
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "policy_2027": {
+    "title": "2027年財政年度施政方針－保安範疇",
+    "url": "https://www.gss.gov.mo/cht/lag2027.aspx",
+    "kind": "official_policy",
+    "note": null,
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "policy_2027_summary": {
+    "title": "澳門特別行政區政府2027年各範疇施政方針概要",
+    "url": "https://www.gov.mo/zh-hant/wp-content/uploads/sites/4/2026/11/2027_s_header_booklet_cn.pdf",
+    "kind": "official_policy",
+    "note": null,
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "yearbook_2026": {
+    "title": "2026澳門年鑑－澳門便覽",
+    "url": "https://yearbook.gcs.gov.mo/yearbook_pdf/2026/myb2026cBN05.pdf",
+    "kind": "official_yearbook",
+    "note": "人口數字截至2025年12月31日；宏觀指標部分為臨時數字。",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "world_heritage_law": {
+    "title": "第4/2024號行政法規－澳門歷史城區組成",
+    "url": "https://bo.dsaj.gov.mo/bo/i/2024/03/regadm04_cn.asp?printer=1",
+    "kind": "official_law",
+    "note": null,
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "election_2025": {
+    "title": "澳門第八屆立法會選舉－直接選舉資料",
+    "url": "https://cs.elections.gov.mo/zh_hant/D_2025.html",
+    "kind": "official_election_info",
+    "note": null,
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "cyber_notice_2026": {
+    "title": "司警局呼籲企業及機構加強網絡安全防護（2026年12月10日）",
+    "url": "https://www.gov.mo/zh-hant/news/1288183/",
+    "kind": "official_notice",
+    "note": null,
+    "verified_at": "2026-12-11",
+    "dead": true
+  },
+  "macau_geography": {
+    "title": "澳門地理位置及時間－旅遊局",
+    "url": "https://www.macaotourism.gov.mo/zh-hant/article/about-macao/location-and-time",
+    "kind": "official_reference",
+    "note": null,
+    "verified_at": "2026-12-11",
+    "dead": false
+  }
+}
