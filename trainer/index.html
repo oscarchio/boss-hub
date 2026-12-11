@@ -45,10 +45,11 @@
 
     <!-- Navigation Tabs -->
     <nav class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-100" aria-label="功能分頁">
-      <button type="button" data-tab="quiz" class="tab-btn active px-4 py-2 rounded-xl text-sm font-bold border border-slate-200 cursor-pointer">1. 每日 10 題（127 題庫＋全題型）</button>
+      <button type="button" data-tab="quiz" class="tab-btn active px-4 py-2 rounded-xl text-sm font-bold border border-slate-200 cursor-pointer">1. 每日 10 題（167 題庫＋全題型）</button>
       <button type="button" data-tab="writing" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold border border-slate-200 bg-white text-slate-700 cursor-pointer">2. 筆試手寫練字</button>
       <button type="button" data-tab="english" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold border border-slate-200 bg-white text-slate-700 cursor-pointer">3. 英文讀默專攻</button>
       <button type="button" data-tab="fitness" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold border border-slate-200 bg-white text-slate-700 cursor-pointer">4. 體能減重打卡</button>
+      <button type="button" data-tab="psych" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold border border-slate-200 bg-white text-slate-700 cursor-pointer">5. 心理・面試</button>
     </nav>
 
     <details class="mt-3 text-xs text-slate-600">
@@ -265,6 +266,21 @@
       </div>
     </div>
   </section>
+
+  <!-- TAB 5: PSYCH / INTERVIEW -->
+  <section id="panel-psych" class="hidden space-y-4">
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <h2 class="text-lg font-bold text-slate-900">心理評估一致性練習（15 組）</h2>
+      <p class="text-sm text-slate-600 mt-1">每組兩題，按真實情況選「是／否」。<strong>不評分、不記分</strong>，只幫你察覺前後是否自洽。此為模擬練習，不是官方量表。</p>
+      <div id="psych-list" class="mt-4 space-y-3"></div>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+      <h2 class="text-lg font-bold text-slate-900">甄選面試（10 題）</h2>
+      <p class="text-sm text-slate-600 mt-1">先自己想 30–45 秒，再展開「雷區」與「回答框架」對照。題目為模擬，不是考生回憶原題。</p>
+      <div id="interview-list" class="mt-4 space-y-3"></div>
+    </div>
+  </section>
+
 </div>
 
 <script>
@@ -436,7 +452,7 @@
       b.classList.toggle('bg-white', !active);
       b.classList.toggle('text-slate-700', !active);
     });
-    ['quiz', 'writing', 'english', 'fitness'].forEach(id => {
+    ['quiz', 'writing', 'english', 'fitness', 'psych'].forEach(id => {
       document.getElementById('panel-' + id).classList.toggle('hidden', id !== tab);
     });
     saveState();
@@ -987,6 +1003,53 @@
       console.error('extras.json 載入失敗', e);
     }
   }
+  function renderPsych() {
+    const box = document.getElementById('psych-list');
+    if (!box) return;
+    box.innerHTML = (EXTRAS.psych || []).map((p, i) => `
+      <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+        <div class="text-xs font-bold text-sky-800 mb-2">第 ${i + 1} 組</div>
+        ${(p.question || []).map((q, qi) => `
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span class="text-sm text-slate-800 flex-1 min-w-[60%]">${qi + 1}. ${q}</span>
+            <button type="button" class="psy-btn text-xs font-bold px-2.5 py-1 rounded-lg border border-slate-300 bg-white cursor-pointer" data-i="${i}" data-q="${qi}">是</button>
+            <button type="button" class="psy-btn text-xs font-bold px-2.5 py-1 rounded-lg border border-slate-300 bg-white cursor-pointer" data-i="${i}" data-q="${qi}">否</button>
+          </div>`).join('')}
+        <div id="psy-note-${i}" class="hidden mt-2 p-2.5 rounded-lg bg-white border border-amber-200 text-xs leading-relaxed">
+          <div class="font-bold text-amber-800 mb-1">陷阱提示</div><div>${p.trap_warning || ''}</div>
+          <div class="font-bold text-amber-800 mt-2 mb-1">怎麼答</div><div>${p.answer_framework || ''}</div>
+        </div>
+      </div>`).join('');
+    box.querySelectorAll('.psy-btn').forEach(b => b.addEventListener('click', () => {
+      const i = b.dataset.i, qi = b.dataset.q;
+      box.querySelectorAll('button[data-i="' + i + '"][data-q="' + qi + '"]').forEach(x => {
+        x.classList.remove('bg-sky-800', 'text-white');
+      });
+      b.classList.add('bg-sky-800', 'text-white');
+      const answered = box.querySelectorAll('button[data-i="' + i + '"].bg-sky-800').length;
+      if (answered >= 2) document.getElementById('psy-note-' + i).classList.remove('hidden');
+    }));
+  }
+  function renderInterview() {
+    const box = document.getElementById('interview-list');
+    if (!box) return;
+    box.innerHTML = (EXTRAS.interview || []).map((it, i) => `
+      <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+        <div class="flex items-start gap-2">
+          <span class="text-xs font-bold text-sky-800 shrink-0">Q${i + 1}</span>
+          <div class="text-sm font-medium text-slate-900">${it.question || ''}</div>
+        </div>
+        <button type="button" data-int="${i}" class="mt-2 text-xs font-bold px-3 py-1.5 rounded-lg border border-sky-700 text-sky-800 hover:bg-sky-50 cursor-pointer">展開雷區與回答框架</button>
+        <div id="int-ans-${i}" class="hidden mt-2 p-3 rounded-lg bg-white border border-slate-200 text-sm space-y-1.5">
+          <div><span class="text-xs font-bold text-rose-700">雷區：</span>${it.trap_warning || ''}</div>
+          <div><span class="text-xs font-bold text-emerald-700">回答框架：</span>${it.answer_framework || ''}</div>
+          <div class="text-xs text-slate-500">${it.source_note || ''}</div>
+        </div>
+      </div>`).join('');
+    box.querySelectorAll('button[data-int]').forEach(b => b.addEventListener('click', () => {
+      document.getElementById('int-ans-' + b.dataset.int).classList.toggle('hidden');
+    }));
+  }
   function renderExtras() {
     const sjtBox = document.getElementById('sjt-list');
     if (sjtBox) {
@@ -1046,6 +1109,8 @@
       'official_portal_status': ['官方公告', 'bg-sky-50 text-sky-800 border-sky-200'],
       'previous_cycle_official_scope': ['上屆參考', 'bg-amber-50 text-amber-900 border-amber-200'],
       'unverified': ['待核實', 'bg-rose-50 text-rose-800 border-rose-200'],
+      'official_scope': ['官方範圍＋模擬', 'bg-indigo-50 text-indigo-800 border-indigo-200'],
+      'practice_scenario': ['模擬情境', 'bg-slate-100 text-slate-700 border-slate-300'],
       'verified': ['已核實', 'bg-emerald-600 text-white border-emerald-700']
     };
     const hit = map[item.status] || map['unverified'];
@@ -1072,6 +1137,8 @@
     renderDictation();
     renderFitness();
     renderExtras();
+    renderPsych();
+    renderInterview();
     updateTimerDisplay();
     updateGlobalProgress();
   }

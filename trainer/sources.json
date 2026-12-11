@@ -102,5 +102,141 @@
     "note": null,
     "verified_at": "2026-12-11",
     "dead": false
+  },
+  "extra_01": {
+    "title": "430統考｜行政程序法典・迴避",
+    "url": "https://bo.dsaj.gov.mo/bo/i/99/41/codpacn/codpa001.asp",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_02": {
+    "title": "430統考｜行政程序法典・期間",
+    "url": "https://bo.dsaj.gov.mo/bo/i/99/41/codpacn/codpa001.asp?mobile=1",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_03": {
+    "title": "430統考｜領導及主管人員通則",
+    "url": "https://bo.dsaj.gov.mo/bo/i/2026/04/despce_cn.asp?printer=1",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_04": {
+    "title": "澳門時事｜澳琴產業政策",
+    "url": "https://www.gov.mo/zh-hant/news/1136586/",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_05": {
+    "title": "澳門時事｜橫琴第二階段政策",
+    "url": "https://www.hengqin-cooperation.gov.mo/zh_HK/shq/news/detail?id=11791",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_06": {
+    "title": "澳門時事｜澳琴治理機制",
+    "url": "https://www.gcs.gov.mo/news/detail/zh-hant/N26GITAqne",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_07": {
+    "title": "澳門時事｜澳琴一體化",
+    "url": "https://www.gov.mo/zh-hant/news/1264143/",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_08": {
+    "title": "警務公職實務｜突發衝突SJT",
+    "url": "https://www.safp.gov.mo/static/2023/09/16/WCM_003063.pdf",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_09": {
+    "title": "警務公職實務｜市民投訴SJT",
+    "url": "https://www.gov.mo/zh-hant/services/ps-1467/ps-1467a/",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_10": {
+    "title": "警務公職實務｜保密衝突SJT",
+    "url": "https://bo.dsaj.gov.mo/bo/i/2023/52/lei21_cn.asp",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_11": {
+    "title": "澳門文化｜非物質文化遺產",
+    "url": "https://bo.dsaj.gov.mo/bo/i/2025/41/despsasc_cn.asp?printer=1",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_12": {
+    "title": "澳門文化｜非物質文化遺產",
+    "url": "https://www.culturalheritage.mo/detail/102232",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_13": {
+    "title": "中文公文｜函與批示",
+    "url": "https://bo.dsaj.gov.mo/bo/i/98/05/declei05_cn.asp?mobile=1",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_14": {
+    "title": "行政法規",
+    "url": "https://images.bo.dsaj.gov.mo/bo/i/2009/31/lei-15-2009.pdf",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_15": {
+    "title": "圖表數據分析",
+    "url": "https://concurso-uni.safp.gov.mo/sites/concurso/files/Exemplo_LIC-BAC_cn.pdf",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_16": {
+    "title": "公文格式與語文辨析",
+    "url": "https://www.safp.gov.mo/static/2023/09/16/WCM_003102.pdf",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
+  },
+  "extra_17": {
+    "title": "公文格式與語文辨析",
+    "url": "https://bo.dsaj.gov.mo/bo/i/98/05/declei05_cn.asp?printer=1",
+    "kind": "extra",
+    "note": "擴充題庫來源",
+    "verified_at": "2026-12-11",
+    "dead": false
   }
 }
