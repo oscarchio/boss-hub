@@ -1,6 +1,6 @@
 {
- "updated": "12-16 20:28",
- "count": 124,
+ "updated": "12-16 21:26",
+ "count": 125,
  "items": [
   {
    "date": "2026-12-16",
@@ -43,6 +43,13 @@
    "icon": "🌐",
    "html": "<h2>晚餐 · English足本（17 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 自家引擎生成（克隆 Andrew 声），质检 WER 4.65%</p>",
    "audio": "assets/audio/bc-2026-12-16-晚餐-en-full.mp3"
+  },
+  {
+   "date": "2026-12-16",
+   "meal": "晚报·English",
+   "icon": "🌐",
+   "html": "<h2>晚报 · English足本（13 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 自家引擎生成（克隆 Andrew 声），质检 WER 6.39%</p>",
+   "audio": "assets/audio/bc-2026-12-16-晚报-en-full.mp3"
   },
   {
    "date": "2026-12-15",
