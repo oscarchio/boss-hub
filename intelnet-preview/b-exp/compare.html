@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A/B 对比 · 粤语 15 秒商户样板（Ming vs Gemini）</title>
+<style>
+  body{margin:0;background:#0b1220;color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:16px;}
+  .card{max-width:620px;margin:0 auto;background:#111c31;border:1px solid #24324a;border-radius:14px;padding:16px;margin-bottom:12px;}
+  h1{font-size:18px;margin:0 0 4px;} .sub{font-size:12px;color:#94a3b8;margin-bottom:10px;}
+  .tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;margin-right:6px;}
+  .ming{background:#0ea5e9;color:#03121f;} .gem{background:#a78bfa;color:#1e1035;} .norm{background:#10b981;color:#022c22;}
+  .box{background:#0d1728;border:1px dashed #2c3e5c;border-radius:10px;padding:10px;margin:8px 0;font-size:13.5px;line-height:1.6;}
+  audio{width:100%;margin:6px 0;}
+  .meta{font-size:11.5px;color:#94a3b8;line-height:1.5;}
+  a.btn{display:block;text-align:center;background:#0ea5e9;color:#03121f;font-weight:700;text-decoration:none;padding:10px;border-radius:10px;margin-top:8px;}
+  .note{font-size:11.5px;color:#94a3b8;line-height:1.6;margin-top:10px;}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>A/B 对比：15 秒粤语商户提醒样板</h1>
+  <div class="sub">同一段文本（Ming 与 Gemini 同稿对比）· 只供用户试听挑刺 · 未对外发给商户</div>
+  <div class="box">今日天气转凉，记得带件外套。冬至期间本店照常营业到晚上十点，招牌礼盒一百八十八蚊一盒，买两盒再送手信一份。</div>
+  <div style="margin-top:10px;"><span class="tag ming">Ming 本地</span></div>
+  <audio controls preload="metadata" src="merchant_reminder_15s_norm.mp3"></audio>
+  <div class="meta">归一版 MP3 · 15.50s · 44.1kHz mono · 集成响度约 -16 LUFS（归一后）· 推理 54.7s · ¥0</div>
+  <div style="margin-top:10px;"><span class="tag ming">Ming 原始</span></div>
+  <audio controls preload="metadata" src="ming_original_15s.wav"></audio>
+  <div class="meta">原始 WAV · 15.50s · 44.1kHz mono f32 · 集成响度 -29.9 LUFS / true peak -8.8 dBTP</div>
+</div>
+
+<div class="card">
+  <div><span class="tag gem">Gemini · 同稿</span> ab_gemini_same_script_15s</div>
+  <audio controls preload="metadata" src="gemini_same_script_15s.wav"></audio>
+  <div class="meta">11.03s · 24kHz mono s16 · -16.5 LUFS / true peak -0.8 dBTP · 仅 1 处长静音 0.37s（语速较快）</div>
+  <div style="margin-top:12px;"><span class="tag gem">Gemini · street</span> ab_gemini_street_15s</div>
+  <audio controls preload="metadata" src="gemini_street_15s.wav"></audio>
+  <div class="meta">12.78s · 24kHz mono s16 · -16.0 LUFS / true peak -0.6 dBTP · 3 处停顿（0.65s / 0.30s / 0.28s）</div>
+</div>
+
+<div class="card">
+  <div class="note"><strong>客观数据（未经人耳）：</strong><br>
+  · 时长：Ming 15.50s ｜ Gemini 同稿 11.03s（快约 29%，约 4.6 字/秒 vs Ming 3.3 字/秒）｜ Gemini street 12.78s<br>
+  · 响度：Ming 原始 -29.9 LUFS 偏细；Gemini -16.0/-16.5 LUFS 接近手机常用响度；Ming 归一版已调到约 -16 LUFS<br>
+  · 采样：Ming 44.1kHz f32 WAV；Gemini 24kHz s16 WAV<br>
+  · 读出是否准确、粤语自然度、语气/听感：AI 无法听，请你听完后告诉我哪版更像澳门/横琴小店想用的。</div>
+</div>
+</body>
+</html>
