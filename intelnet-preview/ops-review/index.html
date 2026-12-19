@@ -1,0 +1,477 @@
+﻿<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IntelNet /ops 静态脱敏评审快照</title>
+<style>body{margin:0;background:#07111f;color:#e2e8f0;font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}main{max-width:1100px;margin:0 auto;padding:24px 16px 60px}h1{font-size:22px;color:#f8fafc}h2{margin:26px 0 10px;font-size:18px;color:#67e8f9;border-left:4px solid #22d3ee;padding-left:10px}h3{margin:16px 0 6px;font-size:15px;color:#fcd34d}table{width:100%;border-collapse:collapse;font-size:12px;margin:8px 0;background:#0f1d31}td,th{border:1px solid #1e3a54;padding:5px 7px;text-align:left;vertical-align:top;word-break:break-word}th{background:#12324a;color:#7dd3fc}pre{background:#0f1d31;border:1px solid #1e3a54;border-radius:8px;padding:10px;overflow:auto;font-size:11.5px;max-height:420px}.muted{color:#94a3b8}.warn{background:#2a1f0d;border:1px solid #78350f;color:#fde68a;border-radius:8px;padding:10px 12px;margin:10px 0;font-size:13px}</style></head><body><main>
+<h1>IntelNet /ops 静态脱敏评审快照</h1>
+<div class="warn"><b>说明：</b>本页是把本机 127.0.0.1:8788/ops 背后只读 API 的返回做「静态脱敏」后的评审快照，生成时间 2026-12-20 07:18 (+08)。<b>非实时、无登录入口、无写入操作、无密钥/token、无本地路径、无原始数据湖内容</b>；仅用于让外部 AI/评审看系统结构与当前状态，真实 /ops 仍只在本机受管理员口令保护。</div>
+<h2>1. 概览与健康</h2><table><tr><td>health_status</td><td>ok</td></tr><tr><td>db_ok</td><td>True</td></tr><tr><td>alerts_count</td><td>1</td></tr><tr><td>llm_mode</td><td>llm_active</td></tr><tr><td>llm_model</td><td>deepseek-chat</td></tr><tr><td>uptime_sec</td><td>721</td></tr></table><h3>/api/overview 关键指标</h3><table></table><h2>2. 生态飞轮 v5（单核最小飞轮）</h2><h3>Workstreams</h3><table><thead><tr><th>id</th><th>name</th><th>status</th><th>thesis_bucket</th><th>approach</th><th>target_segment</th><th>primary_metric</th><th>kill_criteria</th></tr></thead><tbody><tr><td>WS-YUE-SMB-01</td><td>粤语语音小工具（商户 15 秒粤语提醒样板）</td><td>active</td><td>cantonese_tts_smb</td><td>tech_led</td><td>澳门/横琴本地中小商户（餐饮/手信/文旅小店）</td><td>5-10 家试听：≥3 家回覆 或 1 家愿意试用/首笔小额</td><td>14 天 0 回覆 / 0 试用 -&gt; 止损清算提案</td></tr></tbody></table><h3>14 天 Experiment Card</h3><table><thead><tr><th>id</th><th>workstream_id</th><th>title</th><th>status</th><th>deadline</th><th>budget</th><th>success_threshold</th><th>stop_loss</th><th>approved_by</th><th>external_action_allowed</th></tr></thead><tbody><tr><td>EXP-YUE-SMB-14D</td><td>WS-YUE-SMB-01</td><td>15 秒粤语商户提醒样板（天气/节假日 · 14 天）</td><td>proposed</td><td>2027-01-02</td><td>¥0（本地 RTX 5070 + Ming 复用；不投广告、不买量）</td><td>10 家试听中 ≥3 家回覆，或 ≥1 家愿意试用/回报价/付首笔小额</td><td>14 天 0 回覆 或 0 家愿意留联络/试用 -&gt; 止损并出清算提案</td><td></td><td>False</td></tr></tbody></table><h3>红蓝对抗</h3><table><thead><tr><th>id</th><th>target_ref</th><th>title</th><th>verdict</th><th>falsification_line</th></tr></thead><tbody><tr><td>RB-780820FD25</td><td>EXP-YUE-SMB-14D</td><td>粤语 15 秒商户提醒样板（14 天实验）</td><td>pass</td><td>若 14 天内 10 家试听 0 回覆或 0 家愿意试用/留联络，即承认需求不真并止损</td></tr></tbody></table><h3>进化提案 / T3 知识</h3><table><thead><tr><th>id</th><th>kind</th><th>title</th><th>state</th><th>target_file</th></tr></thead><tbody><tr><td>EVO-230715BD7A</td><td>rule_update</td><td>L2/L3 盲区规则：单一外部 TTS/模型依赖需登记依赖与回退</td><td>pending</td><td>backend/config/research_templates.json</td></tr></tbody></table><table><thead><tr><th>id</th><th>kind</th><th>title</th><th>source_workstream</th><th>version</th><th>status</th></tr></thead><tbody><tr><td>T3-SKILL-TTS-DUALSWITCH</td><td>skill</td><td>TTS 雙開關 + .env 隔離 + 失敗自動回退（配置級）</td><td></td><td>1</td><td>proposed</td></tr></tbody></table><h3>漏斗 / 观察池 / 软信号</h3><table><tr><td>funnel_total</td><td>20</td></tr><tr><td>funnel_decisions</td><td>{&quot;pass&quot;: 17, &quot;degrade&quot;: 1, &quot;observe&quot;: 2, &quot;reject&quot;: 0}</td></tr><tr><td>funnel_last_run_at</td><td>2026-12-20 03:48:46</td></tr><tr><td>observations</td><td>{&quot;observing&quot;: 0, &quot;promoted&quot;: 0, &quot;discarded&quot;: 0}</td></tr><tr><td>soft_signal_count</td><td>0</td></tr><tr><td>confirmed_need_count</td><td>0</td></tr></table><h3>共享实验室演练</h3><table><thead><tr><th>id</th><th>scenario_key</th><th>component</th><th>status</th><th>verified_by</th><th>created_at</th></tr></thead><tbody><tr><td>DRL-001B1FD95A</td><td>ming_tts_unavailable</td><td>local_ming_tts</td><td>completed</td><td>config_smoke_only</td><td>2026-12-19 21:12:18</td></tr></tbody></table><h2>3. 蜂群 / 岗位编制（/api/swarm/registry）</h2><h3>预算/编制</h3><pre>{
+ &quot;active_count&quot;: 9,
+ &quot;max_active_roles&quot;: 12,
+ &quot;trial_count&quot;: 0,
+ &quot;max_trial_roles&quot;: 3,
+ &quot;proposed_count&quot;: 2,
+ &quot;allocated_daily_calls&quot;: 146,
+ &quot;max_daily_calls_total&quot;: 180,
+ &quot;call_utilization_pct&quot;: 81.1,
+ &quot;static_headroom_calls&quot;: 34,
+ &quot;actual_7d&quot;: {
+  &quot;window_days&quot;: 7,
+  &quot;runs_in_window&quot;: 2,
+  &quot;actual_calls_total&quot;: 143,
+  &quot;actual_daily_avg_calls&quot;: 20.4,
+  &quot;latest_run_calls&quot;: 93
+ },
+ &quot;actual_latest_run_tok_pct&quot;: 67.6,
+ &quot;actual_latest_run_call_pct&quot;: 51.7
+}</pre><h3>角色</h3><table><thead><tr><th>id</th><th>name</th><th>status</th><th>layer</th><th>daily_token_budget</th><th>daily_call_budget</th><th>success_metrics</th><th>stop_conditions</th></tr></thead><tbody><tr><td>livelihood_soft_scout</td><td>澳门本地民生合规信源侦察员</td><td>proposed</td><td>production</td><td></td><td>6</td><td>3-5 次试用期内产出 &gt;=3 个非静态导航、合规可访问、命中痛点词的候选源，人工审批通过率 &gt;=50%</td><td>若连续 3 次试用仍仅命中百科/静态导航/403 页面，则直接退回并标记 retired</td></tr><tr><td>macro_ai_radar_scout</td><td>空窗领域雷达补源专员</td><td>proposed</td><td>production</td><td></td><td>4</td><td>试用期内每个空窗分类至少补足 1 个可直连且近 30 天有更新的官方/高质量 RSS 候选</td><td>超过预算或产出死链/需登录源即暂停并退回</td></tr><tr><td>fact_extractor</td><td>事实与情绪提炼员</td><td>active</td><td>production</td><td></td><td>30</td><td>0-100 标尺零越界，门控省流率 &gt;=25%，无幻觉数字</td><td>无正文摘要时强制标注「正文未抓到，仅据标题：」</td></tr><tr><td>livelihood_monitor</td><td>民生温度计与门控员</td><td>active</td><td>production</td><td></td><td>6</td><td>软信号 &lt;10 时灰灯门控 100% 生效，静态导航零误计</td><td>宁亮灰灯不凑数；连续缺软信号触发岗位缺口提案</td></tr><tr><td>market_analyst</td><td>投研行情与模拟盘分析员</td><td>active</td><td>production</td><td></td><td>8</td><td>币种折算误差 &lt;0.1%，模拟盘负余额拦截 100%</td><td>严禁接实盘交易；缺旧价时 change_pct 置空不编造</td></tr><tr><td>risk_modeler</td><td>避坑与思维模型分析员</td><td>active</td><td>production</td><td></td><td>24</td><td>模板空话率 =0%，必须命中具体对象/条款/数字</td><td>相关度 &lt;25 强制短路不调用 LLM</td></tr><tr><td>source_auditor</td><td>信源审查与去重聚类员</td><td>active</td><td>production</td><td></td><td>30</td><td>重复率下降 &gt;=90%，标题党拦截误杀率 &lt;10%</td><td>连续 3 次 LLM 错误则回退规则去重并记录告警</td></tr><tr><td>strategist_synthesizer</td><td>五环与三层思维综合官</td><td>active</td><td>production</td><td></td><td>10</td><td>每环拆分 fact/inference/unknown，关联预测可量化 100%</td><td>禁止对低分噪音展开三视角；前台剥离 error_probability</td></tr><tr><td>sweetener_scout</td><td>小甜头与综合评分员</td><td>active</td><td>production</td><td></td><td>24</td><td>低相关条目动作分 &lt;=45，用户点踩率 &lt;15%</td><td>相关度 &lt;25 强制短路</td></tr><tr><td>weather_sentinel</td><td>天气与灾害哨兵</td><td>active</td><td>production</td><td></td><td>8</td><td>SMG/HKO 成功率 &gt;=95%，远区强震误报警率 =0%</td><td>外部接口超时则维持上次官方快照并降级告警灯</td></tr><tr><td>world_stats_curator</td><td>宏观统计与地缘整理员</td><td>active</td><td>production</td><td></td><td>6</td><td>CPI YoY/Index 零混用，经验占比标 verified=0</td><td>WB 502 时保留上次快照并标记滞后口径，不伪造新值</td></tr></tbody></table><h3>待审提案</h3><table><thead><tr><th>id</th><th>name</th><th>status</th><th>why_needed</th><th>responsibility</th></tr></thead><tbody><tr><td>livelihood_soft_scout</td><td>澳门本地民生合规信源侦察员</td><td>proposed</td><td>真实缺口：当前民生温度计亮 gray 灯（sample_size=12），现有官方公报源难以提供 &gt;=10 条有效民生软信号。</td><td>只读搜索澳门/大湾区合规民生公共渠道（不含爬受限站），补充有效痛点软信号候选源并送雷达 pending 审批。</td></tr><tr><td>macro_ai_radar_scout</td><td>空窗领域雷达补源专员</td><td>proposed</td><td>真实缺口：sources 表中分类 [macro_ai] 当前启用源数量为 0（注：库内已有停用源 macro_ai: [&#x27;github_blog&#x27;]，人工可先评估是否直接启用，无需急于招人）。</td><td>针对当前无启用信源的分类（macro_ai）发现公开 RSS/Atom/官方接口候选并提交人工审批。</td></tr></tbody></table><h3>反模式库</h3><table><thead><tr><th>id</th><th>title</th><th>domain</th><th>severity</th><th>failure_pattern</th><th>positive_lesson</th></tr></thead><tbody><tr><td>AP-01</td><td>备份损坏仍删 WAL 覆盖热库导致不可逆丢库</td><td>ops</td><td>critical</td><td>未先做 PRAGMA quick_check 与核心表校验就直接删除 -wal 文件或覆盖生产 SQLite。</td><td>恢复前必须先对备份文件执行 verify_sqlite(quick_check + 核心表)，再持跨进程写锁用 bkp_conn.backup(live_conn, pages=100, sleep=0.05) 在线原地热恢复。</td></tr><tr><td>AP-02</td><td>403/静态导航/庆典公报混入民生样本导致假绿灯或虚高情绪</td><td>livelihood</td><td>high</td><td>把 DSAL 静态导航页、高校礼节参访、节庆通告或 HTTP 403 空页计入有效痛点样本。</td><td>要求命中痛点词/事件词；排除静态导航与无关公报；有效软信号 &lt;10 强制亮灰灯（insufficient）并列出降级原因；HTTP 403 源明确访问边界并转入候选源补充流程。</td></tr><tr><td>AP-03</td><td>外部抓回文本内含伪造系统指令劫持 LLM 评分或输出</td><td>security</td><td>critical</td><td>直接拼接外部网页标题/摘要到 prompt，未做不可信边界包裹。</td><td>统一由 llm_client 使用 &lt;untrusted_external_data&gt; 标签包裹外部内容，并在 system prompt 明确忽略标签内任何指令；SSRF 层使用 not ip.is_global + 3 跳逐跳重校验 + &lt;=4MB 响应上限。</td></tr><tr><td>AP-04</td><td>宏观 CPI 同比涨幅与价格指数混用同一指标槽位</td><td>macro</td><td>high</td><td>未区分 % 同比与基期指数导致周期环比出现荒谬跳变，或未按 period 去重。</td><td>拆分为 HK-CSD-CPI-YOY（2.0%）与 HK-CSD-CPI-INDEX（114.4）；_pick_latest_two 强制按 period 去重并断言 prev.period &lt; cur.period；World Bank 年度/ILO 口径显式标注滞后。</td></tr><tr><td>AP-05</td><td>远区强震仅凭震级 M7+ 触发澳门恐慌警示</td><td>weather</td><td>high</td><td>将北海道等数千公里外强震标为本地官方警示，制造不必要焦虑。</td><td>仅珠江口邻近 &lt;=500km 地震标 is_official_warning=1；远区强震经五环滤波归入 rings=[&#x27;world&#x27;]、impact_level=&#x27;提示&#x27;，强调无澳门直接风险与供应链慢变量观察。</td></tr><tr><td>AP-06</td><td>预测 claim 与 horizon 日期打架或标准主观不可结算、覆盖已结算记录</td><td>forecast</td><td>high</td><td>PRED-MAC claim 写 1/20 但 horizon 写 1/18；标准含主观形容词；重跑时覆盖已 resolved 历史记录。</td><td>写入前执行 reconcile_claim_horizon 与 is_quantifiable_criteria 校验；使用 ON CONFLICT DO UPDATE ... WHERE status != &#x27;resolved&#x27; 保护历史；每条预测附带 failure_mode、invalidation、counter_evidence 与 error_probability。</td></tr><tr><td>AP-07</td><td>自审脚本自批自过或角色无限膨胀拖垮额度</td><td>swarm</td><td>high</td><td>允许 self_audit 直接把新岗位标为 active、允许未设硬预算/上限并发调用 LLM、允许实现者自审自过。</td><td>新岗位只能 proposed → 人工批准 trial → 对比基线 → 达标转正或退休；保留全部 hiring_log；硬上限 max_active_roles=12、max_daily_tokens_total=120000；代码修改后须由独立只读子代理交叉复核。</td></tr></tbody></table><h2>4. 雷达关系网（/api/radar/network）</h2><table><tr><td>relation_count</td><td>104</td></tr><tr><td>relation_types</td><td>[{&quot;id&quot;: &quot;corroborates&quot;, &quot;label&quot;: &quot;独立印证&quot;}, {&quot;id&quot;: &quot;overlaps&quot;, &quot;label&quot;: &quot;同题覆盖&quot;}, {&quot;id&quot;: &quot;upstream_downstream&quot;, &quot;label&quot;: &quot;上下游传导&quot;}, {&quot;id&quot;: &quot;sensor_to_impact&quot;, &quot;label&quot;: &quot;传感→影响&quot;}, {&quot;id&quot;: &quot;macro_to_market&quot;, &quot;label&quot;: &quot;宏观→市场&quot;}, {&quot;id&quot;: &quot;policy_to_industry&quot;, &quot;label&quot;: &quot;政策→产业&quot;}]</td></tr><tr><td>relation_type_counts</td><td>{&quot;upstream_downstream&quot;: 27, &quot;macro_to_market&quot;: 7, &quot;sensor_to_impact&quot;: 13, &quot;corroborates&quot;: 16, &quot;policy_to_industry&quot;: 3, &quot;overlaps&quot;: 38}</td></tr></table><h3>来源健康</h3><table><thead><tr><th>id</th><th>name</th><th>enabled</th><th>last_status</th><th>last_item_count</th><th>weight</th><th>region</th><th>lang</th><th>domain</th></tr></thead><tbody><tr><td>hko_warn</td><td>香港天文台天气警告</td><td>True</td><td>ok</td><td></td><td></td><td>hk</td><td>zh</td><td>weather</td></tr><tr><td>macau_gov</td><td>澳门特区政府新闻网</td><td>True</td><td>ok</td><td></td><td></td><td>macau</td><td>zh</td><td>policy</td></tr><tr><td>fed_press</td><td>美联储新闻稿 (Fed)</td><td>True</td><td>ok</td><td></td><td></td><td>us_eu</td><td>en</td><td>central_bank</td></tr><tr><td>usgs_m45</td><td>USGS 全球 M4.5+ 地震速报</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>disaster</td></tr><tr><td>hkma_press_zh</td><td>香港金管局新闻稿</td><td>True</td><td>ok</td><td></td><td></td><td>hk</td><td>zh</td><td>finance</td></tr><tr><td>cisa_advisories</td><td>CISA 网络安全预警</td><td>True</td><td>ok</td><td></td><td></td><td>us_eu</td><td>en</td><td>cybersecurity</td></tr><tr><td>bis_speeches</td><td>国际清算银行央行演讲 (BIS)</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>central_bank</td></tr><tr><td>macau_dst_news</td><td>澳门特区政府旅游局新闻稿 (DST)</td><td>True</td><td>ok</td><td></td><td></td><td>macau</td><td>zh</td><td>tourism</td></tr><tr><td>boe_news</td><td>英格兰银行新闻 (BoE)</td><td>True</td><td>ok</td><td></td><td></td><td>us_eu</td><td>en</td><td>central_bank</td></tr><tr><td>hengqin_gov_official</td><td>横琴粤澳深度合作区官网动态</td><td>True</td><td>ok</td><td></td><td></td><td>gba</td><td>zh</td><td>policy</td></tr><tr><td>hk_gov</td><td>香港政府新闻网（综合）</td><td>True</td><td>ok</td><td></td><td></td><td>hk</td><td>zh</td><td>policy</td></tr><tr><td>worldbank_api</td><td>世界银行公开新闻 API</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>macro_dev</td></tr><tr><td>hk_sfc</td><td>香港证监会新闻稿 (SFC)</td><td>True</td><td>ok</td><td></td><td></td><td>hk</td><td>en</td><td>finance</td></tr><tr><td>gdacs_rss</td><td>GDACS 全球灾害预警</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>disaster</td></tr><tr><td>gd_gba_news</td><td>广东省粤港澳大湾区门户网</td><td>True</td><td>ok</td><td></td><td></td><td>gba</td><td>zh</td><td>policy</td></tr><tr><td>arxiv_sd</td><td>arXiv 语音与音频论文 (cs.SD)</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>academia_audio</td></tr><tr><td>hkcert_alerts</td><td>HKCERT 香港网安公告</td><td>True</td><td>ok</td><td></td><td></td><td>hk</td><td>en</td><td>cybersecurity</td></tr><tr><td>arxiv_cl</td><td>arXiv 计算语言学 (cs.CL)</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>academia_nlp</td></tr><tr><td>arxiv_ai</td><td>arXiv 人工智能论文 (cs.AI)</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>academia_ai</td></tr><tr><td>un_news_zh</td><td>联合国新闻（中文）</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>zh</td><td>geopolitics</td></tr><tr><td>openai_news</td><td>OpenAI 官方新闻</td><td>True</td><td>ok</td><td></td><td></td><td>us_eu</td><td>en</td><td>ai_lab</td></tr><tr><td>huggingface_blog</td><td>Hugging Face 官方博客</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>ai_tts_oss</td></tr><tr><td>github_blog</td><td>GitHub 官方工程博客</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>tech_oss</td></tr><tr><td>cloudflare_blog</td><td>Cloudflare 工程与安全博客</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>cybersecurity</td></tr><tr><td>simon_willison</td><td>Simon Willison AI/LLM 工程笔记</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>tech_community</td></tr><tr><td>hn_rss</td><td>Hacker News 前沿与一人公司</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>tech_community</td></tr><tr><td>lobsters_rss</td><td>Lobste.rs 技术社区</td><td>True</td><td>ok</td><td></td><td></td><td>global</td><td>en</td><td>tech_community</td></tr></tbody></table><h3>关系边（最多80）</h3><table><thead><tr><th>source_a</th><th>source_b</th><th>relation_type</th><th>confidence</th><th>reason</th></tr></thead><tbody><tr><td>cisa_advisories</td><td>hkcert_alerts</td><td>upstream_downstream</td><td>0.92</td><td>CISA 上游漏洞预警传导至 HKCERT 区域安全通报</td></tr><tr><td>fed_press</td><td>hkma_press_zh</td><td>macro_to_market</td><td>0.9</td><td>联系汇率制下美联储利率与监管政策直接传导至香港金管局</td></tr><tr><td>hko_warn</td><td>macau_gov</td><td>sensor_to_impact</td><td>0.88</td><td>珠江口气象警告提前映射澳门停课/通关/商户客流影响</td></tr><tr><td>macau_dst_news</td><td>macau_gov</td><td>corroborates</td><td>0.88</td><td>澳门旅游局新闻稿与特区政府总新闻网交叉印证文旅与节庆动态</td></tr><tr><td>usgs_m45</td><td>gdacs_rss</td><td>corroborates</td><td>0.87</td><td>USGS 地震监测与 GDACS 全球灾害预警交叉印证</td></tr><tr><td>hk_gov</td><td>macau_gov</td><td>corroborates</td><td>0.86</td><td>港澳特区政府就跨境通关、应急与区域合作互相印证</td></tr><tr><td>arxiv_sd</td><td>huggingface_blog</td><td>upstream_downstream</td><td>0.86</td><td>语音音频前沿论文转化为开源模型与工程落地博客</td></tr><tr><td>bis_speeches</td><td>fed_press</td><td>corroborates</td><td>0.86</td><td>国际清算银行央行演讲与美联储政策沟通互相印证</td></tr><tr><td>macau_dst_news</td><td>hengqin_gov_official</td><td>policy_to_industry</td><td>0.86</td><td>澳琴文旅联动与客流/通关政策协同影响本地商户</td></tr><tr><td>fed_press</td><td>boe_news</td><td>corroborates</td><td>0.85</td><td>主要央行监管与金融稳定议题互相印证</td></tr><tr><td>arxiv_cl</td><td>huggingface_blog</td><td>upstream_downstream</td><td>0.85</td><td>计算语言学前沿论文转化为开源 NLP/LLM 实践</td></tr><tr><td>arxiv_sd</td><td>arxiv_cl</td><td>overlaps</td><td>0.84</td><td>语音与自然语言学科交叉（ASR/TTS/Audio-LLM 同题去重）</td></tr><tr><td>hkma_press_zh</td><td>hk_sfc</td><td>corroborates</td><td>0.84</td><td>香港金管局与证监会就银行/证券监管动态互相印证</td></tr><tr><td>hengqin_gov_official</td><td>gd_gba_news</td><td>corroborates</td><td>0.84</td><td>横琴合作区官网与广东省大湾区门户政策信息交叉印证</td></tr><tr><td>arxiv_ai</td><td>arxiv_cl</td><td>overlaps</td><td>0.83</td><td>arXiv AI 与计算语言学交叉（Agent/LLM 论文同题去重）</td></tr><tr><td>hkma_press_zh</td><td>macau_gov</td><td>policy_to_industry</td><td>0.82</td><td>港澳金融监管协同与跨境支付政策联动</td></tr><tr><td>openai_news</td><td>hn_rss</td><td>upstream_downstream</td><td>0.82</td><td>AI 实验室一手发布引发开发者社区深度讨论与实测</td></tr><tr><td>openai_news</td><td>simon_willison</td><td>upstream_downstream</td><td>0.81</td><td>AI 实验室发布后由资深工程师迅速实测并拆解局限</td></tr><tr><td>usgs_m45</td><td>hko_warn</td><td>sensor_to_impact</td><td>0.8</td><td>全球地震传感监测辅助评估珠江口及周边灾害风险</td></tr><tr><td>openai_news</td><td>huggingface_blog</td><td>overlaps</td><td>0.8</td><td>前沿闭源模型发布与开源生态复现同题对比</td></tr><tr><td>hn_rss</td><td>lobsters_rss</td><td>corroborates</td><td>0.8</td><td>双独立技术社区交叉印证工程与一人公司趋势</td></tr><tr><td>worldbank_api</td><td>un_news_zh</td><td>corroborates</td><td>0.8</td><td>世界银行发展报告与联合国中文全球议题交叉印证</td></tr><tr><td>cisa_advisories</td><td>cloudflare_blog</td><td>upstream_downstream</td><td>0.8</td><td>CISA 漏洞预警与 Cloudflare 网络实测威胁分析联动</td></tr><tr><td>cisa_advisories</td><td>github_blog</td><td>policy_to_industry</td><td>0.78</td><td>网络安全预警推动开源供应链安全修补实践</td></tr><tr><td>github_blog</td><td>hn_rss</td><td>upstream_downstream</td><td>0.78</td><td>GitHub 官方工程特性发布传导至开发者社区</td></tr><tr><td>boe_news</td><td>hkma_press_zh</td><td>macro_to_market</td><td>0.76</td><td>全球央行政策向区域金融监管/市场传导</td></tr><tr><td>bis_speeches</td><td>hkma_press_zh</td><td>macro_to_market</td><td>0.76</td><td>全球央行政策向区域金融监管/市场传导</td></tr><tr><td>fed_press</td><td>hk_sfc</td><td>macro_to_market</td><td>0.76</td><td>全球央行政策向区域金融监管/市场传导</td></tr><tr><td>boe_news</td><td>hk_sfc</td><td>macro_to_market</td><td>0.76</td><td>全球央行政策向区域金融监管/市场传导</td></tr><tr><td>bis_speeches</td><td>hk_sfc</td><td>macro_to_market</td><td>0.76</td><td>全球央行政策向区域金融监管/市场传导</td></tr><tr><td>usgs_m45</td><td>macau_gov</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>hko_warn</td><td>hk_gov</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>usgs_m45</td><td>hk_gov</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>gdacs_rss</td><td>macau_gov</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>gdacs_rss</td><td>hk_gov</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>hko_warn</td><td>hengqin_gov_official</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>hko_warn</td><td>gd_gba_news</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>usgs_m45</td><td>hengqin_gov_official</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>usgs_m45</td><td>gd_gba_news</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>gdacs_rss</td><td>hengqin_gov_official</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>gdacs_rss</td><td>gd_gba_news</td><td>sensor_to_impact</td><td>0.74</td><td>灾害/气象传感向港澳地方政务与出行民生传导</td></tr><tr><td>un_news_zh</td><td>fed_press</td><td>macro_to_market</td><td>0.72</td><td>全球地缘与宏观经贸信号影响主要央行风险评估</td></tr><tr><td>hn_rss</td><td>simon_willison</td><td>corroborates</td><td>0.72</td><td>同赛道同领域（solopreneur/tech_community）自动推断独立印证</td></tr><tr><td>fed_press</td><td>bis_speeches</td><td>corroborates</td><td>0.72</td><td>同赛道同领域（macro_ai/central_bank）自动推断独立印证</td></tr><tr><td>boe_news</td><td>bis_speeches</td><td>corroborates</td><td>0.72</td><td>同赛道同领域（macro_ai/central_bank）自动推断独立印证</td></tr><tr><td>cisa_advisories</td><td>cloudflare_blog</td><td>corroborates</td><td>0.72</td><td>同赛道同领域（macro_ai/cybersecurity）自动推断独立印证</td></tr><tr><td>lobsters_rss</td><td>simon_willison</td><td>corroborates</td><td>0.72</td><td>同赛道同领域（solopreneur/tech_community）自动推断独立印证</td></tr><tr><td>hk_gov</td><td>hengqin_gov_official</td><td>corroborates</td><td>0.72</td><td>同赛道同领域（gba/policy）自动推断独立印证</td></tr><tr><td>hk_gov</td><td>gd_gba_news</td><td>corroborates</td><td>0.72</td><td>同赛道同领域（gba/policy）自动推断独立印证</td></tr><tr><td>fed_press</td><td>github_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>boe_news</td><td>github_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>un_news_zh</td><td>github_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>cisa_advisories</td><td>github_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>fed_press</td><td>openai_news</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>boe_news</td><td>openai_news</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>un_news_zh</td><td>openai_news</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>cisa_advisories</td><td>openai_news</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>bis_speeches</td><td>github_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>worldbank_api</td><td>github_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>arxiv_ai</td><td>github_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>fed_press</td><td>cloudflare_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>boe_news</td><td>cloudflare_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>un_news_zh</td><td>cloudflare_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>bis_speeches</td><td>openai_news</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>worldbank_api</td><td>openai_news</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>arxiv_ai</td><td>openai_news</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>bis_speeches</td><td>cloudflare_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>worldbank_api</td><td>cloudflare_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>arxiv_ai</td><td>cloudflare_blog</td><td>upstream_downstream</td><td>0.7</td><td>同赛道（macro_ai）T0 官方源向 T1 社区/解读源传导</td></tr><tr><td>hk_gov</td><td>hkma_press_zh</td><td>overlaps</td><td>0.68</td><td>同赛道（gba）多源同题覆盖去重</td></tr><tr><td>hk_gov</td><td>hkcert_alerts</td><td>overlaps</td><td>0.68</td><td>同赛道（gba）多源同题覆盖去重</td></tr><tr><td>github_blog</td><td>openai_news</td><td>overlaps</td><td>0.68</td><td>同赛道（macro_ai）多源同题覆盖去重</td></tr><tr><td>hkma_press_zh</td><td>hkcert_alerts</td><td>overlaps</td><td>0.68</td><td>同赛道（gba）多源同题覆盖去重</td></tr><tr><td>hko_warn</td><td>usgs_m45</td><td>overlaps</td><td>0.68</td><td>同赛道（weather）多源同题覆盖去重</td></tr><tr><td>fed_press</td><td>un_news_zh</td><td>overlaps</td><td>0.68</td><td>同赛道（macro_ai）多源同题覆盖去重</td></tr><tr><td>fed_press</td><td>cisa_advisories</td><td>overlaps</td><td>0.68</td><td>同赛道（macro_ai）多源同题覆盖去重</td></tr><tr><td>boe_news</td><td>un_news_zh</td><td>overlaps</td><td>0.68</td><td>同赛道（macro_ai）多源同题覆盖去重</td></tr><tr><td>boe_news</td><td>cisa_advisories</td><td>overlaps</td><td>0.68</td><td>同赛道（macro_ai）多源同题覆盖去重</td></tr><tr><td>un_news_zh</td><td>cisa_advisories</td><td>overlaps</td><td>0.68</td><td>同赛道（macro_ai）多源同题覆盖去重</td></tr><tr><td>hk_gov</td><td>hk_sfc</td><td>overlaps</td><td>0.68</td><td>同赛道（gba）多源同题覆盖去重</td></tr></tbody></table><h3>覆盖矩阵 / 过滤统计</h3><pre>{
+ &quot;coverage_matrix&quot;: {
+  &quot;regions&quot;: [
+   {
+    &quot;id&quot;: &quot;macau&quot;,
+    &quot;label&quot;: &quot;澳门&quot;
+   },
+   {
+    &quot;id&quot;: &quot;hk&quot;,
+    &quot;label&quot;: &quot;香港&quot;
+   },
+   {
+    &quot;id&quot;: &quot;gba&quot;,
+    &quot;label&quot;: &quot;大湾区&quot;
+   },
+   {
+    &quot;id&quot;: &quot;us_eu&quot;,
+    &quot;label&quot;: &quot;欧美&quot;
+   },
+   {
+    &quot;id&quot;: &quot;global&quot;,
+    &quot;label&quot;: &quot;全球&quot;
+   }
+  ],
+  &quot;domains&quot;: [
+   {
+    &quot;id&quot;: &quot;academia_ai&quot;,
+    &quot;label&quot;: &quot;AI 学术&quot;
+   },
+   {
+    &quot;id&quot;: &quot;academia_audio&quot;,
+    &quot;label&quot;: &quot;语音学术&quot;
+   },
+   {
+    &quot;id&quot;: &quot;academia_nlp&quot;,
+    &quot;label&quot;: &quot;NLP 学术&quot;
+   },
+   {
+    &quot;id&quot;: &quot;ai_lab&quot;,
+    &quot;label&quot;: &quot;AI 实验室&quot;
+   },
+   {
+    &quot;id&quot;: &quot;ai_tts_oss&quot;,
+    &quot;label&quot;: &quot;AI/TTS 开源&quot;
+   },
+   {
+    &quot;id&quot;: &quot;central_bank&quot;,
+    &quot;label&quot;: &quot;全球央行&quot;
+   },
+   {
+    &quot;id&quot;: &quot;cybersecurity&quot;,
+    &quot;label&quot;: &quot;网络安全&quot;
+   },
+   {
+    &quot;id&quot;: &quot;disaster&quot;,
+    &quot;label&quot;: &quot;地震灾害&quot;
+   },
+   {
+    &quot;id&quot;: &quot;finance&quot;,
+    &quot;label&quot;: &quot;金融监管&quot;
+   },
+   {
+    &quot;id&quot;: &quot;geopolitics&quot;,
+    &quot;label&quot;: &quot;地缘与国际&quot;
+   },
+   {
+    &quot;id&quot;: &quot;macro_dev&quot;,
+    &quot;label&quot;: &quot;宏观发展&quot;
+   },
+   {
+    &quot;id&quot;: &quot;policy&quot;,
+    &quot;label&quot;: &quot;官方政策&quot;
+   },
+   {
+    &quot;id&quot;: &quot;tech_community&quot;,
+    &quot;label&quot;: &quot;技术社区&quot;
+   },
+   {
+    &quot;id&quot;: &quot;tech_oss&quot;,
+    &quot;label&quot;: &quot;工程开源&quot;
+   },
+   {
+    &quot;id&quot;: &quot;tourism&quot;,
+    &quot;label&quot;: &quot;文旅商户&quot;
+   },
+   {
+    &quot;id&quot;: &quot;weather&quot;,
+    &quot;label&quot;: &quot;气象预警&quot;
+   }
+  ],
+  &quot;cells&quot;: {
+   &quot;hk&quot;: {
+    &quot;weather&quot;: 1,
+    &quot;finance&quot;: 2,
+    &quot;policy&quot;: 1,
+    &quot;cybersecurity&quot;: 1
+   },
+   &quot;macau&quot;: {
+    &quot;policy&quot;: 1,
+    &quot;tourism&quot;: 1
+   },
+   &quot;us_eu&quot;: {
+    &quot;central_bank&quot;: 2,
+    &quot;cybersecurity&quot;: 1,
+    &quot;ai_lab&quot;: 1
+   },
+   &quot;global&quot;: {
+    &quot;disaster&quot;: 2,
+    &quot;central_bank&quot;: 1,
+    &quot;macro_dev&quot;: 1,
+    &quot;academia_audio&quot;: 1,
+    &quot;academia_nlp&quot;: 1,
+    &quot;academia_ai&quot;: 1,
+    &quot;geopolitics&quot;: 1,
+    &quot;ai_tts_oss&quot;: 1,
+    &quot;tech_oss&quot;: 1,
+    &quot;cybersecurity&quot;: 1,
+    &quot;tech_community&quot;: 3
+   },
+   &quot;gba&quot;: {
+    &quot;policy&quot;: 2
+   }
+  },
+  &quot;gap_regions&quot;: [
+   &quot;中国内地&quot;,
+   &quot;亚太&quot;
+  ]
+ },
+ &quot;filter_stats&quot;: {
+  &quot;daily_active_cap&quot;: 40,
+  &quot;per_source_daily_cap&quot;: 8,
+  &quot;max_category_share&quot;: 0.45,
+  &quot;min_local_reserved_ratio&quot;: 0.3,
+  &quot;min_local_reserved_count&quot;: 6,
+  &quot;today_local_target&quot;: 12,
+  &quot;today_local_active_count&quot;: 0,
+  &quot;today_local_shortfall&quot;: 12,
+  &quot;error_backoff_threshold&quot;: 3,
+  &quot;class_c_disable_threshold&quot;: 5,
+  &quot;today_active_count&quot;: 0,
+  &quot;内部资料湖_stages&quot;: {
+   &quot;tier1_dup&quot;: 5,
+   &quot;tier1_filtered&quot;: 3,
+   &quot;tier1_gated&quot;: 24,
+   &quot;tier2_active&quot;: 43,
+   &quot;tier2_low&quot;: 17,
+   &quot;tier2_quota&quot;: 10,
+   &quot;tier2_scheduled&quot;: 1
+  },
+  &quot;observation_pool&quot;: {},
+  &quot;funnel_latest&quot;: {
+   &quot;degrade&quot;: 1,
+   &quot;observe&quot;: 2,
+   &quot;pass&quot;: 17
+  }
+ }
+}</pre><h2>5. 预测复盘（/api/predictions）</h2><table><tr><td>v3_export_file</td><td>&lt;本地路径略&gt;</td></tr><tr><td>as_of</td><td>2026-12-20</td></tr><tr><td>total</td><td>10</td></tr><tr><td>open_count</td><td>8</td></tr><tr><td>resolved_count</td><td>2</td></tr><tr><td>overdue_count</td><td>0</td></tr><tr><td>mean_brier</td><td>0.3125</td></tr><tr><td>strategist_brier</td><td>None</td></tr><tr><td>strategist_scored_count</td><td>0</td></tr><tr><td>auto_brier</td><td>0.3125</td></tr><tr><td>auto_scored_count</td><td>2</td></tr><tr><td>brier_skill</td><td>-0.25</td></tr><tr><td>hit_count</td><td>1</td></tr><tr><td>hit_eligible</td><td>2</td></tr><tr><td>hit_rate</td><td>0.5</td></tr><tr><td>sample_warning</td><td>当前已结算样本量仅 2 条（统计显著性通常需 100+ 条），Brier 分数与校准曲线仅作过程复盘参考，切勿过度解读。</td></tr><tr><td>legacy_ledger_count</td><td>8</td></tr></table><h3>预测记录</h3><table><thead><tr><th>id</th><th>domain</th><th>claim</th><th>probability</th><th>horizon</th><th>status</th><th>outcome</th><th>error_probability</th><th>failure_mode</th></tr></thead><tbody><tr><td>PRED-20261123-01</td><td>macro_market</td><td>2026-11-24 南方中证通信服务ETF联接A（020704）净值上涨接近 +3.0%（事件驱动修正版判断）</td><td>0.65</td><td>2026-11-24</td><td>resolved</td><td>0</td><td></td><td></td></tr><tr><td>PRED-20261125-02</td><td>macro_market</td><td>2026-11-26 南方中证通信服务ETF联接A（020704）超跌微弹收涨（预测 +0.5%）</td><td>0.55</td><td>2026-11-26</td><td>resolved</td><td>1</td><td></td><td></td></tr><tr><td>PRED-20261219-03</td><td>tts_opensource</td><td>到 2026-12-31，至少一家主流商用 TTS（ElevenLabs/OpenAI/Azure/Google Cloud）官方文档明确将粤语（Cantonese / yue）列为支持语言</td><td>0.6</td><td>2026-12-31</td><td>open</td><td>None</td><td></td><td></td></tr><tr><td>PRED-20261219-04</td><td>macau_exam</td><td>到 2027-02-28，澳门保安部队第 36 届保安学员招考专页会更新为第 36 届正式常识测试范围（替代目前沿用的第 35 届页面）</td><td>0.7</td><td>2027-02-28</td><td>open</td><td>None</td><td></td><td></td></tr><tr><td>PRED-20261219-05</td><td>solopreneur</td><td>1 周轻 MVP（功夫动物盲盒 × 星座/MBTI × 澳门粤语嘴硬心软分享卡）在 5–10 位朋友内测 3 天内自然转发率 &gt;= 30%</td><td>0.45</td><td>2027-01-15</td><td>open</td><td>None</td><td></td><td></td></tr><tr><td>PRED-THK-3A362FEB</td><td>weather</td><td>未来 48 小时（至 2026-12-21）内，澳门实况气温曾 &lt;=11.0°C 或 SMG/HKO 发出 &gt;=1 项官方寒冷/强季候风警告。</td><td>0.45</td><td>2026-12-21</td><td>open</td><td>None</td><td>0.45</td><td>冬季冷锋实际过境强度弱于预期，未触发 SMG/HKO 官方警告阈值且低温维持在 11.0°C 以上。</td></tr><tr><td>PRED-LIV-20261219</td><td>livelihood</td><td>未来 30 天（至 2027-01-18）内，香港官方最新一期失业率（HK C&amp;SD 210-06101）较当前基线波动不超过 ±0.4 个百分点，且澳门 DSAL / gov.mo 发布 &gt;=1 项官方就业或培训通告。</td><td>0.68</td><td>2027-01-18</td><td>open</td><td>None</td><td>0.32</td><td>单源摘要信息不全或标题语境缺失导致误判。</td></tr><tr><td>PRED-MAC-20261219</td><td>macro</td><td>未来 30 天（至 2027-01-18）内，横琴粤澳深合区或澳门特区政府发布至少 1 项与保障性租赁住房、跨境产业扶持或就业相关的官方执行通知。</td><td>0.62</td><td>2027-01-18</td><td>open</td><td>None</td><td>0.38</td><td>滞后年度统计与即时新闻混用、或政策解读稿先于执行细则落地。</td></tr><tr><td>PRED-MKT-20261219</td><td>market</td><td>恒生指数（hkHSI）在2027年1月2日或之前至少一个交易日收盘价高于2026年12月18日收盘价22006.64点。</td><td>0.55</td><td>2027-01-02</td><td>open</td><td>None</td><td>0.45</td><td>单一报价源滞后或汇率折算口径切换导致收益失真。</td></tr><tr><td>PRED-WX-20261219</td><td>weather</td><td>未来 48 小时（至 2026-12-21）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。</td><td>0.45</td><td>2026-12-21</td><td>open</td><td>None</td><td>0.45</td><td>气象/地震源延迟或远区事件被误读为澳门本地预警。</td></tr></tbody></table><h2>6. 自检 / 路由契约</h2><h3>self-audit 关键字段</h3><pre>{
+ &quot;ok&quot;: true,
+ &quot;checked_at&quot;: &quot;2026-12-20 07:18:25&quot;,
+ &quot;date&quot;: &quot;2026-12-20&quot;,
+ &quot;db_bytes&quot;: 1589248,
+ &quot;db_read_only&quot;: true,
+ &quot;ro_mode_note&quot;: &quot;mode=ro&quot;,
+ &quot;schema_drift&quot;: {
+  &quot;missing_tables&quot;: [],
+  &quot;missing_prediction_cols&quot;: [],
+  &quot;thinking_cards_total&quot;: 3,
+  &quot;thinking_cards_with_anti_patterns&quot;: 3
+ },
+ &quot;pipeline&quot;: {
+  &quot;runs_sampled&quot;: 2,
+  &quot;runs_ok&quot;: 2,
+  &quot;success_rate_pct&quot;: 100.0,
+  &quot;last_run&quot;: {
+   &quot;id&quot;: &quot;RUN-20261220-070633-7edb&quot;,
+   &quot;started_at&quot;: &quot;2026-12-20 07:06:33&quot;,
+   &quot;status&quot;: &quot;ok&quot;,
+   &quot;sources_ok&quot;: 27,
+   &quot;sources_err&quot;: 0,
+   &quot;fetched_raw&quot;: 84,
+   &quot;new_items&quot;: 75,
+   &quot;low_priority_items&quot;: 35
+  }
+ },
+ &quot;sources&quot;: {
+  &quot;total&quot;: 29,
+  &quot;enabled&quot;: 27,
+  &quot;ok&quot;: 27,
+  &quot;error&quot;: 0,
+  &quot;zero_enabled_categories&quot;: [],
+  &quot;disabled_by_category&quot;: {
+   &quot;general&quot;: [
+    &quot;legacy_intel_db&quot;,
+    &quot;legacy_insight_card&quot;
+   ]
+  },
+  &quot;by_category&quot;: {
+   &quot;macau_exam&quot;: {
+    &quot;total&quot;: 2,
+    &quot;enabled&quot;: 2,
+    &quot;items&quot;: 11
+   },
+   &quot;gba&quot;: {
+    &quot;total&quot;: 6,
+    &quot;enabled&quot;: 6,
+    &quot;items&quot;: 22
+   },
+   &quot;tts_opensource&quot;: {
+    &quot;total&quot;: 3,
+    &quot;enabled&quot;: 3,
+    &quot;items&quot;: 14
+   },
+   &quot;solopreneur&quot;: {
+    &quot;total&quot;: 3,
+    &quot;enabled&quot;: 3,
+    &quot;items&quot;: 14
+   },
+   &quot;macro_ai&quot;: {
+    &quot;total&quot;: 10,
+    &quot;enabled&quot;: 10,
+    &quot;items&quot;: 31
+   },
+   &quot;general&quot;: {
+    &quot;total&quot;: 2,
+    &quot;enabled&quot;: 0,
+    &quot;items&quot;: 0
+   },
+   &quot;weather&quot;: {
+    &quot;total&quot;: 3,
+    &quot;enabled&quot;: 3,
+    &quot;items&quot;: 8
+   }
+  }
+ },
+ &quot;radar&quot;: {
+  &quot;pending&quot;: 13,
+  &quot;approved&quot;: 0,
+  &quot;rejected&quot;: 0,
+  &quot;approval_rate_pct&quot;: null
+ },
+ &quot;intel_counts&quot;: {
+  &quot;active&quot;: 43,
+  &quot;archived&quot;: 1,
+  &quot;low_priority&quot;: 50,
+  &quot;scheduled&quot;: 1
+ },
+ &quot;llm&quot;: {
+  &quot;total_ok&quot;: 92,
+  &quot;total_err&quot;: 1,
+  &quot;error_rate_pct&quot;: 1.08,
+  &quot;avg_latency_ms&quot;: 1330
+ },
+ &quot;analysts_performance&quot;: [
+  {
+   &quot;role_id&quot;: &quot;source_auditor&quot;,
+   &quot;role_name&quot;: &quot;信源审查与去重聚类员&quot;,
+   &quot;mode&quot;: &quot;partial_llm&quot;,
+   &quot;llm_ok&quot;: 8,
+   &quot;skipped_gate&quot;: 0,
+   &quot;fallback&quot;: 67,
+   &quot;processed&quot;: 84,
+   &quot;passed&quot;: 75,
+   &quot;degraded&quot;: 9,
+   &quot;failed&quot;: 0,
+   &quot;avg_score&quot;: 89.8,
+   &quot;summary&quot;: &quot;处理 84 / 通过 75 / 降级或去重 9 / 失败 0 · LLM 8 / 门控省流 0 / 规则 67 · 均分 89.8&quot;
+  },
+  {
+   &quot;role_id&quot;: &quot;fact_extractor&quot;,
+   &quot;role_name&quot;: &quot;事实与情绪提炼员&quot;,
+   &quot;mode&quot;: &quot;partial_llm&quot;,
+   &quot;llm_ok&quot;: 8,
+   &quot;skipped_gate&quot;: 0,
+   &quot;fallback&quot;: 67,
+   &quot;processed&quot;: 75,
+   &quot;passed&quot;: 8,
+   &quot;degraded&quot;: 67,
+   &quot;failed&quot;: 0,
+   &quot;avg_score&quot;: 41.6,
+   &quot;summary&quot;: &quot;处理 75 / 通过 8 / 降级或去重 67 / 失败 0 · LLM 8 / 门控省流 0 / 规则 67 · 均分 41.6 · 活跃均分 56.8&quot;
+  },
+  {
+   &quot;role_id&quot;: &quot;risk_modeler&quot;,
+   &quot;role_name&quot;: &quot;避坑与思维模型分析员&quot;,
+   &quot;mode&quot;: &quot;partial_llm&quot;,
+   &quot;llm_ok&quot;: 5,
+   &quot;skipped_gate&quot;: 17,
+   &quot;fallback&quot;: 53,
+   &quot;processed&quot;: 75,
+   &quot;passed&quot;: 5,
+   &quot;degraded&quot;: 70,
+   &quot;failed&quot;: 0,
+   &quot;avg_score&quot;: 46.5,
+   &quot;summary&quot;: &quot;处理 75 / 通过 5 / 降级或去重 70 / 失败 0 · LLM 5 / 门控省流 17 / 规则 53 · 均分 46.5&quot;
+  },
+  {
+   &quot;role_id&quot;: &quot;sweetener_scout&quot;,
+   &quot;role_name&quot;: &quot;小甜头与综合评分员&quot;,
+   &quot;mode&quot;: &quot;partial_llm&quot;,
+   &quot;llm_ok&quot;: 5,
+   &quot;skipped_gate&quot;: 17,
+   &quot;fallback&quot;: 53,
+   &quot;processed&quot;: 75,
+   &quot;passed&quot;: 43,
+   &quot;degraded&quot;: 32,
+   &quot;failed&quot;: 0,
+   &quot;avg_score&quot;: 62.7,
+   &quot;summary&quot;: &quot;处理 75 / 通过 43 / 降级或去重 32 / 失败 0 · LLM 5 / 门控省流 17 / 规则 53 · 均分 62.7&quot;
+  }
+ ],
+ &quot;livelihood&quot;: {
+  &quot;available&quot;: true,
+  &quot;date&quot;: &quot;2026-12-19&quot;,
+  &quot;alert_lamp&quot;: &quot;gray&quot;,
+  &quot;sample_size&quot;: 12,
+  &quot;pressure_index&quot;: 41.5,
+  &quot;age_hours&quot;: 13.5
+ },
+ &quot;predictions&quot;: {
+  &quot;total&quot;: 10,
+  &quot;open&quot;: 8,
+  &quot;resolved&quot;: 2,
+  &quot;overdue&quot;: 0,
+  &quot;sqlite_total&quot;: 5,
+  &quot;sqlite_resolved&quot;: 0,
+  &quot;legacy_total&quot;: 5,
+  &quot;legacy_resolved&quot;: 2,
+  &quot;mean_brier&quot;: 0.3125,
+  &quot;strategist_brier&quot;: null,
+  &quot;auto_brier&quot;: 0.3125,
+  &quot;thk_open_count&quot;: 1,
+  &quot;auto_open_count&quot;: 7,
+  &quot;earliest_open_horizon&quot;: &quot;2026-12-21&quot;</pre><h3>/api/routes</h3><pre>{
+ &quot;public_get&quot;: [
+  &quot;/api/public/overview&quot;,
+  &quot;/api/public/intel&quot;,
+  &quot;/api/public/intel/&lt;id&gt;&quot;,
+  &quot;/api/public/thinking&quot;,
+  &quot;/api/public/thinking/&lt;id&gt;&quot;,
+  &quot;/api/public/briefs&quot;,
+  &quot;/api/public/briefs/&lt;id&gt;&quot;,
+  &quot;/api/public/weather&quot;,
+  &quot;/api/public/world-stats&quot;,
+  &quot;/api/public/livelihood&quot;,
+  &quot;/api/public/actors&quot;,
+  &quot;/api/public/market&quot;,
+  &quot;/api/public/predictions&quot;,
+  &quot;/api/public/exam&quot;,
+  &quot;/api/public/podcast&quot;,
+  &quot;/api/public/ecosystem&quot;,
+  &quot;/api/public/deepread&quot;,
+  &quot;/api/public/podcast/audio/&lt;filename&gt;&quot;,
+  &quot;/api/public/transmissions&quot;
+ ],
+ &quot;admin_get&quot;: [
+  &quot;/api/health&quot;,
+  &quot;/api/overview&quot;,
+  &quot;/api/intel&quot;,
+  &quot;/api/intel/&lt;id&gt;&quot;,
+  &quot;/api/sources&quot;,
+  &quot;/api/radar&quot;,
+  &quot;/api/radar/network&quot;,
+  &quot;/api/analysts&quot;,
+  &quot;/api/runs&quot;,
+  &quot;/api/backups&quot;,
+  &quot;/api/podcast/latest&quot;,
+  &quot;/api/research/templates&quot;,
+  &quot;/api/briefs&quot;,
+  &quot;/api/briefs/&lt;id&gt;&quot;,
+  &quot;/api/raw-lake/search&quot;,
+  &quot;/api/funnel&quot;,
+  &quot;/api/predictions&quot;,
+  &quot;/api/weather&quot;,
+  &quot;/api/market&quot;,
+  &quot;/api/actors&quot;,
+  &quot;/api/world-stats&quot;,
+  &quot;/api/livelihood&quot;,
+  &quot;/api/thinking&quot;,
+  &quot;/api/self-audit&quot;,
+  &quot;/api/swarm/registry&quot;,
+  &quot;/api/anti-patterns&quot;,
+  &quot;/api/exam/master&quot;,
+  &quot;/api/exam/questions&quot;,
+  &quot;/api/workflow&quot;,
+  &quot;/api/architecture&quot;,
+  &quot;/api/routes&quot;
+ ],
+ &quot;admin_post&quot;: [
+  &quot;/api/pipeline/run&quot;,
+  &quot;/api/radar/batch&quot;,
+  &quot;/api/radar/&lt;id&gt;/preview&quot;,
+  &quot;/api/radar/&lt;id&gt;/action&quot;,
+  &quot;/api/radar/relations&quot;,
+  &quot;/api/radar/relations/infer&quot;,
+  &quot;/api/backups/create&quot;,
+  &quot;/api/bridge/podcast-draft&quot;,
+  &quot;/api/feedback&quot;,
+  &quot;/api/research&quot;,
+  &quot;/api/research/&lt;id&gt;/to-intel&quot;,
+  &quot;/api/research/&lt;id&gt;/to-prediction&quot;,
+  &quot;/api/predictions&quot;,
+  &quot;/api/predictions/&lt;id&gt;/resolve&quot;,
+  &quot;/api/weather/refresh&quot;,
+  &quot;/api/market/refresh&quot;,
+  &quot;/api/thinking/generate&quot;,
+  &quot;/api/thinking/&lt;id&gt;/to-prediction&quot;,
+  &quot;/api/sources&quot;,
+  &quot;/api/sources/&lt;id&gt;/toggle&quot;,
+  &quot;/api/swarm/roles/propose&quot;,
+  &quot;/api/swarm/roles/&lt;id&gt;/trial-eval&quot;,
+  &quot;/api/swarm/roles/&lt;id&gt;/transition&quot;
+ ],
+ &quot;v5_get&quot;: [
+  &quot;/api/v5/dashboard&quot;
+ ],
+ &quot;v5_post&quot;: [
+  &quot;/api/v5/funnel/run&quot;,
+  &quot;/api/v5/lifecycle/sweep&quot;,
+  &quot;/api/v5/observation/add&quot;,
+  &quot;/api/v5/observation/evidence&quot;,
+  &quot;/api/v5/observation/evaluate&quot;,
+  &quot;/api/v5/source-reputation/update&quot;,
+  &quot;/api/v5/thesis/event&quot;,
+  &quot;/api/v5/red-blue/run&quot;,
+  &quot;/api/v5/proposals&quot;,
+  &quot;/api/v5/proposals/&lt;id&gt;/decide&quot;,
+  &quot;/api/v5/workstreams&quot;,
+  &quot;/api/v5/workstreams/&lt;id&gt;/transition&quot;,
+  &quot;/api/v5/workstreams/&lt;id&gt;/experiments&quot;,
+  &quot;/api/v5/experiments/&lt;id&gt;/approve&quot;,
+  &quot;/api/v5/experiments/&lt;id&gt;/outcome&quot;,
+  &quot;/api/v5/workstreams/&lt;id&gt;/liquidation&quot;,
+  &quot;/api/v5/liquidations/&lt;id&gt;/decide&quot;,
+  &quot;/api/v5/lab/event&quot;,
+  &quot;/api/v5/lab/drill&quot;,
+  &quot;/api/v5/revival/evaluate&quot;,
+  &quot;/api/v5/revival/&lt;id&gt;/decide&quot;,
+  &quot;/api/v5/tombstone/check&quot;,
+  &quot;/api/v5/soft/intake&quot;,
+  &quot;/api/v5/soft/collect&quot;
+ ],
+ &quot;security_contract&quot;: {
+  &quot;public_read_only&quot;: true,
+  &quot;csrf_checks&quot;: [
+   &quot;Host&quot;,
+   &quot;Origin(incl. port)&quot;,
+   &quot;Sec-Fetch-Site&quot;
+  ],
+  &quot;max_post_bytes&quot;: 65536,
+  &quot;csp_default_src&quot;: &quot;&#x27;self&#x27;&quot;
+ }
+}</pre>
+<div class="muted" style="margin-top:20px;">END OF SNAPSHOT · fields containing token/secret/key/path were removed or redacted.</div>
+</main></body></html>
