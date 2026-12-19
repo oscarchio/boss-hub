@@ -1,6 +1,79 @@
 {
-  "generated_at": "2026-12-20 03:37 (+08)",
+  "generated_at": "2026-12-20 06:33 (+08)",
   "overview": {
+    "countdown": {
+      "visible": true,
+      "expired": false,
+      "title": "距离 12/23 保安学员交表",
+      "deadline_iso": "2026-12-23T17:45:00+08:00",
+      "deadline_date": "2026-12-23",
+      "note": "截止时刻：2026-12-23 17:45（澳门时间）",
+      "days_left": 3,
+      "hours_left": 83
+    },
+    "top3_today": [
+      {
+        "id": "IN-20261217-0c103f73",
+        "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+        "one_liner": "Project Alicization 技术报告介绍 ALICE 模块化全双工语音运行时：在 FDB v1-v3 上打断响应达 90.5%、实时对话 4.212/5、首音频 p50 为 0.5…",
+        "category": "tts_opensource",
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_summary": "自身 / 澳门/社区 / 世界",
+        "source_name": "arXiv 语音与音频论文 (cs.SD)",
+        "source_origin_label": "一手官方",
+        "verification_code": "unverified_single",
+        "verification_label": "未核实 · 单一来源",
+        "updated_at": "2026-12-19 11:11",
+        "relation_to_me": "在澳门用 ALICE 的 Apache-2.0 运行时搭一个粤语/普通话双语的“备考口语陪练”小工具：本地跑全双工打断对话，接 emotion2vec+ 做情绪反馈，先只做 10 分钟每日打卡，验证后再考虑接入记忆模块。",
+        "counter_and_falsify": "复现时易把 FDB 打断响应 90.5% 与首音频 p50 0.589 秒当作端到端指标，但报告未说明测试硬件、并发与是否含工具调用；直接套用 DeepSeek API 或 Qwen3-Omni 分支会因模型替换导致 τ-Voice 83.4% 与 MMAU 74.3% 不可迁移，且 ALICE Memory Fast 的 26.5 ms 仅指 CPU 检索，不含写入与冲突消解。",
+        "source_url": "https://arxiv.org/abs/2612.28911v1"
+      },
+      {
+        "id": "IN-20261219-75b41c38",
+        "title": "行政長官前赴北京述職",
+        "one_liner": "香港行政长官李家超将于12月20日至22日赴北京述职，向国家领导人汇报香港各方面最新情况，行政长官办公室主任叶文娟随行；李家超离港期间由他人署理职务",
+        "category": "gba",
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "大湾区/国家",
+          "世界"
+        ],
+        "impact_summary": "自身 / 澳门/社区 / 大湾区/国家 / 世界",
+        "source_name": "香港政府新闻网（综合）",
+        "source_origin_label": "一手官方",
+        "verification_code": "unverified_single",
+        "verification_label": "未核实 · 单一来源",
+        "updated_at": "2026-12-19 11:11",
+        "relation_to_me": "在澳门备考间隙，用粤语TTS把述职新闻做成3分钟音频简报，附「随行层级/时长/署理安排」三个观察点，发到本地创业群，测试粤语AI工具链的日更小甜头。",
+        "counter_and_falsify": "若把述职当例行公事，易忽略关键验证点：12月20-22日行程仅3天、随行仅办公室主任叶文娟，未公布署理职务者姓名，无法判断是否涉及重大政策汇报；误读为政策转向信号会踩坑。",
+        "source_url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900236.htm"
+      },
+      {
+        "id": "IN-20261218-e1b06b64",
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "one_liner": "Anthropic 发布类 Rust 新语言 Rattle 研究预览版及证明助手 AnTT，其解析器经形式化验证。作者发现语法存在三处缺陷：解析器拒绝本应接受的程序，例如在字符字面量前加提示会…",
+        "category": "solopreneur",
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_summary": "自身 / 澳门/社区 / 世界",
+        "source_name": "Hacker News 前沿与一人公司",
+        "source_origin_label": "二手/社区",
+        "verification_code": "unverified_single",
+        "verification_label": "未核实 · 单一来源",
+        "updated_at": "2026-12-19 11:11",
+        "relation_to_me": "把“已验证≠无缺陷”做成粤语 TTS 小工具：用 Rattle 三处解析缺陷做最小反例，生成粤语语音讲解卡，供澳门备考者练听力、顺带科普形式化验证，低成本引流。",
+        "counter_and_falsify": "误以为“形式化验证通过=解析器无缺陷”。实际验证只保证解析器与文法规范一致，而规范本身可能写错：Rattle 在字符字面量前加提示会破坏 match，把 'a' 换成 1 却能通过，说明缺陷在规范层而非实现层，复现时需直接对照文法条款逐条构造边界用例。",
+        "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+      }
+    ],
     "rings_meta": [
       {
         "id": "self",
@@ -388,7 +461,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "IN-20261217-f000cf27",
@@ -421,36 +497,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）"
-      },
-      {
-        "id": "LEG-20261218-001",
-        "date": "2026-12-18",
-        "category": "solopreneur",
-        "title": "测试：降价评论区情绪",
-        "fact": "某产品刚买三天降两百",
-        "sentiment": "评论区八成在骂，少数在等更低价",
-        "trial_error": "首发买入容易亏",
-        "mental_model": "降价初期用户情绪是愤怒不是捡便宜",
-        "sweetener_idea": "给老客户补差价可做小甜头",
-        "tags": [
-          "测试",
-          "消费情绪"
-        ],
-        "source_name": "旧情报库/2026-12.jsonl",
-        "source_url": "https://example.com",
-        "verified": true,
-        "rings": [
-          "self",
-          "world"
-        ],
-        "ring_labels": [
-          "自身",
-          "世界"
-        ],
-        "impact_level": "提示",
-        "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "LEG-20261218-002",
@@ -483,7 +533,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 大湾区/国家 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 大湾区/国家 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "IN-20261217-182ed18e",
@@ -516,7 +569,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "IN-20261217-ebfafab3",
@@ -547,7 +603,43 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 澳门/社区（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "INS-I-0001",
+        "date": "2026-11-09",
+        "category": "general",
+        "title": "把列表第一个日期当判给日",
+        "fact": "年报里的采购列表第一个日期是展开采购日，不是判给日。",
+        "sentiment": "",
+        "trial_error": "日期字段对错｜规则：先确认列名（展开/判给/判給），拿不准写未知",
+        "mental_model": "日期字段先逐个确认列名",
+        "sweetener_idea": "",
+        "tags": [
+          "数据",
+          "I-0001",
+          "insight:mistake"
+        ],
+        "source_name": "旧洞见卡 v1",
+        "source_url": "",
+        "verified": true,
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       }
     ],
     "latest_briefs": [
@@ -597,7 +689,7 @@
     }
   },
   "intel": {
-    "total_matched": 10,
+    "total_matched": 9,
     "items": [
       {
         "id": "IN-20261217-0c103f73",
@@ -630,7 +722,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "IN-20261217-f000cf27",
@@ -663,7 +758,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "IN-20261217-182ed18e",
@@ -696,7 +794,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "IN-20261217-ebfafab3",
@@ -727,7 +828,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 澳门/社区（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "IN-20261218-e1b06b64",
@@ -760,7 +864,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "IN-20261219-75b41c38",
@@ -795,36 +902,10 @@
         ],
         "impact_level": "关注",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 大湾区/国家 → 世界（关注 · 短期）"
-      },
-      {
-        "id": "LEG-20261218-001",
-        "date": "2026-12-18",
-        "category": "solopreneur",
-        "title": "测试：降价评论区情绪",
-        "fact": "某产品刚买三天降两百",
-        "sentiment": "评论区八成在骂，少数在等更低价",
-        "trial_error": "首发买入容易亏",
-        "mental_model": "降价初期用户情绪是愤怒不是捡便宜",
-        "sweetener_idea": "给老客户补差价可做小甜头",
-        "tags": [
-          "测试",
-          "消费情绪"
-        ],
-        "source_name": "旧情报库/2026-12.jsonl",
-        "source_url": "https://example.com",
-        "verified": true,
-        "rings": [
-          "self",
-          "world"
-        ],
-        "ring_labels": [
-          "自身",
-          "世界"
-        ],
-        "impact_level": "提示",
-        "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 澳门/社区 → 大湾区/国家 → 世界（关注 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "LEG-20261218-002",
@@ -857,7 +938,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 大湾区/国家 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 大湾区/国家 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "INS-I-0001",
@@ -887,7 +971,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       },
       {
         "id": "INS-I-0002",
@@ -917,7 +1004,10 @@
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
       }
     ],
     "facets": {
@@ -931,11 +1021,11 @@
           2
         ],
         [
-          "solopreneur",
-          2
+          "gba",
+          1
         ],
         [
-          "gba",
+          "solopreneur",
           1
         ]
       ],
@@ -6366,7 +6456,7 @@
     "updated_at": "2026-12-19 17:52:21"
   },
   "deepread": {
-    "as_of": "2026-12-20 03:37",
+    "as_of": "2026-12-20 06:33",
     "has_data": true,
     "empty_reason": "",
     "dive_count": 6,
@@ -6672,7 +6762,7 @@
     "note": "以上深读由当前库内真实记录整理，事实与推断已分层标注；未核实或暂无音频的项目已如实说明。"
   },
   "transmissions": {
-    "as_of": "2026-12-20 03:37",
+    "as_of": "2026-12-20 06:33",
     "has_data": true,
     "empty_reason": "",
     "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
@@ -6881,7 +6971,7 @@
     "source_precision": {
       "multi_official_chains": 2,
       "cross_domain_chains": 1,
-      "active_intel_count": 10,
+      "active_intel_count": 9,
       "unverified_intel_count": 6,
       "lagged_annual_count": 4,
       "delayed_quote_count": 7,
