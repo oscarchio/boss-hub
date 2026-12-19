@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 06:33 (+08)",
+  "generated_at": "2026-12-20 07:07 (+08)",
   "overview": {
     "countdown": {
       "visible": true,
@@ -9,9 +9,27 @@
       "deadline_date": "2026-12-23",
       "note": "截止时刻：2026-12-23 17:45（澳门时间）",
       "days_left": 3,
-      "hours_left": 83
+      "hours_left": 82
     },
     "top3_today": [
+      {
+        "id": "IN-20261219-a47ccdc6",
+        "title": "澳門三項目榮獲“葡語都市聯盟城市獎” 發揮“精準聯繫人”作用",
+        "one_liner": "澳门特区获葡语都市联盟首次颁发的“努诺·克鲁斯·阿贝卡西斯——葡语都市联盟城市奖（文化与葡萄牙语）”，由市政署统筹申报，重点介绍中葡文化艺术节、葡韵嘉年华及“汉文文书”三项举措。该联盟共有10…",
+        "category": "gba",
+        "ring_labels": [
+          "澳门/社区"
+        ],
+        "impact_summary": "澳门/社区",
+        "source_name": "澳门特区政府新闻网",
+        "source_origin_label": "一手官方",
+        "verification_code": "unverified_single",
+        "verification_label": "未核实 · 单一来源",
+        "updated_at": "2026-12-20 07:07",
+        "relation_to_me": "借澳门获葡语都市联盟城市奖的热度，做一份《澳门葡语文化资源地图》粤语TTS音频小包：把中葡文化艺术节、葡韵嘉年华、汉文文书等本地葡语文化点位录成粤语导览音频，供游客与备考者免费听，附葡语关键词卡，低成本引流本地粤语TTS工具链。",
+        "counter_and_falsify": "易误读为澳门凭文化软实力自然获奖；实际是市政署统筹、文体局供材的申报工程，且首奖仅设“文化与葡语”一类、109会员中仅24个正式会员，把首奖当竞争强度指标会高估含金量。",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290554/"
+      },
       {
         "id": "IN-20261217-0c103f73",
         "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
@@ -19,10 +37,9 @@
         "category": "tts_opensource",
         "ring_labels": [
           "自身",
-          "澳门/社区",
           "世界"
         ],
-        "impact_summary": "自身 / 澳门/社区 / 世界",
+        "impact_summary": "自身 / 世界",
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_origin_label": "一手官方",
         "verification_code": "unverified_single",
@@ -33,45 +50,23 @@
         "source_url": "https://arxiv.org/abs/2612.28911v1"
       },
       {
-        "id": "IN-20261219-75b41c38",
-        "title": "行政長官前赴北京述職",
-        "one_liner": "香港行政长官李家超将于12月20日至22日赴北京述职，向国家领导人汇报香港各方面最新情况，行政长官办公室主任叶文娟随行；李家超离港期间由他人署理职务",
-        "category": "gba",
+        "id": "IN-20261218-d366336f",
+        "title": "【出行提示】假期將至 旅遊局提醒居民妥善規劃行程保障旅途安全",
+        "one_liner": "澳門特別行政區成立紀念日、聖誕節及元旦假期將至，是澳門居民出外旅遊高峰期。為保障旅途順利及人身財產安全，旅遊局提醒計劃外遊的居民出發前做好充分準備，購買合適旅遊保險，同時在旅途中提高安全意識…",
+        "category": "macau_exam",
         "ring_labels": [
           "自身",
-          "澳门/社区",
-          "大湾区/国家",
-          "世界"
+          "澳门/社区"
         ],
-        "impact_summary": "自身 / 澳门/社区 / 大湾区/国家 / 世界",
-        "source_name": "香港政府新闻网（综合）",
+        "impact_summary": "自身 / 澳门/社区",
+        "source_name": "澳门特区政府旅游局新闻稿 (DST)",
         "source_origin_label": "一手官方",
         "verification_code": "unverified_single",
         "verification_label": "未核实 · 单一来源",
-        "updated_at": "2026-12-19 11:11",
-        "relation_to_me": "在澳门备考间隙，用粤语TTS把述职新闻做成3分钟音频简报，附「随行层级/时长/署理安排」三个观察点，发到本地创业群，测试粤语AI工具链的日更小甜头。",
-        "counter_and_falsify": "若把述职当例行公事，易忽略关键验证点：12月20-22日行程仅3天、随行仅办公室主任叶文娟，未公布署理职务者姓名，无法判断是否涉及重大政策汇报；误读为政策转向信号会踩坑。",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900236.htm"
-      },
-      {
-        "id": "IN-20261218-e1b06b64",
-        "title": "Three bugs in Anthropic's verified Rattle parser",
-        "one_liner": "Anthropic 发布类 Rust 新语言 Rattle 研究预览版及证明助手 AnTT，其解析器经形式化验证。作者发现语法存在三处缺陷：解析器拒绝本应接受的程序，例如在字符字面量前加提示会…",
-        "category": "solopreneur",
-        "ring_labels": [
-          "自身",
-          "澳门/社区",
-          "世界"
-        ],
-        "impact_summary": "自身 / 澳门/社区 / 世界",
-        "source_name": "Hacker News 前沿与一人公司",
-        "source_origin_label": "二手/社区",
-        "verification_code": "unverified_single",
-        "verification_label": "未核实 · 单一来源",
-        "updated_at": "2026-12-19 11:11",
-        "relation_to_me": "把“已验证≠无缺陷”做成粤语 TTS 小工具：用 Rattle 三处解析缺陷做最小反例，生成粤语语音讲解卡，供澳门备考者练听力、顺带科普形式化验证，低成本引流。",
-        "counter_and_falsify": "误以为“形式化验证通过=解析器无缺陷”。实际验证只保证解析器与文法规范一致，而规范本身可能写错：Rattle 在字符字面量前加提示会破坏 match，把 'a' 换成 1 却能通过，说明缺陷在规范层而非实现层，复现时需直接对照文法条款逐条构造边界用例。",
-        "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+        "updated_at": "2026-12-20 07:07",
+        "relation_to_me": "[规则降级] 暂列为 macau_exam 备选留痕：《【出行提示】假期將至 旅遊局提醒居民妥善規劃行程保障旅途安全》，不占用播报主线名额。",
+        "counter_and_falsify": "[规则降级] 未对《【出行提示】假期將至 旅遊局提醒居民妥善規劃行程保障旅途安全》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "source_url": "https://www.dst.gov.mo/zh-hant/about-us/press-release/6b52a70ea653446ca46375b1bedd301f.html?u=6b52a70ea653446ca46375b1bedd301f"
       }
     ],
     "rings_meta": [
@@ -397,7 +392,7 @@
       }
     ],
     "freshness": {
-      "intel_updated_at": "2026-12-19 11:11:01",
+      "intel_updated_at": "2026-12-20 07:07:24",
       "weather_updated_at": "2026-12-19 17:49:08",
       "livelihood_updated_at": "2026-12-19 17:48:59",
       "world_stats_updated_at": "2026-12-19 17:48:50"
@@ -431,212 +426,201 @@
     },
     "curated_intel": [
       {
-        "id": "IN-20261217-0c103f73",
-        "date": "2026-12-17",
-        "category": "tts_opensource",
-        "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-        "fact": "Project Alicization 技术报告介绍 ALICE 模块化全双工语音运行时：在 FDB v1-v3 上打断响应达 90.5%、实时对话 4.212/5、首音频 p50 为 0.589 秒；ALICE TTS 将三语 emotion2vec+ 准确率从 5.0-17.9% 提升至 68.1-82.1%，中文与英文 CV3-Eval Omni 情感准确率分别提升 12.7 与 8.7 个百分点，克隆相似度偏差在 0.005 内，运行时采用 Apache-2.0。",
-        "sentiment": "整体偏正面，技术指标与开源许可对语音智能体开发者具吸引力，属前沿研究进展。",
-        "trial_error": "复现时易把 FDB 打断响应 90.5% 与首音频 p50 0.589 秒当作端到端指标，但报告未说明测试硬件、并发与是否含工具调用；直接套用 DeepSeek API 或 Qwen3-Omni 分支会因模型替换导致 τ-Voice 83.4% 与 MMAU 74.3% 不可迁移，且 ALICE Memory Fast 的 26.5 ms 仅指 CPU 检索，不含写入与冲突消解。",
-        "mental_model": "全双工语音代理的关键不是单点延迟，而是“投机起草+延迟外部写入+ACP 委派长任务”的运行时分层；指标必须绑定具体模型分支与评测集，跨模型替换后需重测而非外推。",
-        "sweetener_idea": "在澳门用 ALICE 的 Apache-2.0 运行时搭一个粤语/普通话双语的“备考口语陪练”小工具：本地跑全双工打断对话，接 emotion2vec+ 做情绪反馈，先只做 10 分钟每日打卡，验证后再考虑接入记忆模块。",
+        "id": "IN-20261219-a47ccdc6",
+        "date": "2026-12-19",
+        "category": "gba",
+        "title": "澳門三項目榮獲“葡語都市聯盟城市獎” 發揮“精準聯繫人”作用",
+        "fact": "澳门特区获葡语都市联盟首次颁发的“努诺·克鲁斯·阿贝卡西斯——葡语都市联盟城市奖（文化与葡萄牙语）”，由市政署统筹申报，重点介绍中葡文化艺术节、葡韵嘉年华及“汉文文书”三项举措。该联盟共有109个会员，澳门今年4月主办第43届会员大会并当选执委会2026至2028年主席。",
+        "sentiment": "正面，属文化外交与对外交流成果，体现澳门中葡平台角色。",
+        "trial_error": "易误读为澳门凭文化软实力自然获奖；实际是市政署统筹、文体局供材的申报工程，且首奖仅设“文化与葡语”一类、109会员中仅24个正式会员，把首奖当竞争强度指标会高估含金量。",
+        "mental_model": "国际组织奖项的含金量取决于类别稀缺性、会员层级与申报主体，而非宣传口径；先查设奖年份、类别数与正式会员数，再评估背书价值。",
+        "sweetener_idea": "借澳门获葡语都市联盟城市奖的热度，做一份《澳门葡语文化资源地图》粤语TTS音频小包：把中葡文化艺术节、葡韵嘉年华、汉文文书等本地葡语文化点位录成粤语导览音频，供游客与备考者免费听，附葡语关键词卡，低成本引流本地粤语TTS工具链。",
         "tags": [
-          "全双工语音",
-          "TTS情感",
-          "开源运行时",
-          "语音智能体"
+          "澳门",
+          "葡语都市联盟",
+          "中葡平台",
+          "文化外交"
         ],
-        "source_name": "arXiv 语音与音频论文 (cs.SD)",
-        "source_url": "https://arxiv.org/abs/2612.28911v1",
+        "source_name": "澳门特区政府新闻网",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290554/",
         "verified": false,
         "rings": [
-          "self",
+          "macau"
+        ],
+        "ring_labels": [
+          "澳门/社区"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261219-d26dcbe9",
+        "date": "2026-12-19",
+        "category": "gba",
+        "title": "享免費西班牙體系專業足球訓練！琴澳青少年足球訓練基地首批球員公開選拔啟動",
+        "fact": "横琴粤澳深度合作区民生事务局自主建设的琴澳青少年足球训练基地拟于2027年1月10日启幕，即日起至2027年1月15日面向横琴户籍、横琴学籍及澳门籍青少年公开选拔U8、U10、U12、U14四组球员，入选者免费接受每周2次训练及周末比赛，引入西班牙巴塞罗那爱科诺教学方法并配西班牙常驻外教。",
+        "sentiment": "属琴澳民生文体合作动态，正面积极，但与老板成长、AI、双考等主题无直接关联。",
+        "trial_error": "易误判为“报名即入选”：实际需经1月16-17日公开选拔、1月23日至2月28日合练终筛，3月3-5日才出正式名单；且年龄按出生日期硬卡（如U10须2016.1.1-2017.12.31），横琴户籍/学籍/澳门籍三选一，错报组别或资格即被筛。",
+        "mental_model": "政府全额资助的公共青训项目，价值不在“免费”而在稀缺名额的筛选机制：先看资格硬门槛，再看两轮淘汰时间表，报名只是入场券。",
+        "sweetener_idea": "做一份《琴澳足球选拔资格自查表》粤语TTS音频版：把U8-U14出生日期硬门槛、横琴户籍/学籍/澳门籍三选一、1月16-17选拔与3月3-5出名单时间轴做成3分钟粤语语音，家长通勤时听，附报名截止提醒，免费引流到付费一对一资格核对。",
+        "tags": [
+          "琴澳合作",
+          "青少年足球",
+          "民生文体"
+        ],
+        "source_name": "澳门特区政府新闻网",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290532/",
+        "verified": false,
+        "rings": [
           "macau",
-          "world"
+          "gba_china"
         ],
         "ring_labels": [
-          "自身",
           "澳门/社区",
-          "世界"
+          "大湾区/国家"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261217-f000cf27",
-        "date": "2026-12-17",
-        "category": "tts_opensource",
-        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-        "fact": "论文分析全双工语音对话模型（MiniCPM-o 4.5、Raon-SpeechChat）的KV缓存随会话时长增长的问题，提出DuplexKV：以L0正则化目标联合训练轻量L0-Gate，并在推理时结合注意力与时间近因；另提出JET，用LLM裁判对生成回复的判定来调优门控。在Full-Duplex-Bench用户打断任务上，小预算下裁判分最高，优势随对话变长而扩大。",
-        "sentiment": "技术性正面：针对全双工语音模型缓存膨胀提出轻量方案，实验显示打断响应与长对话表现更优。",
-        "trial_error": "直接套用文本LLM的注意力+近因驱逐策略会踩坑：全双工模型静音期也在追加KV，且用户/agent token价值不同；更隐蔽的是驱逐后模型仍会抢话但回复内容空洞，而next-token loss对此几乎无感知，需用LLM裁判评估生成回复才能发现。",
-        "mental_model": "流式多模态模型的缓存压缩不能只看token级损失，要按“谁在说、说了什么、是否轮到回复”评估；用L0门控联合训练+推理期注意力/近因融合，比纯启发式驱逐更稳。",
-        "sweetener_idea": "做一份《全双工语音KV缓存驱逐避坑清单》：把DuplexKV的L0门控+注意力/近因融合思路，整理成可复用的评测脚本，重点测“抢话但内容空洞”场景，供本地粤语TTS/对话原型自测。",
+        "id": "IN-20261218-e70104ab",
+        "date": "2026-12-18",
+        "category": "gba",
+        "title": "“澳门新空间 横琴桃花源”！琴澳一体：湾区融合新样本",
+        "fact": "横琴粤澳深度合作区官网（www.hengqin.gov.cn）由横琴执委会主办，提供跨境民生服务（社保/教育/置业）及企业服务（注册/投资/补贴），发布合作区最新政策、招商动态和政务公开信息，打造粤澳深度合作示范平台。 对于住在这里的人来说，“同城”从来不是一种遥远的想象。清晨带一份便当过关上班，“刷脸”即过；想办澳门的政务服务，下楼走几步到服务专区就能办理；在澳门医疗机构做过的检查纪录，横琴的医院也能调取。日子就在这样的晨昏往返中缓缓铺展，“融合”也悄然刻进了双城生活的肌理。 澳门与横琴，如同开放在一江之上的一朵...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《“澳门新空间 横琴桃花源”！琴澳一体：湾区融合新样本》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 gba 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 gba 备选留痕：《“澳门新空间 横琴桃花源”！琴澳一体：湾区融合新样本》，不占用播报主线名额。",
         "tags": [
-          "全双工语音",
-          "KV缓存淘汰",
-          "L0门控",
-          "语音对话模型"
+          "澳门",
+          "香港",
+          "大湾区"
         ],
-        "source_name": "arXiv 语音与音频论文 (cs.SD)",
-        "source_url": "https://arxiv.org/abs/2612.29415v1",
+        "source_name": "横琴粤澳深度合作区官网动态",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3967995.html",
         "verified": false,
         "rings": [
-          "self",
           "family",
-          "world"
+          "macau",
+          "gba_china"
         ],
         "ring_labels": [
-          "自身",
           "家庭",
-          "世界"
+          "澳门/社区",
+          "大湾区/国家"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 大湾区/国家（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "LEG-20261218-002",
-        "date": "2026-12-18",
-        "category": "tts_opensource",
-        "title": "IndexTTS-2.5 工业级零样本多语 TTS（B站开源）",
-        "fact": "IndexTTS-2.5 支持中/英/日/西/阿五语，推理较 v2 更快（B站截图称 2.28x 实时率提升），具备音色与情感解耦、0.5-2.0x 语速控制、拼音/CMU音素纠错，支持 BF16 与 vLLM 部署；README 未提粤语。",
-        "sentiment": "开源语音社区追捧其细粒度情感与可控发音能力，已成工业配音热门底座。",
-        "trial_error": "1) 别误以为它支持原生粤语去替换本地 Ming；2) Windows 安装 DeepSpeed 易报错，去掉 --extra deepspeed 用 BF16 即可。",
-        "mental_model": "外挂按语言专长分工：粤语留 Ming，普通话/多语情感配音备 IndexTTS-2.5。",
-        "sweetener_idea": "接给内地/跨境小商家的短视频口播或客服语音小样 Demo（一段干净音频即可克隆风格）。",
+        "id": "IN-20261219-c0196ba8",
+        "date": "2026-12-19",
+        "category": "gba",
+        "title": "澳門特區政府向拉共體成員國宣介“澳門機遇” 發揮“一國兩制”制度優勢 深化中拉多領域務實合作",
+        "fact": "中国外交部拉美和加勒比司于12月18日以视频会议方式举行面向拉共体全体成员国的“澳门机遇”专题宣介会，拉共体33个成员国中26国约60名高级别官员出席。澳门经济财政司司长吴惠娴、招商投资促进局主席谢永强、旅游局局长文绮华作专题介绍，强调澳门自由港、单独关税区、简单低税制及中葡双语优势，并提及澳琴联动与“1+4”经济适度多元策略。",
+        "sentiment": "整体正面，突出澳门制度优势与中拉合作机遇，拉方代表表达浓厚兴趣与合作意愿。",
+        "trial_error": "误区在于把“26/33国、约60名官员出席”当作拉美市场准入信号，实际只是外交宣介会，无具体关税减免、签证或投资条款；复现时若据此估算落地项目或客流，会高估转化，且37,056人次基数极小，26.9%增速易被误读为规模。",
+        "mental_model": "制度优势宣介≠商业通道：自由港、单独关税区、低税制是既有条件，非新增政策；判断平台价值要看是否配套具体准入条款与项目落地，而非出席国数量。",
+        "sweetener_idea": "把宣介会内容做成粤语TTS短音频《澳门机遇·拉美篇》，配中葡双语要点卡，供本地中小企与葡语系客商快速了解自由港、低税制与澳琴联动；先做免费试听引流，再卖99元打包版，不押注拉美市场准入。",
         "tags": [
-          "tts",
-          "index-tts",
-          "voice-clone",
-          "open-source"
+          "澳门机遇",
+          "中拉合作",
+          "澳琴联动",
+          "葡语西语平台"
         ],
-        "source_name": "旧情报库/2026-12.jsonl",
-        "source_url": "https://github.com/index-tts/index-tts",
-        "verified": true,
+        "source_name": "澳门特区政府新闻网",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290544/",
+        "verified": false,
         "rings": [
-          "self",
+          "macau",
           "gba_china",
           "world"
         ],
         "ring_labels": [
-          "自身",
+          "澳门/社区",
           "大湾区/国家",
           "世界"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 大湾区/国家 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家 → 世界（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261217-182ed18e",
-        "date": "2026-12-17",
-        "category": "tts_opensource",
-        "title": "Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest",
-        "fact": "arXiv 语音与音频论文提出音频编辑系统 Muguet，结合监督微调与细粒度评分标准引导的强化学习，目标是按自然语言指令精准修改目标音频，同时保留非目标音频的内容与声学属性。在 ICASSP 2027 音频编辑挑战赛单模型赛道中，其精确匹配率为 21.13%，排名第二，并已公开演示页面。",
-        "sentiment": "技术进展积极，属开源语音领域可参考成果，但精确匹配率仍偏低，落地成熟度有限。",
-        "trial_error": "误区：把21.13%精确匹配率当成可用性指标，实际近八成编辑未精确命中；复现时若忽略细粒度评分标准（rubric）的构造与奖励权重，仅做SFT，非目标音频的声学属性保留会明显退化，且单模型赛道成绩不可直接外推到多模型或真实长音频场景。",
-        "mental_model": "音频编辑的瓶颈不在生成质量而在“局部修改+全局保真”的约束平衡；用细粒度评分标准驱动的强化学习，比单纯SFT更能约束非目标区域不被改写，但精确匹配率仍低，说明指令对齐与声学保真需分开评估。",
-        "sweetener_idea": "在澳门做粤语TTS/配音小工具时，可把Muguet的“局部改+保真”思路做成轻量演示：上传一段粤语旁白，只改指定词句，其余声学属性不动，作为备考间隙可验证的低成本小甜头。",
+        "id": "IN-20261218-cabb1476",
+        "date": "2026-12-18",
+        "category": "gba",
+        "title": "编辑部下班了，笔交给这24位网友",
+        "fact": "横琴粤澳深度合作区官网（www.hengqin.gov.cn）由横琴执委会主办，提供跨境民生服务（社保/教育/置业）及企业服务（注册/投资/补贴），发布合作区最新政策、招商动态和政务公开信息，打造粤澳深度合作示范平台。",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《编辑部下班了，笔交给这24位网友》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 gba 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 gba 备选留痕：《编辑部下班了，笔交给这24位网友》，不占用播报主线名额。",
         "tags": [
-          "音频编辑",
-          "强化学习",
-          "开源语音",
-          "论文"
+          "横琴",
+          "粤澳"
         ],
-        "source_name": "arXiv 语音与音频论文 (cs.SD)",
-        "source_url": "https://arxiv.org/abs/2612.29252v1",
+        "source_name": "横琴粤澳深度合作区官网动态",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3967989.html",
         "verified": false,
         "rings": [
-          "self",
           "macau",
-          "world"
+          "gba_china"
         ],
         "ring_labels": [
-          "自身",
           "澳门/社区",
-          "世界"
+          "大湾区/国家"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261217-ebfafab3",
-        "date": "2026-12-17",
-        "category": "tts_opensource",
-        "title": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors",
-        "fact": "论文提出 SelFoley，将音频条件视频转音频模型转为文本引导的音源选择器。研究发现 ControlFoley 的内容输入决定主导音源，遂训练 1.31M 参数的 CSIO 适配器，从字幕预测该输入，生成器保持冻结。在 50 个自然场景的 113 个目标上，SelFoley 选择正确音源的比例为 78.76%，官方 SelVA 为 51.33%。",
-        "sentiment": "技术路线新颖，音源选择准确率提升明显，但同步性与自然度评分偏低，整体偏正面。",
-        "trial_error": "复现时容易把 CSIO 适配器当成通用音源选择器，忽略它依赖 StemFoleyDB-3.3K 人工审核分轨训练，且生成器冻结、仅替换 content 输入；若直接改 timbre 或微调生成器，78.76% 的选择率会失效，并出现同步与自然度下降。",
-        "mental_model": "多模态生成中先做输入消融定位控制变量，再用小适配器把文本映射到该变量，冻结主干即可低成本获得可控性；但可控性提升常以时序与自然度为代价。",
-        "sweetener_idea": "用 SelFoley 思路做粤语短视频音源选择小工具：字幕先经本地粤语 TTS 转文本，再映射到冻结 V2A 模型的 content 输入，自动挑主导音源；先做 50 条澳门街景 demo 验证，不微调主干。",
+        "id": "IN-20261218-6e15be59",
+        "date": "2026-12-18",
+        "category": "gba",
+        "title": "扫码就能看！《琴澳地图集》电子版上线",
+        "fact": "横琴粤澳深度合作区官网（www.hengqin.gov.cn）由横琴执委会主办，提供跨境民生服务（社保/教育/置业）及企业服务（注册/投资/补贴），发布合作区最新政策、招商动态和政务公开信息，打造粤澳深度合作示范平台。 由横琴粤澳深度合作区城市规划和建设局统筹指导，广东省国土资源测绘院、珠海市测绘院、中国地图出版社及华南师范大学共同编制的《琴澳地图集》（以下简称《图集》）正式付梓。 《图集》融合专题地图、历史文献、遥感影像、照片与统计图表，系统呈现琴澳的历史沿革、文化传承、自然资源、社会经济及城市建设。 全书分为“...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《扫码就能看！《琴澳地图集》电子版上线》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 gba 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 gba 备选留痕：《扫码就能看！《琴澳地图集》电子版上线》，不占用播报主线名额。",
         "tags": [
-          "视频转音频",
-          "音源选择",
-          "适配器",
-          "开源语音"
+          "横琴",
+          "粤澳"
         ],
-        "source_name": "arXiv 语音与音频论文 (cs.SD)",
-        "source_url": "https://arxiv.org/abs/2612.28992v1",
+        "source_name": "横琴粤澳深度合作区官网动态",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3967988.html",
         "verified": false,
         "rings": [
-          "self",
-          "macau"
+          "macau",
+          "gba_china"
         ],
         "ring_labels": [
-          "自身",
-          "澳门/社区"
+          "澳门/社区",
+          "大湾区/国家"
         ],
         "impact_level": "提示",
-        "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区（提示 · 短期）",
-        "corroboration_code": "single_source",
-        "corroboration_label": "单一来源",
-        "corroborating_sources": []
-      },
-      {
-        "id": "INS-I-0001",
-        "date": "2026-11-09",
-        "category": "general",
-        "title": "把列表第一个日期当判给日",
-        "fact": "年报里的采购列表第一个日期是展开采购日，不是判给日。",
-        "sentiment": "",
-        "trial_error": "日期字段对错｜规则：先确认列名（展开/判给/判給），拿不准写未知",
-        "mental_model": "日期字段先逐个确认列名",
-        "sweetener_idea": "",
-        "tags": [
-          "数据",
-          "I-0001",
-          "insight:mistake"
-        ],
-        "source_name": "旧洞见卡 v1",
-        "source_url": "",
-        "verified": true,
-        "rings": [
-          "self",
-          "world"
-        ],
-        "ring_labels": [
-          "自身",
-          "世界"
-        ],
-        "impact_level": "提示",
-        "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 长期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
@@ -689,134 +673,224 @@
     }
   },
   "intel": {
-    "total_matched": 9,
+    "total_matched": 43,
     "items": [
       {
-        "id": "IN-20261217-0c103f73",
-        "date": "2026-12-17",
-        "category": "tts_opensource",
-        "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-        "fact": "Project Alicization 技术报告介绍 ALICE 模块化全双工语音运行时：在 FDB v1-v3 上打断响应达 90.5%、实时对话 4.212/5、首音频 p50 为 0.589 秒；ALICE TTS 将三语 emotion2vec+ 准确率从 5.0-17.9% 提升至 68.1-82.1%，中文与英文 CV3-Eval Omni 情感准确率分别提升 12.7 与 8.7 个百分点，克隆相似度偏差在 0.005 内，运行时采用 Apache-2.0。",
-        "sentiment": "整体偏正面，技术指标与开源许可对语音智能体开发者具吸引力，属前沿研究进展。",
-        "trial_error": "复现时易把 FDB 打断响应 90.5% 与首音频 p50 0.589 秒当作端到端指标，但报告未说明测试硬件、并发与是否含工具调用；直接套用 DeepSeek API 或 Qwen3-Omni 分支会因模型替换导致 τ-Voice 83.4% 与 MMAU 74.3% 不可迁移，且 ALICE Memory Fast 的 26.5 ms 仅指 CPU 检索，不含写入与冲突消解。",
-        "mental_model": "全双工语音代理的关键不是单点延迟，而是“投机起草+延迟外部写入+ACP 委派长任务”的运行时分层；指标必须绑定具体模型分支与评测集，跨模型替换后需重测而非外推。",
-        "sweetener_idea": "在澳门用 ALICE 的 Apache-2.0 运行时搭一个粤语/普通话双语的“备考口语陪练”小工具：本地跑全双工打断对话，接 emotion2vec+ 做情绪反馈，先只做 10 分钟每日打卡，验证后再考虑接入记忆模块。",
+        "id": "IN-20261219-a47ccdc6",
+        "date": "2026-12-19",
+        "category": "gba",
+        "title": "澳門三項目榮獲“葡語都市聯盟城市獎” 發揮“精準聯繫人”作用",
+        "fact": "澳门特区获葡语都市联盟首次颁发的“努诺·克鲁斯·阿贝卡西斯——葡语都市联盟城市奖（文化与葡萄牙语）”，由市政署统筹申报，重点介绍中葡文化艺术节、葡韵嘉年华及“汉文文书”三项举措。该联盟共有109个会员，澳门今年4月主办第43届会员大会并当选执委会2026至2028年主席。",
+        "sentiment": "正面，属文化外交与对外交流成果，体现澳门中葡平台角色。",
+        "trial_error": "易误读为澳门凭文化软实力自然获奖；实际是市政署统筹、文体局供材的申报工程，且首奖仅设“文化与葡语”一类、109会员中仅24个正式会员，把首奖当竞争强度指标会高估含金量。",
+        "mental_model": "国际组织奖项的含金量取决于类别稀缺性、会员层级与申报主体，而非宣传口径；先查设奖年份、类别数与正式会员数，再评估背书价值。",
+        "sweetener_idea": "借澳门获葡语都市联盟城市奖的热度，做一份《澳门葡语文化资源地图》粤语TTS音频小包：把中葡文化艺术节、葡韵嘉年华、汉文文书等本地葡语文化点位录成粤语导览音频，供游客与备考者免费听，附葡语关键词卡，低成本引流本地粤语TTS工具链。",
         "tags": [
-          "全双工语音",
-          "TTS情感",
-          "开源运行时",
-          "语音智能体"
+          "澳门",
+          "葡语都市联盟",
+          "中葡平台",
+          "文化外交"
         ],
-        "source_name": "arXiv 语音与音频论文 (cs.SD)",
-        "source_url": "https://arxiv.org/abs/2612.28911v1",
+        "source_name": "澳门特区政府新闻网",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290554/",
         "verified": false,
         "rings": [
-          "self",
-          "macau",
-          "world"
+          "macau"
         ],
         "ring_labels": [
-          "自身",
-          "澳门/社区",
-          "世界"
+          "澳门/社区"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 澳门/社区（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261217-f000cf27",
-        "date": "2026-12-17",
-        "category": "tts_opensource",
-        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-        "fact": "论文分析全双工语音对话模型（MiniCPM-o 4.5、Raon-SpeechChat）的KV缓存随会话时长增长的问题，提出DuplexKV：以L0正则化目标联合训练轻量L0-Gate，并在推理时结合注意力与时间近因；另提出JET，用LLM裁判对生成回复的判定来调优门控。在Full-Duplex-Bench用户打断任务上，小预算下裁判分最高，优势随对话变长而扩大。",
-        "sentiment": "技术性正面：针对全双工语音模型缓存膨胀提出轻量方案，实验显示打断响应与长对话表现更优。",
-        "trial_error": "直接套用文本LLM的注意力+近因驱逐策略会踩坑：全双工模型静音期也在追加KV，且用户/agent token价值不同；更隐蔽的是驱逐后模型仍会抢话但回复内容空洞，而next-token loss对此几乎无感知，需用LLM裁判评估生成回复才能发现。",
-        "mental_model": "流式多模态模型的缓存压缩不能只看token级损失，要按“谁在说、说了什么、是否轮到回复”评估；用L0门控联合训练+推理期注意力/近因融合，比纯启发式驱逐更稳。",
-        "sweetener_idea": "做一份《全双工语音KV缓存驱逐避坑清单》：把DuplexKV的L0门控+注意力/近因融合思路，整理成可复用的评测脚本，重点测“抢话但内容空洞”场景，供本地粤语TTS/对话原型自测。",
+        "id": "IN-20261219-d26dcbe9",
+        "date": "2026-12-19",
+        "category": "gba",
+        "title": "享免費西班牙體系專業足球訓練！琴澳青少年足球訓練基地首批球員公開選拔啟動",
+        "fact": "横琴粤澳深度合作区民生事务局自主建设的琴澳青少年足球训练基地拟于2027年1月10日启幕，即日起至2027年1月15日面向横琴户籍、横琴学籍及澳门籍青少年公开选拔U8、U10、U12、U14四组球员，入选者免费接受每周2次训练及周末比赛，引入西班牙巴塞罗那爱科诺教学方法并配西班牙常驻外教。",
+        "sentiment": "属琴澳民生文体合作动态，正面积极，但与老板成长、AI、双考等主题无直接关联。",
+        "trial_error": "易误判为“报名即入选”：实际需经1月16-17日公开选拔、1月23日至2月28日合练终筛，3月3-5日才出正式名单；且年龄按出生日期硬卡（如U10须2016.1.1-2017.12.31），横琴户籍/学籍/澳门籍三选一，错报组别或资格即被筛。",
+        "mental_model": "政府全额资助的公共青训项目，价值不在“免费”而在稀缺名额的筛选机制：先看资格硬门槛，再看两轮淘汰时间表，报名只是入场券。",
+        "sweetener_idea": "做一份《琴澳足球选拔资格自查表》粤语TTS音频版：把U8-U14出生日期硬门槛、横琴户籍/学籍/澳门籍三选一、1月16-17选拔与3月3-5出名单时间轴做成3分钟粤语语音，家长通勤时听，附报名截止提醒，免费引流到付费一对一资格核对。",
         "tags": [
-          "全双工语音",
-          "KV缓存淘汰",
-          "L0门控",
-          "语音对话模型"
+          "琴澳合作",
+          "青少年足球",
+          "民生文体"
         ],
-        "source_name": "arXiv 语音与音频论文 (cs.SD)",
-        "source_url": "https://arxiv.org/abs/2612.29415v1",
+        "source_name": "澳门特区政府新闻网",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290532/",
         "verified": false,
         "rings": [
-          "self",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-e70104ab",
+        "date": "2026-12-18",
+        "category": "gba",
+        "title": "“澳门新空间 横琴桃花源”！琴澳一体：湾区融合新样本",
+        "fact": "横琴粤澳深度合作区官网（www.hengqin.gov.cn）由横琴执委会主办，提供跨境民生服务（社保/教育/置业）及企业服务（注册/投资/补贴），发布合作区最新政策、招商动态和政务公开信息，打造粤澳深度合作示范平台。 对于住在这里的人来说，“同城”从来不是一种遥远的想象。清晨带一份便当过关上班，“刷脸”即过；想办澳门的政务服务，下楼走几步到服务专区就能办理；在澳门医疗机构做过的检查纪录，横琴的医院也能调取。日子就在这样的晨昏往返中缓缓铺展，“融合”也悄然刻进了双城生活的肌理。 澳门与横琴，如同开放在一江之上的一朵...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《“澳门新空间 横琴桃花源”！琴澳一体：湾区融合新样本》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 gba 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 gba 备选留痕：《“澳门新空间 横琴桃花源”！琴澳一体：湾区融合新样本》，不占用播报主线名额。",
+        "tags": [
+          "澳门",
+          "香港",
+          "大湾区"
+        ],
+        "source_name": "横琴粤澳深度合作区官网动态",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3967995.html",
+        "verified": false,
+        "rings": [
           "family",
-          "world"
+          "macau",
+          "gba_china"
         ],
         "ring_labels": [
-          "自身",
           "家庭",
-          "世界"
+          "澳门/社区",
+          "大湾区/国家"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 大湾区/国家（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261217-182ed18e",
-        "date": "2026-12-17",
-        "category": "tts_opensource",
-        "title": "Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest",
-        "fact": "arXiv 语音与音频论文提出音频编辑系统 Muguet，结合监督微调与细粒度评分标准引导的强化学习，目标是按自然语言指令精准修改目标音频，同时保留非目标音频的内容与声学属性。在 ICASSP 2027 音频编辑挑战赛单模型赛道中，其精确匹配率为 21.13%，排名第二，并已公开演示页面。",
-        "sentiment": "技术进展积极，属开源语音领域可参考成果，但精确匹配率仍偏低，落地成熟度有限。",
-        "trial_error": "误区：把21.13%精确匹配率当成可用性指标，实际近八成编辑未精确命中；复现时若忽略细粒度评分标准（rubric）的构造与奖励权重，仅做SFT，非目标音频的声学属性保留会明显退化，且单模型赛道成绩不可直接外推到多模型或真实长音频场景。",
-        "mental_model": "音频编辑的瓶颈不在生成质量而在“局部修改+全局保真”的约束平衡；用细粒度评分标准驱动的强化学习，比单纯SFT更能约束非目标区域不被改写，但精确匹配率仍低，说明指令对齐与声学保真需分开评估。",
-        "sweetener_idea": "在澳门做粤语TTS/配音小工具时，可把Muguet的“局部改+保真”思路做成轻量演示：上传一段粤语旁白，只改指定词句，其余声学属性不动，作为备考间隙可验证的低成本小甜头。",
+        "id": "IN-20261219-c0196ba8",
+        "date": "2026-12-19",
+        "category": "gba",
+        "title": "澳門特區政府向拉共體成員國宣介“澳門機遇” 發揮“一國兩制”制度優勢 深化中拉多領域務實合作",
+        "fact": "中国外交部拉美和加勒比司于12月18日以视频会议方式举行面向拉共体全体成员国的“澳门机遇”专题宣介会，拉共体33个成员国中26国约60名高级别官员出席。澳门经济财政司司长吴惠娴、招商投资促进局主席谢永强、旅游局局长文绮华作专题介绍，强调澳门自由港、单独关税区、简单低税制及中葡双语优势，并提及澳琴联动与“1+4”经济适度多元策略。",
+        "sentiment": "整体正面，突出澳门制度优势与中拉合作机遇，拉方代表表达浓厚兴趣与合作意愿。",
+        "trial_error": "误区在于把“26/33国、约60名官员出席”当作拉美市场准入信号，实际只是外交宣介会，无具体关税减免、签证或投资条款；复现时若据此估算落地项目或客流，会高估转化，且37,056人次基数极小，26.9%增速易被误读为规模。",
+        "mental_model": "制度优势宣介≠商业通道：自由港、单独关税区、低税制是既有条件，非新增政策；判断平台价值要看是否配套具体准入条款与项目落地，而非出席国数量。",
+        "sweetener_idea": "把宣介会内容做成粤语TTS短音频《澳门机遇·拉美篇》，配中葡双语要点卡，供本地中小企与葡语系客商快速了解自由港、低税制与澳琴联动；先做免费试听引流，再卖99元打包版，不押注拉美市场准入。",
         "tags": [
-          "音频编辑",
-          "强化学习",
-          "开源语音",
-          "论文"
+          "澳门机遇",
+          "中拉合作",
+          "澳琴联动",
+          "葡语西语平台"
         ],
-        "source_name": "arXiv 语音与音频论文 (cs.SD)",
-        "source_url": "https://arxiv.org/abs/2612.29252v1",
+        "source_name": "澳门特区政府新闻网",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290544/",
         "verified": false,
         "rings": [
-          "self",
           "macau",
+          "gba_china",
           "world"
         ],
         "ring_labels": [
-          "自身",
           "澳门/社区",
+          "大湾区/国家",
           "世界"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家 → 世界（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261217-ebfafab3",
-        "date": "2026-12-17",
-        "category": "tts_opensource",
-        "title": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors",
-        "fact": "论文提出 SelFoley，将音频条件视频转音频模型转为文本引导的音源选择器。研究发现 ControlFoley 的内容输入决定主导音源，遂训练 1.31M 参数的 CSIO 适配器，从字幕预测该输入，生成器保持冻结。在 50 个自然场景的 113 个目标上，SelFoley 选择正确音源的比例为 78.76%，官方 SelVA 为 51.33%。",
-        "sentiment": "技术路线新颖，音源选择准确率提升明显，但同步性与自然度评分偏低，整体偏正面。",
-        "trial_error": "复现时容易把 CSIO 适配器当成通用音源选择器，忽略它依赖 StemFoleyDB-3.3K 人工审核分轨训练，且生成器冻结、仅替换 content 输入；若直接改 timbre 或微调生成器，78.76% 的选择率会失效，并出现同步与自然度下降。",
-        "mental_model": "多模态生成中先做输入消融定位控制变量，再用小适配器把文本映射到该变量，冻结主干即可低成本获得可控性；但可控性提升常以时序与自然度为代价。",
-        "sweetener_idea": "用 SelFoley 思路做粤语短视频音源选择小工具：字幕先经本地粤语 TTS 转文本，再映射到冻结 V2A 模型的 content 输入，自动挑主导音源；先做 50 条澳门街景 demo 验证，不微调主干。",
+        "id": "IN-20261218-cabb1476",
+        "date": "2026-12-18",
+        "category": "gba",
+        "title": "编辑部下班了，笔交给这24位网友",
+        "fact": "横琴粤澳深度合作区官网（www.hengqin.gov.cn）由横琴执委会主办，提供跨境民生服务（社保/教育/置业）及企业服务（注册/投资/补贴），发布合作区最新政策、招商动态和政务公开信息，打造粤澳深度合作示范平台。",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《编辑部下班了，笔交给这24位网友》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 gba 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 gba 备选留痕：《编辑部下班了，笔交给这24位网友》，不占用播报主线名额。",
         "tags": [
-          "视频转音频",
-          "音源选择",
-          "适配器",
-          "开源语音"
+          "横琴",
+          "粤澳"
         ],
-        "source_name": "arXiv 语音与音频论文 (cs.SD)",
-        "source_url": "https://arxiv.org/abs/2612.28992v1",
+        "source_name": "横琴粤澳深度合作区官网动态",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3967989.html",
+        "verified": false,
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-6e15be59",
+        "date": "2026-12-18",
+        "category": "gba",
+        "title": "扫码就能看！《琴澳地图集》电子版上线",
+        "fact": "横琴粤澳深度合作区官网（www.hengqin.gov.cn）由横琴执委会主办，提供跨境民生服务（社保/教育/置业）及企业服务（注册/投资/补贴），发布合作区最新政策、招商动态和政务公开信息，打造粤澳深度合作示范平台。 由横琴粤澳深度合作区城市规划和建设局统筹指导，广东省国土资源测绘院、珠海市测绘院、中国地图出版社及华南师范大学共同编制的《琴澳地图集》（以下简称《图集》）正式付梓。 《图集》融合专题地图、历史文献、遥感影像、照片与统计图表，系统呈现琴澳的历史沿革、文化传承、自然资源、社会经济及城市建设。 全书分为“...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《扫码就能看！《琴澳地图集》电子版上线》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 gba 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 gba 备选留痕：《扫码就能看！《琴澳地图集》电子版上线》，不占用播报主线名额。",
+        "tags": [
+          "横琴",
+          "粤澳"
+        ],
+        "source_name": "横琴粤澳深度合作区官网动态",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3967988.html",
+        "verified": false,
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 长期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-d366336f",
+        "date": "2026-12-18",
+        "category": "macau_exam",
+        "title": "【出行提示】假期將至 旅遊局提醒居民妥善規劃行程保障旅途安全",
+        "fact": "澳門特別行政區成立紀念日、聖誕節及元旦假期將至，是澳門居民出外旅遊高峰期。為保障旅途順利及人身財產安全，旅遊局提醒計劃外遊的居民出發前做好充分準備，購買合適旅遊保險，同時在旅途中提高安全意識，減低外遊風險。 澳門居民外出旅遊應選擇安全的旅遊目的地，並制定合適行程。出發前可瀏覽旅遊局“旅遊警示”網頁（https://www.dst.gov.mo/zh-hant/tourism-crisis-management/tourism-crisis-management-travel-alert.html），了解目的地最新安...",
+        "sentiment": "[规则降级] 含预警/风险词汇",
+        "trial_error": "[规则降级] 未对《【出行提示】假期將至 旅遊局提醒居民妥善規劃行程保障旅途安全》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macau_exam 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macau_exam 备选留痕：《【出行提示】假期將至 旅遊局提醒居民妥善規劃行程保障旅途安全》，不占用播报主线名额。",
+        "tags": [
+          "澳門",
+          "gov.mo"
+        ],
+        "source_name": "澳门特区政府旅游局新闻稿 (DST)",
+        "source_url": "https://www.dst.gov.mo/zh-hant/about-us/press-release/6b52a70ea653446ca46375b1bedd301f.html?u=6b52a70ea653446ca46375b1bedd301f",
         "verified": false,
         "rings": [
           "self",
@@ -834,133 +908,576 @@
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261218-e1b06b64",
+        "id": "IN-20261218-d35397e6",
         "date": "2026-12-18",
-        "category": "solopreneur",
-        "title": "Three bugs in Anthropic's verified Rattle parser",
-        "fact": "Anthropic 发布类 Rust 新语言 Rattle 研究预览版及证明助手 AnTT，其解析器经形式化验证。作者发现语法存在三处缺陷：解析器拒绝本应接受的程序，例如在字符字面量前加提示会破坏 match。作者指出，验证只证明解析器符合其规范，而规范本身可能与作者意图略有偏差。",
-        "sentiment": "中性偏技术批评，对形式化验证的边界持理性讨论态度。",
-        "trial_error": "误以为“形式化验证通过=解析器无缺陷”。实际验证只保证解析器与文法规范一致，而规范本身可能写错：Rattle 在字符字面量前加提示会破坏 match，把 'a' 换成 1 却能通过，说明缺陷在规范层而非实现层，复现时需直接对照文法条款逐条构造边界用例。",
-        "mental_model": "形式化验证只能把“实现错误”转化为“规范错误”，不能消除需求偏差；评估任何“已验证”系统时，应把规范本身当作待审对象，用最小反例（如字面量类型替换）探测规范与意图的缝隙。",
-        "sweetener_idea": "把“已验证≠无缺陷”做成粤语 TTS 小工具：用 Rattle 三处解析缺陷做最小反例，生成粤语语音讲解卡，供澳门备考者练听力、顺带科普形式化验证，低成本引流。",
+        "category": "macro_ai",
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "fact": "We’re on a journey to advance and democratize artificial intelligence through open source and open science. Think like high , spend like low . On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at high reasoning effort uses 21% fewer output tokens per so...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《The finest Qwen4 harness adapters: a singl》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《The finest Qwen4 harness adapters: a singl》，不占用播报主线名额。",
         "tags": [
-          "Rattle",
-          "形式化验证",
-          "解析器",
-          "Anthropic"
+          "open source",
+          "tool",
+          "ai",
+          "agent"
         ],
-        "source_name": "Hacker News 前沿与一人公司",
-        "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "source_name": "Hugging Face 官方博客",
+        "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
         "verified": false,
         "rings": [
-          "self",
-          "macau",
           "world"
         ],
         "ring_labels": [
-          "自身",
-          "澳门/社区",
           "世界"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 世界（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261219-75b41c38",
+        "id": "IN-20261218-be52ad39",
+        "date": "2026-12-18",
+        "category": "macau_exam",
+        "title": "“2026澳門國際光影節”多元活動紛呈 共度璀璨佳節",
+        "fact": "由旅遊局主辦的“2026澳門國際光影節”（簡稱：光影節）現正矚目舉行。此項為期37天的跨年活動覆蓋澳門特別行政區成立紀念日、冬至、聖誕節、除夕及元旦等多個節慶時刻，陪伴居民與旅客共度璀璨佳節，迎接新一年。 光影節一系列燈光及互動裝置、燈飾、光雕表演結合連串精彩演出及活動，送上沉浸式夜間娛樂體驗，增添澳門“旅遊+盛事”魅力，吸引居民和旅客走進社區，帶動消費，惠及周邊商圈，進一步促進社區旅遊與夜間經濟。 以“星光‧蛻變：澳門光影之旅”為主題的“2026澳門國際光影節”在南灣區、北區、新口岸新填海區（NAPE）及新口岸區...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《“2026澳門國際光影節”多元活動紛呈 共度璀璨佳節》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macau_exam 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macau_exam 备选留痕：《“2026澳門國際光影節”多元活動紛呈 共度璀璨佳節》，不占用播报主线名额。",
+        "tags": [
+          "澳門",
+          "香港"
+        ],
+        "source_name": "澳门特区政府旅游局新闻稿 (DST)",
+        "source_url": "https://www.dst.gov.mo/zh-hant/about-us/press-release/97ebec0a0b944f0cac83fb1c1f4e712b.html?u=97ebec0a0b944f0cac83fb1c1f4e712b",
+        "verified": false,
+        "rings": [
+          "macau"
+        ],
+        "ring_labels": [
+          "澳门/社区"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-bf479820",
+        "date": "2026-12-18",
+        "category": "macro_ai",
+        "title": "Monetary policy in the age of AI and supply shocks",
+        "fact": "Speech by Mr Emmanuel Moulin, Governor of the Bank of France, at the CEPR (Centre for Economic Policy Research) Paris Symposium, Paris, 7 December 2026.",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Monetary policy in the age of AI and suppl》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Monetary policy in the age of AI and suppl》，不占用播报主线名额。",
+        "tags": [
+          "speech",
+          "ai",
+          "policy"
+        ],
+        "source_name": "国际清算银行央行演讲 (BIS)",
+        "source_url": "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-ee8f9c36",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+        "fact": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits,...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《FrontierCutBench: Benchmarking AI Agents f》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《FrontierCutBench: Benchmarking AI Agents f》，不占用播报主线名额。",
+        "tags": [
+          "audio",
+          "tool",
+          "ai",
+          "agent"
+        ],
+        "source_name": "arXiv 人工智能论文 (cs.AI)",
+        "source_url": "https://arxiv.org/abs/2612.29424v1",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261219-dafb1156",
         "date": "2026-12-19",
         "category": "gba",
-        "title": "行政長官前赴北京述職",
-        "fact": "香港行政长官李家超将于12月20日至22日赴北京述职，向国家领导人汇报香港各方面最新情况，行政长官办公室主任叶文娟随行；李家超离港期间由他人署理职务。",
-        "sentiment": "中性偏正面，属例行政务安排，体现中央与特区沟通机制正常运作。",
-        "trial_error": "若把述职当例行公事，易忽略关键验证点：12月20-22日行程仅3天、随行仅办公室主任叶文娟，未公布署理职务者姓名，无法判断是否涉及重大政策汇报；误读为政策转向信号会踩坑。",
-        "mental_model": "中央与特区年度述职是制度化沟通节点，信息价值不在行程本身，而在随行层级、时长与署理安排等细节，可作政策优先级与授权程度的间接指标。",
-        "sweetener_idea": "在澳门备考间隙，用粤语TTS把述职新闻做成3分钟音频简报，附「随行层级/时长/署理安排」三个观察点，发到本地创业群，测试粤语AI工具链的日更小甜头。",
+        "title": "中國人民銀行委任葡語國家人民幣清算行",
+        "fact": "中国人民银行于2026年12月19日宣布委任中国银行澳门分行担任葡语国家人民币清算行，澳门金管局表示欢迎并感谢中央及人民银行支持，称此举有助巩固提升澳门「中葡金融服务平台」功能，未来将深化与内地及国际金融市场互联互通、拓展跨境人民币业务创新。",
+        "sentiment": "正面，属官方政策利好，强调澳门中葡金融服务平台与人民币国际化。",
+        "trial_error": "该情报仅复述央行委任公告与澳门金管局表态，未给出清算行落地后的具体机制：如葡语国家人民币清算额度、CIPS直参资格、清算费率或首批业务量。若据此判断澳门跨境人民币业务将放量，会忽略清算行从委任到实际承接业务通常需数月系统对接与客户迁移，验证缺口在业务量数据。",
+        "mental_model": "政策委任类新闻只说明制度通道打开，不等于业务量兑现；判断金融平台成效应追踪清算行实际结算笔数、参与机构数与跨境资金流，而非官方表态。",
+        "sweetener_idea": "把清算行公告做成粤语TTS一分钟播报，配葡语国家人民币结算术语对照表，免费发在澳门本地社群引流，再卖99元「中葡金融术语粤语发音包」小课。",
         "tags": [
-          "香港",
-          "述职",
-          "大湾区",
-          "政务"
+          "人民币清算",
+          "中葡平台",
+          "澳门金融"
         ],
-        "source_name": "香港政府新闻网（综合）",
-        "source_url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900236.htm",
+        "source_name": "澳门特区政府新闻网",
+        "source_url": "https://www.gov.mo/zh-hant/news/1290538/",
+        "verified": false,
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-08124b4e",
+        "date": "2026-12-18",
+        "category": "tts_opensource",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "fact": "A Blog post by NVIDIA on Hugging Face If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcr...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Arabic ASR with NVIDIA Nemotron 3.5 Transc》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 tts_opensource 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 tts_opensource 备选留痕：《Arabic ASR with NVIDIA Nemotron 3.5 Transc》，不占用播报主线名额。",
+        "tags": [
+          "speech",
+          "audio",
+          "model",
+          "nvidia"
+        ],
+        "source_name": "Hugging Face 官方博客",
+        "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-8ded9679",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "fact": "A Blog post by Ai2 on Hugging Face 📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin A few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Adding segmentation and text-free pointing》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Adding segmentation and text-free pointing》，不占用播报主线名额。",
+        "tags": [
+          "open-source",
+          "tool",
+          "ai",
+          "llm"
+        ],
+        "source_name": "Hugging Face 官方博客",
+        "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-788f1b50",
+        "date": "2026-12-18",
+        "category": "tts_opensource",
+        "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+        "fact": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《CISA Adds 10 Known Exploited Vulnerabiliti》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 tts_opensource 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 tts_opensource 备选留痕：《CISA Adds 10 Known Exploited Vulnerabiliti》，不占用播报主线名额。",
+        "tags": [
+          "voice",
+          "fed"
+        ],
+        "source_name": "CISA 网络安全预警",
+        "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
         "verified": false,
         "rings": [
           "self",
-          "macau",
-          "gba_china",
           "world"
         ],
         "ring_labels": [
           "自身",
-          "澳门/社区",
-          "大湾区/国家",
           "世界"
         ],
-        "impact_level": "关注",
+        "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 澳门/社区 → 大湾区/国家 → 世界（关注 · 短期）",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "LEG-20261218-002",
+        "id": "IN-20261219-21bc5ba4",
+        "date": "2026-12-19",
+        "category": "macro_ai",
+        "title": "Quoting Maciej Cegłowski",
+        "fact": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Quoting Maciej Cegłowski》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Quoting Maciej Cegłowski》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "llm"
+        ],
+        "source_name": "Simon Willison AI/智能分析 工程笔记",
+        "source_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-ab18b739",
+        "date": "2026-12-18",
+        "category": "macro_ai",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "fact": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Staying in the loop: Measuring human overs》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Staying in the loop: Measuring human overs》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "agent"
+        ],
+        "source_name": "OpenAI 官方新闻",
+        "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261219-aa3578ab",
+        "date": "2026-12-19",
+        "category": "macro_ai",
+        "title": "SSHush – a policy-aware SSH agent",
+        "fact": "An SSH agent for macOS that shows who is asking for your keys, AI coding agents included. Touch ID approval once per session, keys protected by the Secure Enclave or a YubiKey. Anything running as you can ask your SSH agent to sign: a coding agent, an editor e...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《SSHush – a policy-aware SSH agent》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《SSHush – a policy-aware SSH agent》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "agent"
+        ],
+        "source_name": "Hacker News 前沿与一人公司",
+        "source_url": "https://sshu.sh/",
+        "verified": false,
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-8c07bf1e",
+        "date": "2026-12-18",
+        "category": "gba",
+        "title": "香港銀行同業結算有限公司網站",
+        "fact": "香港銀行同業結算有限公司基於網絡安全考慮，曾短暫停止其公眾網站服務作為預防性的措施。公司的網站已恢復正常運作，其他服務包括銀行同業支付系統的服務不受影響。 香港銀行同業結算有限公司 2026年12月18日",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《香港銀行同業結算有限公司網站》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 gba 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 gba 备选留痕：《香港銀行同業結算有限公司網站》，不占用播报主线名额。",
+        "tags": [
+          "香港"
+        ],
+        "source_name": "香港金管局新闻稿",
+        "source_url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261218-4/",
+        "verified": false,
+        "rings": [
+          "gba_china"
+        ],
+        "ring_labels": [
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 大湾区/国家（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-1bc0affb",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+        "fact": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting Sky News: You have just decided as a committee to leave rates on hold. Can you explain why you did that? Governor: Well, it was a very close decision....",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Transcript of the Governor's pooled broadc》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Transcript of the Governor's pooled broadc》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "policy"
+        ],
+        "source_name": "英格兰银行新闻 (BoE)",
+        "source_url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-2ed045a0",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+        "fact": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate. At its meeting ending on 16 December 2026, the Monetary Policy Committee (MPC) voted by a majority of 5-4 to maintain Bank Rate at 4%. Four members voted to in...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Bank Rate maintained at 4% - December 2026》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Bank Rate maintained at 4% - December 2026》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "policy"
+        ],
+        "source_name": "英格兰银行新闻 (BoE)",
+        "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-cc378a1c",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+        "fact": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challe...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《On Post-Hoc Dimensionality Reduction of Te》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《On Post-Hoc Dimensionality Reduction of Te》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "model"
+        ],
+        "source_name": "arXiv 计算语言学 (cs.CL)",
+        "source_url": "https://arxiv.org/abs/2612.29450v1",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-f38c918d",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "Joint Discrete Diffusion",
+        "fact": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Joint Discrete Diffusion》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Joint Discrete Diffusion》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "model"
+        ],
+        "source_name": "arXiv 计算语言学 (cs.CL)",
+        "source_url": "https://arxiv.org/abs/2612.29437v1",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-298693bf",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+        "fact": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Tokens Where it Matters: Surprise-Driven A》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Tokens Where it Matters: Surprise-Driven A》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "model"
+        ],
+        "source_name": "arXiv 计算语言学 (cs.CL)",
+        "source_url": "https://arxiv.org/abs/2612.29421v1",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-9db06377",
         "date": "2026-12-18",
         "category": "tts_opensource",
-        "title": "IndexTTS-2.5 工业级零样本多语 TTS（B站开源）",
-        "fact": "IndexTTS-2.5 支持中/英/日/西/阿五语，推理较 v2 更快（B站截图称 2.28x 实时率提升），具备音色与情感解耦、0.5-2.0x 语速控制、拼音/CMU音素纠错，支持 BF16 与 vLLM 部署；README 未提粤语。",
-        "sentiment": "开源语音社区追捧其细粒度情感与可控发音能力，已成工业配音热门底座。",
-        "trial_error": "1) 别误以为它支持原生粤语去替换本地 Ming；2) Windows 安装 DeepSpeed 易报错，去掉 --extra deepspeed 用 BF16 即可。",
-        "mental_model": "外挂按语言专长分工：粤语留 Ming，普通话/多语情感配音备 IndexTTS-2.5。",
-        "sweetener_idea": "接给内地/跨境小商家的短视频口播或客服语音小样 Demo（一段干净音频即可克隆风格）。",
+        "title": "The trading room at the Bank of France is 100 years old – “100 years at the heart of the markets, building trust”",
+        "fact": "Speech by Mr Emmanuel Moulin, Governor of the Bank of France, at the Golden Gallery to celebrate the centenary of the trading room at the Bank of France, Paris, 3 December 2026.",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《The trading room at the Bank of France is 》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 tts_opensource 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 tts_opensource 备选留痕：《The trading room at the Bank of France is 》，不占用播报主线名额。",
         "tags": [
-          "tts",
-          "index-tts",
-          "voice-clone",
-          "open-source"
+          "speech",
+          "market"
         ],
-        "source_name": "旧情报库/2026-12.jsonl",
-        "source_url": "https://github.com/index-tts/index-tts",
-        "verified": true,
+        "source_name": "国际清算银行央行演讲 (BIS)",
+        "source_url": "https://www.bis.org/speeches/20261218-trading-room-bank-france-100-years-old-100-years-heart-markets-building-trust",
+        "verified": false,
         "rings": [
-          "self",
-          "gba_china",
           "world"
         ],
         "ring_labels": [
-          "自身",
-          "大湾区/国家",
           "世界"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 自身 → 大湾区/国家 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 世界（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
       },
       {
-        "id": "INS-I-0001",
-        "date": "2026-11-09",
-        "category": "general",
-        "title": "把列表第一个日期当判给日",
-        "fact": "年报里的采购列表第一个日期是展开采购日，不是判给日。",
-        "sentiment": "",
-        "trial_error": "日期字段对错｜规则：先确认列名（展开/判给/判給），拿不准写未知",
-        "mental_model": "日期字段先逐个确认列名",
-        "sweetener_idea": "",
+        "id": "IN-20261218-6127fdd5",
+        "date": "2026-12-18",
+        "category": "macro_ai",
+        "title": "We have kept the policy rate unchanged",
+        "fact": "Introductory statement by Ms Ida Wolden Bache, Governor of Norges Bank (Central Bank of Norway), at the press conference following Norway's announcement of the policy rate, Oslo, 17 December 2026.",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《We have kept the policy rate unchanged》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《We have kept the policy rate unchanged》，不占用播报主线名额。",
         "tags": [
-          "数据",
-          "I-0001",
-          "insight:mistake"
+          "policy"
         ],
-        "source_name": "旧洞见卡 v1",
-        "source_url": "",
-        "verified": true,
+        "source_name": "国际清算银行央行演讲 (BIS)",
+        "source_url": "https://www.bis.org/speeches/20261218-we-have-kept-policy-rate-unchanged",
+        "verified": false,
         "rings": [
           "self",
           "world"
@@ -977,23 +1494,79 @@
         "corroborating_sources": []
       },
       {
-        "id": "INS-I-0002",
-        "date": "2026-11-09",
-        "category": "general",
-        "title": "先写反例再写结论",
-        "fact": "评审会上要求先给出能推翻结论的证据，再给结论。",
-        "sentiment": "",
-        "trial_error": "",
-        "mental_model": "先找反例 → 再定论｜反例：若 X 发生则结论作废｜先写反例，再写结论",
-        "sweetener_idea": "",
+        "id": "IN-20261218-a3066c16",
+        "date": "2026-12-18",
+        "category": "macro_ai",
+        "title": "Google Chrome Multiple Vulnerabilities",
+        "fact": "Multiple vulnerabilities were identified in Google Chrome. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass, sensitive information disclosure, remote code execution and spoofing o...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Google Chrome Multiple Vulnerabilities》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Google Chrome Multiple Vulnerabilities》，不占用播报主线名额。",
         "tags": [
-          "方法",
-          "I-0002",
-          "insight:thinking"
+          "ai"
         ],
-        "source_name": "旧洞见卡 v1",
-        "source_url": "",
-        "verified": true,
+        "source_name": "HKCERT 香港网安公告",
+        "source_url": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218",
+        "verified": false,
+        "rings": [
+          "gba_china"
+        ],
+        "ring_labels": [
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 大湾区/国家（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261218-0147d2e3",
+        "date": "2026-12-18",
+        "category": "macro_ai",
+        "title": "PHP Multiple Vulnerabilities",
+        "fact": "Multiple vulnerabilities were identified in PHP. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, security restriction bypass, sensitive information disclosure, remote code execution an...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《PHP Multiple Vulnerabilities》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《PHP Multiple Vulnerabilities》，不占用播报主线名额。",
+        "tags": [
+          "ai"
+        ],
+        "source_name": "HKCERT 香港网安公告",
+        "source_url": "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261218",
+        "verified": false,
+        "rings": [
+          "gba_china"
+        ],
+        "ring_labels": [
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 大湾区/国家（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-c61cb8ce",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "Inductive Automation Ignition",
+        "fact": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0| CVSS Vendor...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Inductive Automation Ignition》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Inductive Automation Ignition》，不占用播报主线名额。",
+        "tags": [
+          "ai"
+        ],
+        "source_name": "CISA 网络安全预警",
+        "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+        "verified": false,
         "rings": [
           "self",
           "world"
@@ -1005,6 +1578,36 @@
         "impact_level": "提示",
         "time_horizon": "短期",
         "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261217-20f16a0a",
+        "date": "2026-12-17",
+        "category": "macro_ai",
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "fact": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We...",
+        "sentiment": "[规则降级] 中性/未接入 智能分析 语义判断",
+        "trial_error": "[规则降级] 未对《Accelerating Video World Models at the Edg》执行深度 智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "[规则降级] 分类 macro_ai 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "[规则降级] 暂列为 macro_ai 备选留痕：《Accelerating Video World Models at the Edg》，不占用播报主线名额。",
+        "tags": [
+          "ai",
+          "model"
+        ],
+        "source_name": "arXiv 人工智能论文 (cs.AI)",
+        "source_url": "https://arxiv.org/abs/2612.29444v1",
+        "verified": false,
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "corroborating_sources": []
@@ -1013,16 +1616,24 @@
     "facets": {
       "categories": [
         [
+          "macro_ai",
+          18
+        ],
+        [
           "tts_opensource",
-          5
+          10
+        ],
+        [
+          "gba",
+          9
+        ],
+        [
+          "macau_exam",
+          3
         ],
         [
           "general",
           2
-        ],
-        [
-          "gba",
-          1
         ],
         [
           "solopreneur",
@@ -1031,52 +1642,52 @@
       ],
       "tags": [
         [
-          "全双工语音",
-          2
+          "ai",
+          17
         ],
         [
-          "开源语音",
-          2
+          "speech",
+          5
+        ],
+        [
+          "agent",
+          5
+        ],
+        [
+          "model",
+          5
         ],
         [
           "香港",
-          1
+          4
         ],
         [
-          "述职",
-          1
+          "policy",
+          4
         ],
         [
-          "大湾区",
-          1
+          "澳门",
+          3
         ],
         [
-          "政务",
-          1
+          "tool",
+          3
         ],
         [
-          "KV缓存淘汰",
-          1
+          "中葡平台",
+          2
         ],
         [
-          "L0门控",
-          1
+          "voice",
+          2
         ],
         [
-          "语音对话模型",
-          1
+          "market",
+          2
         ],
         [
-          "音频编辑",
-          1
-        ],
-        [
-          "强化学习",
-          1
-        ],
-        [
-          "论文",
-          1
+          "澳門",
+          2
         ]
       ]
     }
@@ -6456,7 +7067,7 @@
     "updated_at": "2026-12-19 17:52:21"
   },
   "deepread": {
-    "as_of": "2026-12-20 06:33",
+    "as_of": "2026-12-20 07:07",
     "has_data": true,
     "empty_reason": "",
     "dive_count": 6,
@@ -6762,7 +7373,7 @@
     "note": "以上深读由当前库内真实记录整理，事实与推断已分层标注；未核实或暂无音频的项目已如实说明。"
   },
   "transmissions": {
-    "as_of": "2026-12-20 06:33",
+    "as_of": "2026-12-20 07:07",
     "has_data": true,
     "empty_reason": "",
     "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
@@ -6778,7 +7389,7 @@
         ],
         "corroboration_code": "cross_domain",
         "corroboration_label": "跨域交叉（行情为单一延迟源）",
-        "freshness_note": "行情时间 2026-12-18 16:00:02 · 线索更新 2026-12-19 11:11",
+        "freshness_note": "行情时间 2026-12-18 16:00:02 · 线索更新 2026-12-20 07:07",
         "confidence_note": "中等：行情为延迟快照且单一来源，技术线索多数仍属单源研究阶段。",
         "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
         "sources": [
@@ -6798,7 +7409,7 @@
           }
         ],
         "layers": {
-          "what_happened": "美股算力与科技：英伟达 (NVDA) 141.22 USD (+2.50%)；超威半导体 (AMD) 512.84 USD (+1.12%)；微软 (MSFT) 452.15 USD (+2.95%)；港股参照：恒生指数 (HSI) 22006.64 HKD (+0.61%)；腾讯控股 (00700.HK) 341.0 HKD (-0.29%)；开源语音库内活跃线索 5 条（最新：Project Alicization Technical Report: Buil）。",
+          "what_happened": "美股算力与科技：英伟达 (NVDA) 141.22 USD (+2.50%)；超威半导体 (AMD) 512.84 USD (+1.12%)；微软 (MSFT) 452.15 USD (+2.95%)；港股参照：恒生指数 (HSI) 22006.64 HKD (+0.61%)；腾讯控股 (00700.HK) 341.0 HKD (-0.29%)；开源语音库内活跃线索 6 条（最新：Project Alicization Technical Report: Buil）。",
           "money_flow_and_transmission": "推演路径：若美股算力股维持强势而港股权重科技偏弱，说明资金短期更集中于上游算力与美股流动性；同时本地轻量/开源语音进展持续，意味着应用层「按量调云」与「本地零成本跑」的成本差仍在扩大（相关≠因果）。",
           "local_personal_impact": "对个人与小店的含义：暂不因单日算力股涨幅追高或买云卡，先守住本地免费语音路线与低成本验证纪律；港股仓位若存在，需把美股算力逻辑与港股流动性逻辑拆开观察。",
           "counter_and_falsify": "反方：港美股背离可能仅是假期前后流动性偏薄所致；开源语音演示效果未必达商用。证伪线：若恒指跌破近期震荡区间或开源方案实测音质/粤语读法不达标，则上述推演需降级。"
@@ -6971,12 +7582,12 @@
     "source_precision": {
       "multi_official_chains": 2,
       "cross_domain_chains": 1,
-      "active_intel_count": 9,
-      "unverified_intel_count": 6,
+      "active_intel_count": 20,
+      "unverified_intel_count": 17,
       "lagged_annual_count": 4,
       "delayed_quote_count": 7,
-      "latest_source_run_at": "2026-12-19 11:11:01",
-      "latest_intel_at": "2026-12-19 11:11:01"
+      "latest_source_run_at": "2026-12-20 07:06:33",
+      "latest_intel_at": "2026-12-20 07:07:24"
     },
     "calibration_summary": {
       "total": 10,
