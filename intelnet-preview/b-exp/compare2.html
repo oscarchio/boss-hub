@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A/B 对比 2 · 口语稿 Ming A/B 档 vs Gemini</title>
+<style>
+  body{margin:0;background:#0b1220;color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:16px;}
+  .card{max-width:640px;margin:0 auto 12px;background:#111c31;border:1px solid #24324a;border-radius:14px;padding:16px;}
+  h1{font-size:18px;margin:0 0 4px;} h2{font-size:15px;margin:14px 0 6px;}
+  .sub{font-size:12px;color:#94a3b8;margin-bottom:10px;}
+  .tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;margin-right:6px;}
+  .ming{background:#0ea5e9;color:#03121f;} .gem{background:#a78bfa;color:#1e1035;} .b{background:#10b981;color:#022c22;} .old{background:#64748b;color:#0b1220;}
+  .box{background:#0d1728;border:1px dashed #2c3e5c;border-radius:10px;padding:10px;margin:8px 0;font-size:13.5px;line-height:1.65;}
+  audio{width:100%;margin:6px 0;}
+  .meta{font-size:11.5px;color:#94a3b8;line-height:1.55;}
+  .note{font-size:11.5px;color:#94a3b8;line-height:1.6;margin-top:10px;}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>口语稿 · Ming A/B 两档后期 vs Gemini</h1>
+  <div class="sub">零 API 费、本地合成 + ffmpeg 后期 · 只供用户试听挑刺 · 未对外发给商户</div>
+  <div class="box">今日轉涼喇，出街記住著多件衫啊！冬至我哋照常開到夜晚十點，招牌禮盒一百八十八蚊一盒，買兩盒仲送多份手信，經過記得入嚟望望啦！</div>
+
+  <h2><span class="tag b">新 · B 档（推荐先听）</span></h2>
+  <audio controls preload="metadata" src="ming_colloquial_B_fast_silence.mp3"></audio>
+  <div class="meta">14.36s · 44.1kHz mono · -16.26 LUFS / TP -1.44 dBTP · LRA 3.2 · 高通 80Hz + atempo 1.15 + 过长静音(1.38s/0.64s)压到 0.4s + 温和压缩/两遍 loudnorm · 约 4.5 字/秒（65 字符含标点）</div>
+
+  <h2><span class="tag ming">新 · A 档（仅归一化）</span></h2>
+  <audio controls preload="metadata" src="ming_colloquial_A_norm16.mp3"></audio>
+  <div class="meta">17.90s · 44.1kHz mono · -16.19 LUFS / TP -1.49 dBTP · LRA 3.5 · 原速保留（原始干声 -27.15 LUFS / TP -2.97，LRA 8.3）</div>
+</div>
+
+<div class="card">
+  <h2><span class="tag gem">Gemini · street（你提供的版本）</span></h2>
+  <audio controls preload="metadata" src="gemini_street_15s.wav"></audio>
+  <div class="meta">12.78s · 24kHz mono s16 · -16.0 LUFS / TP -0.6 dBTP · LRA 1.7 · 3 处停顿 0.65 / 0.30 / 0.28s。是否同一口语稿我无法听内容核实，请你自己对照。</div>
+  <h2><span class="tag old">旧 · Ming 书面稿（对照）</span></h2>
+  <audio controls preload="metadata" src="merchant_reminder_15s_norm.mp3"></audio>
+  <div class="meta">15.50s · 书面稿 53 字 · 约 3.42 字/秒 · 归一版；原始 -29.9 LUFS</div>
+</div>
+
+<div class="card">
+  <div class="note"><strong>客观数据（AI 无法听读音/听感，需你耳朵判）：</strong><br>
+  · 速度：旧书面稿 3.42 字/秒 → 口语稿 B 档（14.36s 含标点 65 字符）约 4.5 字/秒，接近 Gemini 同稿 4.81 字/秒；Gemini street 12.78s。<br>
+  · 响度：新 A/B 均约 -16 LUFS、TP ≤ -1.44 dBTP，和 Gemini (-16.0 / -16.5) 同一水平，可直接手机播放。<br>
+  · 静音：口语稿 B 档把两段过长静音 1.38s / 0.64s 压到 0.4s（共省 1.22s）。<br>
+  · 未做：换参考干声（需一条 5–10 秒自然带笑粤语干声）；加提示音/背景音乐；人耳读法核对。</div>
+</div>
+</body>
+</html>
