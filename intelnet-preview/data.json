@@ -1,6 +1,334 @@
 {
-  "generated_at": "2026-12-19 19:53 (+08)",
+  "generated_at": "2026-12-20 03:37 (+08)",
   "overview": {
+    "rings_meta": [
+      {
+        "id": "self",
+        "label": "自身"
+      },
+      {
+        "id": "family",
+        "label": "家庭"
+      },
+      {
+        "id": "macau",
+        "label": "澳门/社区"
+      },
+      {
+        "id": "gba_china",
+        "label": "大湾区/国家"
+      },
+      {
+        "id": "world",
+        "label": "世界"
+      }
+    ],
+    "thinking_cards": [
+      {
+        "id": "THK-weather-WX-SMG-ACTUAL",
+        "ref_type": "weather",
+        "ref_id": "WX-SMG-ACTUAL",
+        "title": "澳门实况：12°C · 湿度 88% · 风速 20 km/h",
+        "rings": [
+          "self",
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "澳门实况 12°C（自身→家庭→澳门→大湾区）：防风保暖与警告跟踪",
+        "ring_impacts": [
+          {
+            "ring": "self",
+            "label": "自身",
+            "hit": true,
+            "fact": "澳门官方实况：澳门实况：12°C · 湿度 88% · 风速 20 km/h。",
+            "inference": "偏冷潮湿体感明显，夜班后吹风易受凉或诱发心率波动。",
+            "unknown": "未来 48 小时最低温实际下探幅度需以 SMG 后续更新为准。",
+            "one_liner": "散步听播报加防风外套，护心率防受凉"
+          },
+          {
+            "ring": "family",
+            "label": "家庭",
+            "hit": true,
+            "fact": "SMG 官方实况（2026-12-19 17:00）：气温 12°C，相对湿度 88%，风速 20 km/h NNW。",
+            "inference": "家中长者/孩子需留意保暖与室内通风，检查热水与常用感冒药。",
+            "unknown": "具体家庭成员外出日程未纳入系统。",
+            "one_liner": "提醒屋企人添衣、防潮保暖"
+          },
+          {
+            "ring": "macau",
+            "label": "澳门/社区",
+            "hit": true,
+            "fact": "SMG 观测时间 2026-12-19 17:00；一道冷鋒已橫過廣東沿岸，與其相關的強烈冬季季候風及雲雨帶正影響該區。本港方面，下午各區氣溫普遍較昨日低五至七度。 天氣轉冷。明早市區最低氣溫約11度，高地及新界部分地區嚴寒。今晚及明早多雲及有幾陣雨。明日日間漸轉天晴乾燥，最高氣溫約15度。吹清勁北風，離岸吹強風，明日初時高地達烈風程度。",
+            "inference": "若后续发出寒冷/季候风警告，双考通勤、室外活动与小商户晚间客流可能受影响。",
+            "unknown": "是否升级正式警告信号尚未确认。",
+            "one_liner": "留意 SMG 预警与 12/23 双考交表通勤"
+          },
+          {
+            "ring": "gba_china",
+            "label": "大湾区/国家",
+            "hit": true,
+            "fact": "香港 HKO 与澳门 SMG 同步监测广东沿岸冷空气过程。",
+            "inference": "冷锋/强季候风影响大湾区渡轮、大桥横风及短期用电取暖负荷。",
+            "unknown": "区域航运/渡轮实际停航比例尚未知。",
+            "one_liner": "跟踪珠江口风力与供暖/电力负荷"
+          },
+          {
+            "ring": "world",
+            "label": "世界",
+            "hit": false,
+            "fact": "属东亚冬季常规冷空气过程。",
+            "inference": "无全球级灾害或大宗商品冲击信号。",
+            "unknown": "北半球冬季极寒范围是否异常扩大待后续气象周报核实。",
+            "one_liner": "常规季节波动，无全球冲击"
+          }
+        ],
+        "micro": {
+          "summary": "澳门实况：12°C · 湿度 88% · 风速 20 km/h。SMG 官方实况（2026-12-19 17:00）：气温 12°C，相对湿度 88%，风速 20 km/h NNW。",
+          "evidence": [
+            "SMG 官方实况（2026-12-19 17:00）",
+            "一道冷鋒已橫過廣東沿岸，與其相關的強烈冬季季候風及雲雨帶正影響該區。本港方面，下午各區氣溫普遍較昨日低五至七度。 天氣轉冷。明早市區最低氣溫約11度，高地及新界部分地區嚴寒。今晚及明早多雲及有幾陣雨。明日日間漸轉天晴乾燥，最高氣溫約15度。吹清勁北風，離岸吹強風，明日初時高地達烈風程度。"
+          ],
+          "sources": [
+            "https://xml.smg.gov.mo/c_actual_brief.xml"
+          ],
+          "missing": "未来 48 小时 SMG 实测最低温极值与是否触发正式寒冷/强季候风警告。"
+        },
+        "macro": {
+          "summary": "冬季强季候风/冷锋南下是珠江口常见季节性事件，对电力负荷、健康医疗和线下消费存在短期传导。",
+          "trend": "12 月中下旬粤港澳进入气温波动期。",
+          "transmission": "冷空气南下 → 体感降温与风力增强 → 呼吸/心血管就医增加、夜间外摆与散步时段缩短、用电需求上升。",
+          "counter_evidence": "若冷锋减弱并迅速转为天晴干燥，体感压力将在 24–48 小时内缓解。"
+        },
+        "strategist": {
+          "stance": "短期把「保暖护心率 + 保持每日散步节奏」设为优先，持续盯住 SMG/HKO 是否挂出正式警告。",
+          "priority": "高（即时个人与家庭健康相关）",
+          "action_now": "今日散步（约 12°C）加防风外套并缩短顶风停留；提醒家人添衣；12/23 双考交表前一天复查天气。",
+          "avoid_action": "不要夜班后未保暖直接吹冷风，也不要把普通降温夸大为极端灾情。",
+          "confidence": "中",
+          "probability": 0.45,
+          "counter_evidence": "实况虽低至 12°C，但白昼回温或风力偏弱时未必达到正式警告标准。",
+          "invalidation": "至 2026-12-21 23:59 前以 SMG c_actual_brief.xml 及 SMG/HKO warnsum 为准；最低气温 >11.0°C 且无生效警告则预测记 0。",
+          "value_anchor": "个人健康底盘与家人舒适安全优先于户外硬扛。",
+          "disclaimer": "以上为个人行动建议与概率判断，天气警告以 SMG/HKO 官方发布为准。"
+        },
+        "divergence_note": "微观实况（12°C）尚未触发官方警告，但主观层因结合「夜班护心率 + 湿度 88%」把个人优先级上调为「高」。",
+        "source_url": "https://xml.smg.gov.mo/c_actual_brief.xml",
+        "event_date": "2026-12-19 17:00",
+        "updated_at": "2026-12-19 20:57"
+      },
+      {
+        "id": "THK-weather-WX-USGS-us7000u727",
+        "ref_type": "weather",
+        "ref_id": "WX-USGS-us7000u727",
+        "title": "M7.1 地震 · East of Hokkaido, Japan",
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "远区强震（世界环观察）：无澳门直接风险，切勿恐慌",
+        "ring_impacts": [
+          {
+            "ring": "self",
+            "label": "自身",
+            "hit": false,
+            "fact": "震中不在珠江口 500km 预警圈内，未触发本地警报。",
+            "inference": "对你在澳门的日常散步与出行无直接安全影响。",
+            "unknown": "是否引发远洋跨国航线调整尚待观察。",
+            "one_liner": "远区地震，澳门日常无需恐慌"
+          },
+          {
+            "ring": "family",
+            "label": "家庭",
+            "hit": false,
+            "fact": "无珠江口建筑烈度影响报告。",
+            "inference": "家庭水电与楼宇无需紧急避险。",
+            "unknown": "海外亲友/旅游行程需视当地官方公告核查。",
+            "one_liner": "屋企无直接影响，留意海外亲友动态即可"
+          },
+          {
+            "ring": "macau",
+            "label": "澳门/社区",
+            "hit": false,
+            "fact": "SMG/HKO 未对本震发布澳门本地地震警示。",
+            "inference": "本地学校、双考及口岸运行不受影响。",
+            "unknown": "若后续有海啸修正通报再跟踪。",
+            "one_liner": "澳门社会与双考照常"
+          },
+          {
+            "ring": "gba_china",
+            "label": "大湾区/国家",
+            "hit": false,
+            "fact": "震中位于中国珠江口预警范围之外。",
+            "inference": "暂未见粤港澳基建或能源中断信号。",
+            "unknown": "如涉及日韩半导体/海运链条，需观察数日后再确认。",
+            "one_liner": "关注区域供应链余波（非即时冲击）"
+          },
+          {
+            "ring": "world",
+            "label": "世界",
+            "hit": true,
+            "fact": "USGS 24h 地震监测：震级 M7.1，位置 East of Hokkaido, Japan，距澳门约 3947.9 km，时间 2026-12-18 20:54，海啸标记=1（远区参考）。",
+            "inference": "M7.1 属显著地震级别，可能影响当地防灾、航运与保险定价预期。",
+            "unknown": "震后灾损与海啸影响以 USGS / 当地气象厅后续更新为准。",
+            "one_liner": "全球防灾与供应链/保险观察信号"
+          }
+        ],
+        "micro": {
+          "summary": "USGS 24h 地震监测：震级 M7.1，位置 East of Hokkaido, Japan，距澳门约 3947.9 km，时间 2026-12-18 20:54，海啸标记=1（远区参考）。",
+          "evidence": [
+            "来源：USGS",
+            "时间：2026-12-18 20:54",
+            "区域：East of Hokkaido, Japan"
+          ],
+          "sources": [
+            "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+          ],
+          "missing": "本地震后实测灾损、海啸最终评估与半导体厂停工核实。"
+        },
+        "macro": {
+          "summary": "环太平洋强震属于高频地质事件，真正需要跟踪的是震中是否叠加港口/芯片/能源枢纽。",
+          "trend": "全球供应链与再保险市场对自然灾害敏感度上升。",
+          "transmission": "震中地区交通/厂房核检 → 航运或上游元件交期波动 → 全球保险费率预期。",
+          "counter_evidence": "多数外海强震未造成实质基础设施损毁，市场反应常在 1–2 个交易日内消退。"
+        },
+        "strategist": {
+          "stance": "保持冷静观察，不改变澳门生活与备考计划，仅将供应链作为远端慢变量。",
+          "priority": "低（信息跟踪，无需立刻行动）",
+          "action_now": "如关注 AI 硬件/半导体标的，未来 48 小时留意日方厂商是否有停工公告。",
+          "avoid_action": "不要因标题出现 M7+ 就传播恐慌或盲目调整家庭物资/交易仓位。",
+          "confidence": "高",
+          "probability": 0.85,
+          "counter_evidence": "历史强震偶有二次余震引发意料之外的港口/电力中断。",
+          "invalidation": "未来 48 小时内 USGS/SMG 发布影响南海或珠江口的海啸/地震官方警示，或主要晶圆厂确认停产 >=24 小时。",
+          "value_anchor": "以你在澳门的安全、家人安心与备考精力聚焦为首要目标。",
+          "disclaimer": "以上为有依据的主观判断与优先级建议，非官方应急指令或投资建议。"
+        },
+        "divergence_note": "标题震级较高（易引发恐慌），但按五环距离滤波后对澳门本地无直接影响，显著低于媒体直觉热度。",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+        "event_date": "2026-12-18 20:54",
+        "updated_at": "2026-12-19 20:57"
+      },
+      {
+        "id": "THK-geo-GEO-HQ-83351044",
+        "ref_type": "geo",
+        "ref_id": "GEO-HQ-83351044",
+        "title": "关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读",
+        "rings": [
+          "self",
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "长期",
+        "ring_summary": "澳琴政策慢变量（自身→家庭→澳门→大湾区）：跟踪落地细则而非解读稿",
+        "ring_impacts": [
+          {
+            "ring": "self",
+            "label": "自身",
+            "hit": true,
+            "fact": "官网已发布政策解读原文。",
+            "inference": "若考虑澳琴双城居住或控制生活成本，这是直接影响租房选项的政策信号。",
+            "unknown": "个人申请资格、房源位置与通勤实测时间尚未知。",
+            "one_liner": "居住成本与澳琴通勤备选方案"
+          },
+          {
+            "ring": "family",
+            "label": "家庭",
+            "hit": true,
+            "fact": "政策涉及保障性租赁住房制度。",
+            "inference": "中长期或影响家庭跨区租住性价比与住房支出结构。",
+            "unknown": "实际交付套数、租金折扣比例及医疗配套成熟度未核实。",
+            "one_liner": "评估家庭居住/租金成本替代选项"
+          },
+          {
+            "ring": "macau",
+            "label": "澳门/社区",
+            "hit": true,
+            "fact": "发布机构：横琴粤澳深合区官网（原页未标注日期）。",
+            "inference": "持续推动澳门居民/人才向横琴居住与产业外溢。",
+            "unknown": "澳门本地租金短期是否受分流影响尚无 DSEC 月度新数据。",
+            "one_liner": "澳琴一体化慢变量：留意居住分流"
+          },
+          {
+            "ring": "gba_china",
+            "label": "大湾区/国家",
+            "hit": true,
+            "fact": "横琴官网公开政策解读：关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读。",
+            "inference": "体现琴澳规则衔接与保障房政策试点。",
+            "unknown": "后续细则申报通知、获批数量及跨部门协调进展待观察。",
+            "one_liner": "深合区政策兑现进度标尺"
+          },
+          {
+            "ring": "world",
+            "label": "世界",
+            "hit": false,
+            "fact": "属区域居住与深合区政策。",
+            "inference": "无直接全球宏观冲击。",
+            "unknown": "外资与跨境人才实际流入规模未知。",
+            "one_liner": "局部政策，无全球直接冲击"
+          }
+        ],
+        "micro": {
+          "summary": "横琴官网公开政策解读：关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读。",
+          "evidence": [
+            "区域：横琴/澳琴",
+            "发布日期：原页未标日期（不填今天）"
+          ],
+          "sources": [
+            "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3941239.html"
+          ],
+          "missing": "正式房源配额、租金基准价、澳门居民申请门槛与实际入住率。"
+        },
+        "macro": {
+          "summary": "横琴持续以保障性租赁住房及产业扶持降低琴澳融合门槛，核心矛盾在于「政策解读多 vs 配套细则与实际入驻率滞后」。",
+          "trend": "粤港澳大湾区跨城居住与制度衔接稳步推进。",
+          "transmission": "租赁住房政策 → 居住成本预期下降 → 人才与中小商户评估跨境布局 → 长期分流部分澳门居住压力。",
+          "counter_evidence": "通关通勤时间、医疗教育衔接与商业配套不足，可能限制实际搬迁意愿。"
+        },
+        "strategist": {
+          "stance": "把它当成「需要核查落地细则的长期期权」，现阶段先做信息跟踪与成本对比，不急于做居住搬迁决策。",
+          "priority": "中（长期居住成本与澳琴布局）",
+          "action_now": "将正式申报指南、租金定价与通勤耗时列入月度跟踪清单；先聚焦澳门双考。",
+          "avoid_action": "不要仅凭一篇「政策解读」宣传稿就认为房源立刻充足或租金立即大降。",
+          "confidence": "中",
+          "probability": 0.62,
+          "counter_evidence": "过往类似扶持办法常在解读后数月才落地首批名单。",
+          "invalidation": "至 2027-01-18，以 hengqin.gov.cn 或 gov.mo 公开正式文件为准；无 >=1 项执行/申请通知记 0。",
+          "value_anchor": "以实际生活成本、通勤时间与家庭便利度为锚，不被概念性政策带节奏。",
+          "disclaimer": "以上为有依据的主观判断与优先级建议，不构成房产或迁居保证。"
+        },
+        "divergence_note": "政策解读标题偏向利好，但主观层强调「解读 ≠ 房源兑现」，将当前行动降为「观察等待细则」。",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3941239.html",
+        "event_date": "",
+        "updated_at": "2026-12-19 20:57"
+      }
+    ],
+    "freshness": {
+      "intel_updated_at": "2026-12-19 11:11:01",
+      "weather_updated_at": "2026-12-19 17:49:08",
+      "livelihood_updated_at": "2026-12-19 17:48:59",
+      "world_stats_updated_at": "2026-12-19 17:48:50"
+    },
     "weather": {
       "has_data": true,
       "risk_lamp": "yellow",
@@ -47,7 +375,20 @@
         ],
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.28911v1",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
       },
       {
         "id": "IN-20261217-f000cf27",
@@ -67,7 +408,20 @@
         ],
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.29415v1",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "family",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）"
       },
       {
         "id": "LEG-20261218-001",
@@ -85,7 +439,18 @@
         ],
         "source_name": "旧情报库/2026-12.jsonl",
         "source_url": "https://example.com",
-        "verified": true
+        "verified": true,
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
       },
       {
         "id": "LEG-20261218-002",
@@ -105,7 +470,20 @@
         ],
         "source_name": "旧情报库/2026-12.jsonl",
         "source_url": "https://github.com/index-tts/index-tts",
-        "verified": true
+        "verified": true,
+        "rings": [
+          "self",
+          "gba_china",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "大湾区/国家",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 大湾区/国家 → 世界（提示 · 短期）"
       },
       {
         "id": "IN-20261217-182ed18e",
@@ -125,7 +503,20 @@
         ],
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.29252v1",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
       },
       {
         "id": "IN-20261217-ebfafab3",
@@ -145,7 +536,18 @@
         ],
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.28992v1",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "macau"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 澳门/社区（提示 · 短期）"
       }
     ],
     "latest_briefs": [
@@ -181,11 +583,11 @@
       }
     ],
     "latest_exam": {
-      "id": "DOC-40",
-      "date": "2026-12-18",
-      "title": "司警職安健活動與雙考政務地址辨析（冷知識）",
-      "exam_point": "430 統考紙張遞交地點為水坑尾街 162 號公共行政大樓（行政公職局，週一至四 09:00–17:45、週五 09:00–17:30），而第 36 屆保安學員交表處為青茂政府辦公大樓八樓，切勿混淆。",
-      "source": "司法警察局活動消息"
+      "id": "DOC-41",
+      "date": "2026-12-19",
+      "title": "行政長官岑浩輝赴京述職（2026-12-20 至 2026-12-22）",
+      "exam_point": "中央與特區關係、行政長官述職、署理行政長官安排；來源：澳門特區政府新聞局 GCS（2026-12-19 11:00）。",
+      "source": "澳門特區政府新聞局 GCS（2026-12-19 11:00）。"
     },
     "podcast": {
       "available": true,
@@ -215,7 +617,20 @@
         ],
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.28911v1",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
       },
       {
         "id": "IN-20261217-f000cf27",
@@ -235,7 +650,20 @@
         ],
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.29415v1",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "family",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）"
       },
       {
         "id": "IN-20261217-182ed18e",
@@ -255,7 +683,20 @@
         ],
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.29252v1",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
       },
       {
         "id": "IN-20261217-ebfafab3",
@@ -275,7 +716,18 @@
         ],
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.28992v1",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "macau"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 澳门/社区（提示 · 短期）"
       },
       {
         "id": "IN-20261218-e1b06b64",
@@ -295,7 +747,20 @@
         ],
         "source_name": "Hacker News 前沿与一人公司",
         "source_url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 澳门/社区 → 世界（提示 · 短期）"
       },
       {
         "id": "IN-20261219-75b41c38",
@@ -315,7 +780,22 @@
         ],
         "source_name": "香港政府新闻网（综合）",
         "source_url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900236.htm",
-        "verified": false
+        "verified": false,
+        "rings": [
+          "self",
+          "macau",
+          "gba_china",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区",
+          "大湾区/国家",
+          "世界"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 澳门/社区 → 大湾区/国家 → 世界（关注 · 短期）"
       },
       {
         "id": "LEG-20261218-001",
@@ -333,7 +813,18 @@
         ],
         "source_name": "旧情报库/2026-12.jsonl",
         "source_url": "https://example.com",
-        "verified": true
+        "verified": true,
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
       },
       {
         "id": "LEG-20261218-002",
@@ -353,7 +844,20 @@
         ],
         "source_name": "旧情报库/2026-12.jsonl",
         "source_url": "https://github.com/index-tts/index-tts",
-        "verified": true
+        "verified": true,
+        "rings": [
+          "self",
+          "gba_china",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "大湾区/国家",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 大湾区/国家 → 世界（提示 · 短期）"
       },
       {
         "id": "INS-I-0001",
@@ -372,7 +876,18 @@
         ],
         "source_name": "旧洞见卡 v1",
         "source_url": "",
-        "verified": true
+        "verified": true,
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
       },
       {
         "id": "INS-I-0002",
@@ -391,7 +906,18 @@
         ],
         "source_name": "旧洞见卡 v1",
         "source_url": "",
-        "verified": true
+        "verified": true,
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
       }
     ],
     "facets": {
@@ -884,7 +1410,20 @@
         "summary": "香港天文台发出：寒冷天氣警告，发布时间 2026-12-19T11:45:00+08:00。",
         "is_official_warning": true,
         "observed_at": "2026-12-19T11:45:00+08:00",
-        "source_url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc"
+        "source_url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
+        "rings": [
+          "self",
+          "family",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 自身 → 家庭 → 大湾区/国家（关注 · 即时）"
       },
       {
         "agency": "HKO",
@@ -895,7 +1434,18 @@
         "summary": "香港天文台发出：強烈季候風信號，发布时间 2026-12-19T16:30:00+08:00。",
         "is_official_warning": true,
         "observed_at": "2026-12-19T16:30:00+08:00",
-        "source_url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc"
+        "source_url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
+        "rings": [
+          "self",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 自身 → 大湾区/国家（关注 · 即时）"
       },
       {
         "agency": "USGS",
@@ -906,7 +1456,18 @@
         "summary": "USGS 24h 地震监测：震级 M5.9，位置 76 km SSW of Ende, Indonesia，时间 2026-12-18 15:06，海啸标记=0。",
         "is_official_warning": true,
         "observed_at": "2026-12-18 15:06",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+        "rings": [
+          "family",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "世界"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 世界（关注 · 即时）"
       },
       {
         "agency": "USGS",
@@ -917,7 +1478,18 @@
         "summary": "USGS 24h 地震监测：震级 M5.2，位置 52 km ENE of Ossora, Russia，时间 2026-12-18 11:45，海啸标记=0。",
         "is_official_warning": true,
         "observed_at": "2026-12-18 11:45",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
+        "rings": [
+          "family",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "世界"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 世界（关注 · 即时）"
       },
       {
         "agency": "USGS",
@@ -928,7 +1500,18 @@
         "summary": "USGS 24h 地震监测：震级 M5.1，位置 100 km W of El Aguilar, Argentina，时间 2026-12-19 06:38，海啸标记=0。",
         "is_official_warning": true,
         "observed_at": "2026-12-19 06:38",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+        "rings": [
+          "family",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "世界"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 世界（关注 · 即时）"
       },
       {
         "agency": "USGS",
@@ -939,7 +1522,20 @@
         "summary": "USGS 24h 地震监测：震级 M7.1，位置 East of Hokkaido, Japan，距澳门约 3947.9 km，时间 2026-12-18 20:54，海啸标记=1（远区参考）。",
         "is_official_warning": false,
         "observed_at": "2026-12-18 20:54",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+        "rings": [
+          "family",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 世界（关注 · 即时）"
       },
       {
         "agency": "USGS",
@@ -950,7 +1546,20 @@
         "summary": "USGS 24h 地震监测：震级 M5.6，位置 244 km N of Saipan, Northern Mariana Islands，距澳门约 3426.1 km，时间 2026-12-19 06:28，海啸标记=0（远区参考）。",
         "is_official_warning": false,
         "observed_at": "2026-12-19 06:28",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+        "rings": [
+          "family",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 世界（提示 · 即时）"
       },
       {
         "agency": "USGS",
@@ -961,7 +1570,20 @@
         "summary": "USGS 24h 地震监测：震级 M5.5，位置 central Mid-Atlantic Ridge，距澳门约 14996.2 km，时间 2026-12-19 03:42，海啸标记=0（远区参考）。",
         "is_official_warning": false,
         "observed_at": "2026-12-19 03:42",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+        "rings": [
+          "family",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 世界（提示 · 即时）"
       },
       {
         "agency": "USGS",
@@ -972,7 +1594,20 @@
         "summary": "USGS 24h 地震监测：震级 M5.7，位置 252 km SE of Masohi, Indonesia，距澳门约 3543.8 km，时间 2026-12-19 14:03，海啸标记=0（远区参考）。",
         "is_official_warning": false,
         "observed_at": "2026-12-19 14:03",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+        "rings": [
+          "family",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 世界（提示 · 即时）"
       },
       {
         "agency": "USGS",
@@ -983,7 +1618,20 @@
         "summary": "USGS 24h 地震监测：震级 M5.5，位置 56 km S of Champerico, Guatemala，距澳门约 15146.2 km，时间 2026-12-19 12:56，海啸标记=0（远区参考）。",
         "is_official_warning": false,
         "observed_at": "2026-12-19 12:56",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
+        "rings": [
+          "family",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 世界（提示 · 即时）"
       },
       {
         "agency": "USGS",
@@ -994,7 +1642,20 @@
         "summary": "USGS 24h 地震监测：震级 M5.3，位置 45 km SSE of Champerico, Guatemala，距澳门约 15141.4 km，时间 2026-12-19 12:12，海啸标记=0（远区参考）。",
         "is_official_warning": false,
         "observed_at": "2026-12-19 12:12",
-        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b"
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+        "rings": [
+          "family",
+          "macau",
+          "world"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 世界（提示 · 即时）"
       },
       {
         "agency": "HKO",
@@ -1005,7 +1666,18 @@
         "summary": "一道冷鋒已橫過廣東沿岸，與其相關的強烈冬季季候風及雲雨帶正影響該區。本港方面，下午各區氣溫普遍較昨日低五至七度。 天氣轉冷。明早市區最低氣溫約11度，高地及新界部分地區嚴寒。今晚及明早多雲及有幾陣雨。明日日間漸轉天晴乾燥，最高氣溫約15度。吹清勁北風，離岸吹強風，明日初時高地達烈風程度。",
         "is_official_warning": false,
         "observed_at": "2026-12-19T17:45:00+08:00",
-        "source_url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=flw&lang=tc"
+        "source_url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=flw&lang=tc",
+        "rings": [
+          "self",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 自身 → 大湾区/国家（关注 · 即时）"
       },
       {
         "agency": "SMG",
@@ -1016,7 +1688,18 @@
         "summary": "SMG 官方实况（2026-12-19 17:00）：气温 12°C，相对湿度 88%，风速 20 km/h NNW。",
         "is_official_warning": false,
         "observed_at": "2026-12-19 17:00",
-        "source_url": "https://xml.smg.gov.mo/c_actual_brief.xml"
+        "source_url": "https://xml.smg.gov.mo/c_actual_brief.xml",
+        "rings": [
+          "self",
+          "macau"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 自身 → 澳门/社区（提示 · 即时）"
       }
     ],
     "updated_at": "2026-12-19 17:49:08"
@@ -1231,7 +1914,18 @@
         "impact_hypothesis": "【推测】需结合后续 DSEC 月度统计或具体行政法规判断实质影响范围。",
         "verification_signal": "核对原通告及后续跟进报道（发布：2026-12-19）。",
         "source_name": "澳门政府新闻局 RSS",
-        "source_url": "https://www.gov.mo/zh-hant/news/1290544/"
+        "source_url": "https://www.gov.mo/zh-hant/news/1290544/",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）"
       },
       {
         "title": "中國人民銀行委任葡語國家人民幣清算行",
@@ -1241,7 +1935,18 @@
         "impact_hypothesis": "【推测】需结合后续 DSEC 月度统计或具体行政法规判断实质影响范围。",
         "verification_signal": "核对原通告及后续跟进报道（发布：2026-12-19）。",
         "source_name": "澳门政府新闻局 RSS",
-        "source_url": "https://www.gov.mo/zh-hant/news/1290538/"
+        "source_url": "https://www.gov.mo/zh-hant/news/1290538/",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）"
       },
       {
         "title": "澳門特區堅決反對台灣當局陸委會所謂“澳門情勢研析”",
@@ -1251,7 +1956,18 @@
         "impact_hypothesis": "【推测】需结合后续 DSEC 月度统计或具体行政法规判断实质影响范围。",
         "verification_signal": "核对原通告及后续跟进报道（发布：2026-12-19）。",
         "source_name": "澳门政府新闻局 RSS",
-        "source_url": "https://www.gov.mo/zh-hant/news/1290503/"
+        "source_url": "https://www.gov.mo/zh-hant/news/1290503/",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）"
       },
       {
         "title": "行政長官岑浩輝明（20）日將赴京述職",
@@ -1261,7 +1977,18 @@
         "impact_hypothesis": "【推测】需结合后续 DSEC 月度统计或具体行政法规判断实质影响范围。",
         "verification_signal": "核对原通告及后续跟进报道（发布：2026-12-19）。",
         "source_name": "澳门政府新闻局 RSS",
-        "source_url": "https://www.gov.mo/zh-hant/news/1290260/"
+        "source_url": "https://www.gov.mo/zh-hant/news/1290260/",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（关注 · 即时）"
       },
       {
         "title": "《横琴粤澳深度合作区促进电子商务产业高质量发展扶持办法》政策解读",
@@ -1271,7 +1998,18 @@
         "impact_hypothesis": "【推测】若细则落实顺利，将影响澳琴跨境产业成本、人才居住分流或企业补贴申请门槛。",
         "verification_signal": "后续跟踪正式申报通知、获批企业名单及实际入驻率（发布：无发布日期）。",
         "source_name": "横琴粤澳深合区官网",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3962078.html"
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3962078.html",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 长期）"
       },
       {
         "title": "一图读懂《关于促进合作区酒店业高质量发展的若干措施》和《存量空闲建筑临时改作酒店使用操作指引》政策解读",
@@ -1281,7 +2019,18 @@
         "impact_hypothesis": "【推测】若细则落实顺利，将影响澳琴跨境产业成本、人才居住分流或企业补贴申请门槛。",
         "verification_signal": "后续跟踪正式申报通知、获批企业名单及实际入驻率（发布：无发布日期）。",
         "source_name": "横琴粤澳深合区官网",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3959214.html"
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3959214.html",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）"
       },
       {
         "title": "一图读懂《横琴粤澳深度合作区琴澳联动支持澳门债券市场高质量发展扶持办法》政策解读",
@@ -1291,7 +2040,18 @@
         "impact_hypothesis": "【推测】若细则落实顺利，将影响澳琴跨境产业成本、人才居住分流或企业补贴申请门槛。",
         "verification_signal": "后续跟踪正式申报通知、获批企业名单及实际入驻率（发布：无发布日期）。",
         "source_name": "横琴粤澳深合区官网",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3944550.html"
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3944550.html",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 长期）"
       },
       {
         "title": "关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读",
@@ -1301,7 +2061,20 @@
         "impact_hypothesis": "【推测】若细则落实顺利，将影响澳琴跨境产业成本、人才居住分流或企业补贴申请门槛。",
         "verification_signal": "后续跟踪正式申报通知、获批企业名单及实际入驻率（发布：无发布日期）。",
         "source_name": "横琴粤澳深合区官网",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3941239.html"
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3941239.html",
+        "rings": [
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 大湾区/国家（关注 · 长期）"
       },
       {
         "title": "一图读懂《横琴粤澳深度合作区琴澳联动支持飞机租赁产业高质量发展扶持办法》政策解读",
@@ -1311,7 +2084,20 @@
         "impact_hypothesis": "【推测】若细则落实顺利，将影响澳琴跨境产业成本、人才居住分流或企业补贴申请门槛。",
         "verification_signal": "后续跟踪正式申报通知、获批企业名单及实际入驻率（发布：无发布日期）。",
         "source_name": "横琴粤澳深合区官网",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3939361.html"
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3939361.html",
+        "rings": [
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 大湾区/国家（提示 · 长期）"
       },
       {
         "title": "《横琴粤澳深度合作区支持澳门珠江西岸国际航空运输枢纽（港）建设扶持办法（试行）》政策解读",
@@ -1321,7 +2107,18 @@
         "impact_hypothesis": "【推测】若细则落实顺利，将影响澳琴跨境产业成本、人才居住分流或企业补贴申请门槛。",
         "verification_signal": "后续跟踪正式申报通知、获批企业名单及实际入驻率（发布：无发布日期）。",
         "source_name": "横琴粤澳深合区官网",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3935117.html"
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3935117.html",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 长期）"
       }
     ]
   },
@@ -1714,9 +2511,9 @@
     }
   },
   "predictions": {
-    "as_of": "2026-12-19",
-    "total": 9,
-    "open_count": 7,
+    "as_of": "2026-12-20",
+    "total": 10,
+    "open_count": 8,
     "resolved_count": 2,
     "overdue_count": 0,
     "mean_brier": 0.3125,
@@ -1727,10 +2524,10 @@
       "tts_opensource": 1,
       "macau_exam": 1,
       "solopreneur": 1,
+      "weather": 2,
       "livelihood": 1,
       "macro": 1,
-      "market": 1,
-      "weather": 1
+      "market": 1
     },
     "records": [
       {
@@ -1747,7 +2544,18 @@
         "computed_brier": 0.4225,
         "hit_state": "miss",
         "overdue": false,
-        "evidence": []
+        "evidence": [],
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
       },
       {
         "id": "PRED-20261125-02",
@@ -1763,7 +2571,18 @@
         "computed_brier": 0.2025,
         "hit_state": "hit",
         "overdue": false,
-        "evidence": []
+        "evidence": [],
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
       },
       {
         "id": "PRED-20261219-03",
@@ -1779,7 +2598,18 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "evidence": []
+        "evidence": [],
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）"
       },
       {
         "id": "PRED-20261219-04",
@@ -1795,7 +2625,16 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "evidence": []
+        "evidence": [],
+        "rings": [
+          "macau"
+        ],
+        "ring_labels": [
+          "澳门/社区"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区（提示 · 短期）"
       },
       {
         "id": "PRED-20261219-05",
@@ -1811,7 +2650,49 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "evidence": []
+        "evidence": [],
+        "rings": [
+          "macau"
+        ],
+        "ring_labels": [
+          "澳门/社区"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区（提示 · 短期）"
+      },
+      {
+        "id": "PRED-THK-3A362FEB",
+        "domain": "weather",
+        "claim": "未来 48 小时（至 2026-12-21）内，澳门实况气温曾 <=11.0°C 或 SMG/HKO 发出 >=1 项官方寒冷/强季候风警告。",
+        "target": "澳门实况低温与 SMG/HKO 官方警告",
+        "horizon": "2026-12-21",
+        "criteria": "至 2026-12-21 23:59 前核对 SMG c_actual_brief.xml 最低气温 <=11.0°C 或 SMG/HKO warnsum 生效警告数 >=1；任一满足记 1，否则记 0。",
+        "invalidation": "至 2026-12-21 23:59 前以 SMG c_actual_brief.xml 及 SMG/HKO warnsum 为准；最低气温 >11.0°C 且无生效警告则预测记 0。",
+        "probability": 0.45,
+        "status": "open",
+        "outcome": null,
+        "computed_brier": null,
+        "hit_state": null,
+        "overdue": false,
+        "evidence": [
+          "https://xml.smg.gov.mo/c_actual_brief.xml"
+        ],
+        "rings": [
+          "self",
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 自身 → 家庭 → 澳门/社区 → 大湾区/国家（关注 · 即时）"
       },
       {
         "id": "PRED-LIV-20261219",
@@ -1830,7 +2711,20 @@
         "evidence": [
           "https://www.dsal.gov.mo/zh_tw/standard/index.html",
           "https://www.info.gov.hk/gia/rss/general_zh.xml"
-        ]
+        ],
+        "rings": [
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 大湾区/国家（关注 · 短期）"
       },
       {
         "id": "PRED-MAC-20261219",
@@ -1849,7 +2743,20 @@
         "evidence": [
           "https://www.hengqin.gov.cn/",
           "https://www.gov.mo/zh-hant/news/feed/"
-        ]
+        ],
+        "rings": [
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 家庭 → 澳门/社区 → 大湾区/国家（关注 · 长期）"
       },
       {
         "id": "PRED-MKT-20261219",
@@ -1867,7 +2774,16 @@
         "overdue": false,
         "evidence": [
           "https://qt.gtimg.cn/q=usNVDA,usAMD,usQQQ,usMSFT,hk00700,hkHSI,sh000001"
-        ]
+        ],
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 世界（提示 · 短期）"
       },
       {
         "id": "PRED-WX-20261219",
@@ -1887,7 +2803,22 @@
           "https://xml.smg.gov.mo/c_actual_brief.xml",
           "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=flw&lang=tc",
           "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc"
-        ]
+        ],
+        "rings": [
+          "self",
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "涉及 自身 → 家庭 → 澳门/社区 → 大湾区/国家（关注 · 即时）"
       }
     ]
   },
@@ -2746,8 +3677,8 @@
           "num": "七",
           "title": "七、每日情報自動更新紀錄",
           "line_start": 187,
-          "line_end": 260,
-          "line_count": 74,
+          "line_end": 262,
+          "line_count": 76,
           "blocks": [
             {
               "type": "p",
@@ -3158,6 +4089,19 @@
                 {
                   "level": 2,
                   "text": "地址防錯：430 統考紙張遞交地點為水坑尾街 162 號公共行政大樓（行政公職局，週一至四 09:00–17:45、週五 09:00–17:30），而第 36 屆保安學員交表處為青茂政府辦公大樓八樓，切勿混淆。"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "2026年12月19日"
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "level": 1,
+                  "text": "41. 行政長官岑浩輝赴京述職（2026-12-20 至 2026-12-22）：新聞局於 12 月 19 日 11:00 公布，行政長官岑浩輝將於 12 月 20 日至 22 日前往北京述職，向國家領導人匯報澳門特區政府過去一年施政工作及 2027 年施政重點；行政長官不在澳期間，由經濟財政司司長吳惠嫻臨時代理行政長官職務（香港特首李家超同日 12 月 20 日至 22 日赴京述職）。雙考考點：中央與特區關係、行政長官述職、署理行政長官安排；來源：澳門特區政府新聞局 GCS（2026-12-19 11:00）。"
                 }
               ]
             }
@@ -3668,6 +4612,17 @@
           ],
           "exam_point": "430 統考紙張遞交地點為水坑尾街 162 號公共行政大樓（行政公職局，週一至四 09:00–17:45、週五 09:00–17:30），而第 36 屆保安學員交表處為青茂政府辦公大樓八樓，切勿混淆。",
           "source": "司法警察局活動消息"
+        },
+        {
+          "id": "DOC-41",
+          "date": "2026-12-19",
+          "title": "行政長官岑浩輝赴京述職（2026-12-20 至 2026-12-22）",
+          "tags": [
+            "綜合"
+          ],
+          "bullets": [],
+          "exam_point": "中央與特區關係、行政長官述職、署理行政長官安排；來源：澳門特區政府新聞局 GCS（2026-12-19 11:00）。",
+          "source": "澳門特區政府新聞局 GCS（2026-12-19 11:00）。"
         }
       ]
     },
@@ -5409,5 +6364,576 @@
       }
     ],
     "updated_at": "2026-12-19 17:52:21"
+  },
+  "deepread": {
+    "as_of": "2026-12-20 03:37",
+    "has_data": true,
+    "empty_reason": "",
+    "dive_count": 6,
+    "dives": [
+      {
+        "id": "DR-THK-weather-WX-SMG-ACTUAL",
+        "source_kind": "五环三视角",
+        "title": "澳门实况：12°C · 湿度 88% · 风速 20 km/h",
+        "date": "2026-12-19 17:00",
+        "verified": true,
+        "confidence_label": "中",
+        "source_url": "https://xml.smg.gov.mo/c_actual_brief.xml",
+        "rings": [
+          "self",
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "layers": {
+          "what_happened": "澳门实况：12°C · 湿度 88% · 风速 20 km/h。SMG 官方实况（2026-12-19 17:00）：气温 12°C，相对湿度 88%，风速 20 km/h NNW。（依据：SMG 官方实况（2026-12-19 17:00）；一道冷鋒已橫過廣東沿岸，與其相關的強烈冬季季候風及雲雨帶正影響該區。本港方面，下午各區氣溫普遍較昨日低五至七度。 天氣轉冷。明早市區最低氣溫約11度，高地及新界部分地區嚴寒。今晚及明早多雲及有幾陣雨。明日日間漸轉天晴乾燥，最高氣溫約15度。吹清勁北風，離岸吹強風，明日初時高地達烈風程度。）",
+          "why_it_matters": "冬季强季候风/冷锋南下是珠江口常见季节性事件，对电力负荷、健康医疗和线下消费存在短期传导。 传导：冷空气南下 → 体感降温与风力增强 → 呼吸/心血管就医增加、夜间外摆与散步时段缩短、用电需求上升。",
+          "personal_impact": "澳门实况 12°C（自身→家庭→澳门→大湾区）：防风保暖与警告跟踪 判断：短期把「保暖护心率 + 保持每日散步节奏」设为优先，持续盯住 SMG/HKO 是否挂出正式警告。",
+          "counter_and_falsify": "实况虽低至 12°C，但白昼回温或风力偏弱时未必达到正式警告标准。 ｜ 证伪线：至 2026-12-21 23:59 前以 SMG c_actual_brief.xml 及 SMG/HKO warnsum 为准；最低气温 >11.0°C 且无生效警告则预测记 0。",
+          "next_action": "今日散步（约 12°C）加防风外套并缩短顶风停留；提醒家人添衣；12/23 双考交表前一天复查天气。"
+        }
+      },
+      {
+        "id": "DR-THK-weather-WX-USGS-us7000u727",
+        "source_kind": "五环三视角",
+        "title": "M7.1 地震 · East of Hokkaido, Japan",
+        "date": "2026-12-18 20:54",
+        "verified": true,
+        "confidence_label": "高",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+        "rings": [
+          "world"
+        ],
+        "ring_labels": [
+          "世界"
+        ],
+        "layers": {
+          "what_happened": "USGS 24h 地震监测：震级 M7.1，位置 East of Hokkaido, Japan，距澳门约 3947.9 km，时间 2026-12-18 20:54，海啸标记=1（远区参考）。（依据：来源：USGS；时间：2026-12-18 20:54；区域：East of Hokkaido, Japan）",
+          "why_it_matters": "环太平洋强震属于高频地质事件，真正需要跟踪的是震中是否叠加港口/芯片/能源枢纽。 传导：震中地区交通/厂房核检 → 航运或上游元件交期波动 → 全球保险费率预期。",
+          "personal_impact": "远区强震（世界环观察）：无澳门直接风险，切勿恐慌 判断：保持冷静观察，不改变澳门生活与备考计划，仅将供应链作为远端慢变量。",
+          "counter_and_falsify": "历史强震偶有二次余震引发意料之外的港口/电力中断。 ｜ 证伪线：未来 48 小时内 USGS/SMG 发布影响南海或珠江口的海啸/地震官方警示，或主要晶圆厂确认停产 >=24 小时。",
+          "next_action": "如关注 AI 硬件/半导体标的，未来 48 小时留意日方厂商是否有停工公告。"
+        }
+      },
+      {
+        "id": "DR-THK-geo-GEO-HQ-83351044",
+        "source_kind": "五环三视角",
+        "title": "关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读",
+        "date": "2026-12-19 20:57",
+        "verified": true,
+        "confidence_label": "中",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3941239.html",
+        "rings": [
+          "self",
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "layers": {
+          "what_happened": "横琴官网公开政策解读：关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读。（依据：区域：横琴/澳琴；发布日期：原页未标日期（不填今天））",
+          "why_it_matters": "横琴持续以保障性租赁住房及产业扶持降低琴澳融合门槛，核心矛盾在于「政策解读多 vs 配套细则与实际入驻率滞后」。 传导：租赁住房政策 → 居住成本预期下降 → 人才与中小商户评估跨境布局 → 长期分流部分澳门居住压力。",
+          "personal_impact": "澳琴政策慢变量（自身→家庭→澳门→大湾区）：跟踪落地细则而非解读稿 判断：把它当成「需要核查落地细则的长期期权」，现阶段先做信息跟踪与成本对比，不急于做居住搬迁决策。",
+          "counter_and_falsify": "过往类似扶持办法常在解读后数月才落地首批名单。 ｜ 证伪线：至 2027-01-18，以 hengqin.gov.cn 或 gov.mo 公开正式文件为准；无 >=1 项执行/申请通知记 0。",
+          "next_action": "将正式申报指南、租金定价与通勤耗时列入月度跟踪清单；先聚焦澳门双考。"
+        }
+      },
+      {
+        "id": "DR-THESIS-TTS-YUE",
+        "source_kind": "活档案",
+        "title": "粤语语音栈：本地 Ming 主力 + 云端可选备用",
+        "date": "2026-12-19",
+        "verified": false,
+        "confidence_label": "置信度 68%",
+        "source_url": "",
+        "rings": [
+          "self",
+          "macau"
+        ],
+        "ring_labels": [
+          "自身",
+          "澳门/社区"
+        ],
+        "layers": {
+          "what_happened": "本地 Ming 主力不动摇；外部 TTS 只作可选备用；任何替换必须过「许可证 + 原生粤语 + RTX 5070 12GB 可跑 + 真实粤语听感测试」四关。（最新事件：确立「本地主 + 云端可选备用」双轨方向（待演练验证））",
+          "why_it_matters": "在外部 TTS 停用/涨价与开源模型快速迭代下，怎样保持粤语播报低成本、可回退、可持续？",
+          "personal_impact": "影响日常工具选型、时间分配与成本控制。",
+          "counter_and_falsify": "若出现 Apache-2.0/MIT + 原生粤语 + ≤12GB 显存可跑且有独立第二来源证实的新模型，触发重估与复测（不自动切换）。",
+          "next_action": "下次验证节点：2026-12-26 20:00:00"
+        }
+      },
+      {
+        "id": "DR-BRF-20261219114655-6059",
+        "source_kind": "深度调研",
+        "title": "澳门与珠海横琴居住成本、租金、医疗便利与气候风险对比调研简报",
+        "date": "2026-12-19 11:46",
+        "verified": true,
+        "confidence_label": "置信度：低",
+        "source_url": "http://baike.baidu.com/item/%E6%BE%B3%E9%97%A8%E7%89%B9%E5%88%AB%E8%A1%8C%E6%94%BF%E5%8C%BA",
+        "rings": [],
+        "ring_labels": [],
+        "layers": {
+          "what_happened": "基于现有公开证据，澳门与横琴在居住成本、租金、医疗便利及气候风险方面的直接对比数据严重不足。现有资料仅提供澳门宏观人口面积、低温天气提示、横琴口岸宠物通关便利化及债券市场政策等零散信息，未涉及两地租金水平、房价、医疗资源可及性及气候灾害风险的系统性统计。因此，本简报无法给出两地居住成本与医疗便利的量化对比结论，置信度低。",
+          "why_it_matters": "证据中缺乏澳门与横琴的租金、房价、医疗设施数量、气候灾害历史等关键对比数据；仅有澳门宏观概况、低温提示及横琴单项政策，无法支撑居住成本与医疗便利的对比评估。",
+          "personal_impact": "对应提问：澳门与珠海横琴的居住成本、租金、医疗便利与气候风险对比",
+          "counter_and_falsify": "现有证据未提供任何租金或房价数据，无法判断两地居住成本高低。；医疗便利性缺乏两地医院数量、床位、跨境医疗合作等具体信息，无法比较。；待核查：A: 澳门与横琴的平均租金、房价、生活物价指数等居住成本数据在现有证据中完全缺失。；待核查：A: 两地医疗设施数量、质量、跨境医疗结算便利性等医疗便利数据未提供。",
+          "next_action": "检索澳门统计暨普查局发布的租金中位数、楼价指数及医疗统计年报。"
+        }
+      },
+      {
+        "id": "DR-BRF-20261219113400-4875",
+        "source_kind": "深度调研",
+        "title": "基于本库情报深挖：Project Alicization Tec 初步调研",
+        "date": "2026-12-19 11:34",
+        "verified": true,
+        "confidence_label": "置信度：低",
+        "source_url": "https://arxiv.org/abs/2612.28911v1",
+        "rings": [],
+        "ring_labels": [],
+        "layers": {
+          "what_happened": "针对「基于本库情报深挖：Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech」按【技能 / 个人成长路径】模板完成本地+公开检索，共命中 1 条可追溯证据。当前证据较有限，请重点核查未知项。",
+          "why_it_matters": "命中证据 1 条（基于已收录来源的基础整理，待交叉核查）",
+          "personal_impact": "对应提问：基于本库情报深挖：Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+          "counter_and_falsify": "当前检索范围仅覆盖本地 本地资料库 + 公开 Wikipedia/直链，可能遗漏最新一手财报、法例或本地社群信息。；样本存在时间滞后与选择偏差，单一来源表述不应直接视为定论。；待核查：B: 访问 zh.wikipedia.org 失败 (URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>)；待核查：B: 访问 en.wikipedia.org 失败 (URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>)",
+          "next_action": "针对【目标与现状差距 / 核心能力拆解 / 高频踩坑/反例】补抓 1–2 个官方一手网页并填入 URL 重跑。"
+        }
+      }
+    ],
+    "today_tip": {
+      "text": "今日散步（约 12°C）加防风外套并缩短顶风停留；提醒家人添衣；12/23 双考交表前一天复查天气。",
+      "source_title": "澳门实况：12°C · 湿度 88% · 风速 20 km/h",
+      "source_kind": "五环三视角",
+      "verified": true
+    },
+    "verifiable_judgements": [
+      {
+        "id": "PRED-20261219-03",
+        "domain": "tts_opensource",
+        "target": "",
+        "claim": "到 2026-12-31，至少一家主流商用 TTS（ElevenLabs/OpenAI/Azure/Google Cloud）官方文档明确将粤语（Cantonese / yue）列为支持语言",
+        "probability": 0.6,
+        "horizon": "2026-12-31",
+        "days_left": 11,
+        "criteria": "",
+        "status_label": "待结算"
+      },
+      {
+        "id": "PRED-20261219-04",
+        "domain": "macau_exam",
+        "target": "",
+        "claim": "到 2027-02-28，澳门保安部队第 36 届保安学员招考专页会更新为第 36 届正式常识测试范围（替代目前沿用的第 35 届页面）",
+        "probability": 0.7,
+        "horizon": "2027-02-28",
+        "days_left": 70,
+        "criteria": "",
+        "status_label": "待结算"
+      },
+      {
+        "id": "PRED-20261219-05",
+        "domain": "solopreneur",
+        "target": "",
+        "claim": "1 周轻 MVP（功夫动物盲盒 × 星座/MBTI × 澳门粤语嘴硬心软分享卡）在 5–10 位朋友内测 3 天内自然转发率 >= 30%",
+        "probability": 0.45,
+        "horizon": "2027-01-15",
+        "days_left": 26,
+        "criteria": "",
+        "status_label": "待结算"
+      },
+      {
+        "id": "PRED-THK-3A362FEB",
+        "domain": "weather",
+        "target": "澳门实况低温与 SMG/HKO 官方警告",
+        "claim": "未来 48 小时（至 2026-12-21）内，澳门实况气温曾 <=11.0°C 或 SMG/HKO 发出 >=1 项官方寒冷/强季候风警告。",
+        "probability": 0.45,
+        "horizon": "2026-12-21",
+        "days_left": 1,
+        "criteria": "至 2026-12-21 23:59 前核对 SMG c_actual_brief.xml 最低气温 <=11.0°C 或 SMG/HKO warnsum 生效警告数 >=1；任一满足记 1，否则记 0。",
+        "status_label": "待结算"
+      },
+      {
+        "id": "PRED-LIV-20261219",
+        "domain": "livelihood",
+        "target": "港澳就业/物价与民生信号",
+        "claim": "未来 30 天（至 2027-01-18）内，香港官方最新一期失业率（HK C&SD 210-06101）较当前基线波动不超过 ±0.4 个百分点，且澳门 DSAL / gov.mo 发布 >=1 项官方就业或培训通告。",
+        "probability": 0.68,
+        "horizon": "2027-01-18",
+        "days_left": 29,
+        "criteria": "至 2027-01-18，核对 HK C&SD 210-06101 最新期失业率变动绝对值 <=0.4 个百分点且 DSAL/gov.mo 就业或培训通告 >=1 项；均满足记 1，否则记 0。",
+        "status_label": "待结算"
+      }
+    ],
+    "glossary": [
+      {
+        "term": "TTS（语音合成）",
+        "plain": "把文字自动变成人声读出来的技术，可用于播报、配音或店内提醒。"
+      },
+      {
+        "term": "Full-Duplex（全双工）",
+        "plain": "像真人打电话一样可以同时听和讲，不用等对方说完才开始反应。"
+      },
+      {
+        "term": "SMG（澳门地球物理气象局）",
+        "plain": "澳门官方气象与警告发布机构，实况与警告以它为准。"
+      },
+      {
+        "term": "HKO（香港天文台）",
+        "plain": "香港官方气象机构，常与澳门互相印证珠江口天气与风球变化。"
+      },
+      {
+        "term": "USGS（美国地质调查局）",
+        "plain": "全球公开地震监测机构；看地震提醒要看离珠江口远近，远区强震不等于本地有感。"
+      },
+      {
+        "term": "保障性租赁住房",
+        "plain": "政府定规则、面向符合条件青年或人才提供、租金通常低于周边市场价的租赁房。"
+      },
+      {
+        "term": "季候风",
+        "plain": "随季节换方向的稳定风系；冬季强冷空气南下常带来降温与大风警告。"
+      }
+    ],
+    "audio": {
+      "audio_available": false,
+      "audio_url": "",
+      "audio_filename": "",
+      "script_available": true,
+      "podcast_title": "个人 AI 每日粤语播报（2026-12-19 · 80:20）",
+      "podcast_date": "2026-12-19",
+      "segment_count": 6,
+      "segments": [
+        {
+          "num": 1,
+          "title": "开场与今日速览：AI语音主线加澳门双考自测",
+          "bullets": [
+            "80% 主线情报：AI、语音、一人公司",
+            "20% 澳门双考：最新考点加真题自测"
+          ],
+          "body": "各位老板早晨，今日系 2026-12-19，同你用大约二十分钟边散步边听今日情报。主线重点睇 Project Alicization Technical Report，同埋 Three bugs in Anthropic's verified Rattle parser。最后一部分准备咗澳门双考考点，同一道真题自测。"
+        },
+        {
+          "num": 2,
+          "title": "Project Alicization 技术报告：ALICE 全双工语音运行时",
+          "bullets": [
+            "评分 90.2，分类 tts_opensource",
+            "关键不是单点延迟，而是运行时分层设计"
+          ],
+          "body": "呢条来自 arXiv 语音与音频论文 cs.SD。Project Alicization 技术报告介绍 ALICE 模块化全双工语音运行时：在 FDB v1 到 v3 上，打断响应达 90.5%，实时对话 4.212 分（满分 5），首音频 p50 为 0.589 秒；ALICE TTS 将三语 emotion2vec+ 准确率从 5.0 提升。避坑提醒：复现时易把打断响应 90.5% 与首音频 p50 0.589 秒当作端到端指标，但报告未说明测试硬件、并发与是否含工具调用。"
+        },
+        {
+          "num": 3,
+          "title": "Anthropic 已验证 Rattle 解析器的三个缺陷",
+          "bullets": [
+            "评分 60.0，分类 solopreneur",
+            "形式化验证只能把实现错误转化为规范错误"
+          ],
+          "body": "呢条来自 Hacker News 前沿与一人公司。Anthropic 发布类 Rust 新语言 Rattle 研究预览版及证明助手 AnTT，其解析器经形式化验证。作者发现语法存在三处缺陷：解析器拒绝本应接受的程序，例如在字符字面量前加提示会破坏 match。作者指出，验证只证明解析器符合其规范，而规范本身可能与作者意图略有偏差。避坑提醒：误以为形式化验证通过就等于解析器无缺陷。"
+        },
+        {
+          "num": 4,
+          "title": "香港行政长官李家超赴北京述职行程观察",
+          "bullets": [
+            "评分 58.3，分类 gba",
+            "信息价值在随行层级、时长与署理安排等细节"
+          ],
+          "body": "呢条来自香港政府新闻网综合消息。香港行政长官李家超将于 12 月 20 日至 22 日赴北京述职，向国家领导人汇报香港各方面最新情况，行政长官办公室主任叶文娟随行；李家超离港期间由他人署理职务。避坑提醒：若把述职当例行公事，易忽略关键验证点：行程仅 3 天、随行仅办公室主任叶文娟，未公布署理职务者姓名，无法判断是否涉及重大政策汇报。"
+        },
+        {
+          "num": 5,
+          "title": "今日小甜头：DuplexKV 全双工语音缓存避坑清单",
+          "bullets": [
+            "DuplexKV",
+            "低成本验证，不新增付费订阅"
+          ],
+          "body": "小甜头动作建议，可以由 DuplexKV 切入：做一份全双工语音 KV 缓存驱逐避坑清单。把 DuplexKV 的 L0 门控加注意力与近因融合思路，整理成可复用的评测脚本，重点测抢话但内容空洞的场景，供本地粤语 TTS 与对话原型自测。"
+        },
+        {
+          "num": 6,
+          "title": "澳门双考考点与真题自测：司警职安健活动辨析",
+          "bullets": [
+            "司警职安健活动与双考政务地址辨析冷知识",
+            "真题 PJ010，考试制度"
+          ],
+          "body": "双考情报速递，日期 2026-12-18：司警职安健活动与双考政务地址辨析冷知识。430 统考纸张递交地点为水坑尾街 162 号公共行政大楼，行政公职局，周一至四 09:00 至 17:45、周五 09:00 至 17:30；而第 36 届保安学员交表处为青茂政府办公大楼八楼，切勿混淆。今日真题自测：本次知识考试的时间上限为何？正确答案系 C，不超过三小时。解析：通告第 8 点列明知识考试为不超过三小时的笔试。今日播报到呢度，记得留意官方最新通告，听日再见。"
+        }
+      ],
+      "status_note": "今日播报文稿已就绪；音频文件暂未合成（不伪造假音频，可展开文稿阅读或使用本机语音朗读）。"
+    },
+    "note": "以上深读由当前库内真实记录整理，事实与推断已分层标注；未核实或暂无音频的项目已如实说明。"
+  },
+  "transmissions": {
+    "as_of": "2026-12-20 03:37",
+    "has_data": true,
+    "empty_reason": "",
+    "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
+    "chain_count": 3,
+    "chains": [
+      {
+        "id": "CHAIN-AI-COMPUTE-YUE",
+        "title": "AI 算力与港股科技背离 × 本地粤语语音成本线",
+        "domain_tags": [
+          "美股/港股",
+          "AI 算力",
+          "本地语音"
+        ],
+        "corroboration_code": "cross_domain",
+        "corroboration_label": "跨域交叉（行情为单一延迟源）",
+        "freshness_note": "行情时间 2026-12-18 16:00:02 · 线索更新 2026-12-19 11:11",
+        "confidence_note": "中等：行情为延迟快照且单一来源，技术线索多数仍属单源研究阶段。",
+        "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
+        "sources": [
+          {
+            "name": "腾讯行情（延迟快照）",
+            "tier_label": "单一延迟源",
+            "url": "https://qt.gtimg.cn/q=usNVDA,usAMD,usQQQ,usMSFT,hk00700,hkHSI,sh000001",
+            "freshness": "2026-12-18 16:00:02",
+            "verified": false
+          },
+          {
+            "name": "arXiv 语音与音频论文 (cs.SD)",
+            "tier_label": "单源待交叉",
+            "url": "https://arxiv.org/abs/2612.28911v1",
+            "freshness": "2026-12-17",
+            "verified": false
+          }
+        ],
+        "layers": {
+          "what_happened": "美股算力与科技：英伟达 (NVDA) 141.22 USD (+2.50%)；超威半导体 (AMD) 512.84 USD (+1.12%)；微软 (MSFT) 452.15 USD (+2.95%)；港股参照：恒生指数 (HSI) 22006.64 HKD (+0.61%)；腾讯控股 (00700.HK) 341.0 HKD (-0.29%)；开源语音库内活跃线索 5 条（最新：Project Alicization Technical Report: Buil）。",
+          "money_flow_and_transmission": "推演路径：若美股算力股维持强势而港股权重科技偏弱，说明资金短期更集中于上游算力与美股流动性；同时本地轻量/开源语音进展持续，意味着应用层「按量调云」与「本地零成本跑」的成本差仍在扩大（相关≠因果）。",
+          "local_personal_impact": "对个人与小店的含义：暂不因单日算力股涨幅追高或买云卡，先守住本地免费语音路线与低成本验证纪律；港股仓位若存在，需把美股算力逻辑与港股流动性逻辑拆开观察。",
+          "counter_and_falsify": "反方：港美股背离可能仅是假期前后流动性偏薄所致；开源语音演示效果未必达商用。证伪线：若恒指跌破近期震荡区间或开源方案实测音质/粤语读法不达标，则上述推演需降级。"
+        },
+        "linked_predictions": [
+          {
+            "id": "PRED-MKT-20261219",
+            "domain": "market",
+            "claim": "恒生指数（hkHSI）在2027年1月2日或之前至少一个交易日收盘价高于2026年12月18日收盘价22006.64点。",
+            "probability": 0.55,
+            "horizon": "2027-01-02",
+            "days_left": 13,
+            "due_status": "open",
+            "due_label": "剩 13 天",
+            "criteria": "以2026年12月18日恒指收盘价22006.64点为基准，若2026年12月21日至2027年1月2日期间任一交易日恒指收盘价高于22006.64点，则判定为成立；若期间所有交易日收盘价均不高于22006.64点，则判定为不成立。"
+          }
+        ],
+        "linked_theses": [
+          {
+            "id": "THESIS-TTS-YUE",
+            "title": "粤语语音栈：本地 Ming 主力 + 云端可选备用",
+            "next_check_at": "2026-12-26 20:00:00"
+          }
+        ]
+      },
+      {
+        "id": "CHAIN-GBA-POLICY-FX",
+        "title": "澳琴政策与跨境生活成本 × 汇率及滞后宏观基线",
+        "domain_tags": [
+          "澳琴政策",
+          "汇率",
+          "民生基线"
+        ],
+        "corroboration_code": "multi_official",
+        "corroboration_label": "官方多源交叉（含滞后年度口径）",
+        "freshness_note": "宏观更新 2026-12-19 17:48 · 横琴政策解读多未标发布日",
+        "confidence_note": "中高（源头官方），但须严防把 2025 年度/ILO 数据误当本月现况，或把政策解读误当执行细则已落地。",
+        "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
+        "sources": [
+          {
+            "name": "横琴深合区官网",
+            "tier_label": "官方一手",
+            "url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3962078.html",
+            "freshness": "页面未标发布日",
+            "verified": true
+          },
+          {
+            "name": "ExchangeRate-API (USD/MOP/CNY)",
+            "tier_label": "公开汇率快照",
+            "url": "https://open.er-api.com/v6/latest/USD",
+            "freshness": "Sat, 19 Dec 2026 00:02",
+            "verified": true
+          },
+          {
+            "name": "香港统计处 C&SD",
+            "tier_label": "官方月度统计",
+            "url": "https://www.censtatd.gov.hk/api/get.php?id=510-60001&lang=tc&full_series=1",
+            "freshness": "202610",
+            "verified": true
+          },
+          {
+            "name": "World Bank 年度数据",
+            "tier_label": "滞后年度基线",
+            "url": "https://api.worldbank.org/v2/country/CHN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=6",
+            "freshness": "2025 年度",
+            "verified": true
+          }
+        ],
+        "layers": {
+          "what_happened": "横琴政策解读 6 条（例：《横琴粤澳深度合作区促进电子商务产业高质量发展扶持办法》政策解读）；澳门动态 4 条（最新：2026-12-19）；汇率参考：USD / CNY 6.7103；USD / HKD 7.8351；USD / MOP 8.0701；月度官方基线：香港综合 CPI 指数（2019/20=100） 114.4index(202610)；香港综合 CPI 按年变动率 2.0%(202610)；滞后年度基线（非本月）：中国内地 CPI 年通胀率 0.06%(2025 ILO/年度口径)。",
+          "money_flow_and_transmission": "推演路径：澳门赚 MOP/HKD、横琴花 CNY 的购买力取决于 USD/HKD/CNY 汇率与两地房租/服务价差；保租房与产业扶持解读代表政策方向，但只有出现带日期、名额与申请入口的执行通告，才会转化为真实居住成本变化。",
+          "local_personal_impact": "对个人与家庭的含义：对比澳琴居住时务必把通勤排队时间折算进去，不能只看房租差价；关注横琴与澳门劳工/经科局是否发布可执行的培训、招聘或租房细则。",
+          "counter_and_falsify": "反方：政策解读往往早于执行细则，年底审批可能顺延；宏观年度增速滞后一年，无法反映近期体感冷暖。证伪线：若至到期日官网无带名额/截止日的执行通告，则政策红利判断暂不兑现。"
+        },
+        "linked_predictions": [
+          {
+            "id": "PRED-LIV-20261219",
+            "domain": "livelihood",
+            "claim": "未来 30 天（至 2027-01-18）内，香港官方最新一期失业率（HK C&SD 210-06101）较当前基线波动不超过 ±0.4 个百分点，且澳门 DSAL / gov.mo 发布 >=1 项官方就业或培训通告。",
+            "probability": 0.68,
+            "horizon": "2027-01-18",
+            "days_left": 29,
+            "due_status": "open",
+            "due_label": "剩 29 天",
+            "criteria": "至 2027-01-18，核对 HK C&SD 210-06101 最新期失业率变动绝对值 <=0.4 个百分点且 DSAL/gov.mo 就业或培训通告 >=1 项；均满足记 1，否则记 0。"
+          },
+          {
+            "id": "PRED-MAC-20261219",
+            "domain": "macro",
+            "claim": "未来 30 天（至 2027-01-18）内，横琴粤澳深合区或澳门特区政府发布至少 1 项与保障性租赁住房、跨境产业扶持或就业相关的官方执行通知。",
+            "probability": 0.62,
+            "horizon": "2027-01-18",
+            "days_left": 29,
+            "due_status": "open",
+            "due_label": "剩 29 天",
+            "criteria": "至 2027-01-18，以 hengqin.gov.cn 或 gov.mo 公开新闻为准，出现 >=1 项具体执行/申报通知记 1，否则记 0。"
+          }
+        ],
+        "linked_theses": []
+      },
+      {
+        "id": "CHAIN-PRD-WEATHER-SEISMIC",
+        "title": "SMG × HKO 珠江口降温验证 × 远区强震不恐慌过滤",
+        "domain_tags": [
+          "天气出行",
+          "珠江口",
+          "风险甄别"
+        ],
+        "corroboration_code": "multi_official",
+        "corroboration_label": "多源官方印证",
+        "freshness_note": "天气更新 2026-12-19 17:49",
+        "confidence_note": "高（官方实况与警告双源交叉），远区强震已按珠江口距离过滤避免误报。",
+        "causality_disclaimer": "官方实况为客观事实；降温与警告触发概率为基于预报的估算，仍须以最新官方通告为准。",
+        "sources": [
+          {
+            "name": "澳门地球物理气象局 SMG",
+            "tier_label": "官方实时",
+            "url": "https://xml.smg.gov.mo/c_actual_brief.xml",
+            "freshness": "2026-12-19 17:00",
+            "verified": true
+          },
+          {
+            "name": "香港天文台 HKO",
+            "tier_label": "官方实时",
+            "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
+            "freshness": "2026-12-19T11:45:00+08:00",
+            "verified": true
+          },
+          {
+            "name": "USGS 全球地震监测",
+            "tier_label": "官方远区监测",
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+            "freshness": "2026-12-18 15:06",
+            "verified": true
+          }
+        ],
+        "layers": {
+          "what_happened": "澳门实况 12°C / 湿度 88% / 风速 20 km/h；当前 SMG 生效警告 0 项、HKO 警告 2 项；监测到官方本地警告记录 5 条，远区地震（非本地预警）6 条。",
+          "money_flow_and_transmission": "传导路径：冷锋南下降温与大风直接影响夜间通勤、户外活动与餐饮/热饮即时需求；而远区强震（距珠江口 >500km）不等于本地风险，过滤后可避免无效焦虑与误判。",
+          "local_personal_impact": "对个人与小店的含义：夜班出行留意防风保暖及 SMG/HKO 是否挂出寒冷/季候风警告；餐饮小店可顺着降温做应季热饮/保暖提醒，无需因远区地震消息调整营业。",
+          "counter_and_falsify": "反方：冬季冷锋过境力度可能弱于预报，低温停留在阈值上方且不触发正式警告。证伪线：若到期前最低温高于 11.0°C 且 SMG/HKO 无生效警告，则相关预警预测记为未命中。"
+        },
+        "linked_predictions": [
+          {
+            "id": "PRED-THK-3A362FEB",
+            "domain": "weather",
+            "claim": "未来 48 小时（至 2026-12-21）内，澳门实况气温曾 <=11.0°C 或 SMG/HKO 发出 >=1 项官方寒冷/强季候风警告。",
+            "probability": 0.45,
+            "horizon": "2026-12-21",
+            "days_left": 1,
+            "due_status": "imminent",
+            "due_label": "临近到期（剩 1 天）",
+            "criteria": "至 2026-12-21 23:59 前核对 SMG c_actual_brief.xml 最低气温 <=11.0°C 或 SMG/HKO warnsum 生效警告数 >=1；任一满足记 1，否则记 0。"
+          },
+          {
+            "id": "PRED-WX-20261219",
+            "domain": "weather",
+            "claim": "未来 48 小时（至 2026-12-21）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
+            "probability": 0.45,
+            "horizon": "2026-12-21",
+            "days_left": 1,
+            "due_status": "imminent",
+            "due_label": "临近到期（剩 1 天）",
+            "criteria": "至 2026-12-21 23:59 前以 SMG 警告 XML 或 HKO warnsum 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。"
+          }
+        ],
+        "linked_theses": []
+      }
+    ],
+    "source_precision": {
+      "multi_official_chains": 2,
+      "cross_domain_chains": 1,
+      "active_intel_count": 10,
+      "unverified_intel_count": 6,
+      "lagged_annual_count": 4,
+      "delayed_quote_count": 7,
+      "latest_source_run_at": "2026-12-19 11:11:01",
+      "latest_intel_at": "2026-12-19 11:11:01"
+    },
+    "calibration_summary": {
+      "total": 10,
+      "open_count": 8,
+      "resolved_count": 2,
+      "overdue_count": 0,
+      "imminent_count": 2,
+      "mean_brier": 0.3125,
+      "hit_rate": 0.5,
+      "sample_warning": "当前已结算样本量仅 2 条（统计显著性通常需 100+ 条），Brier 分数与校准曲线仅作过程复盘参考，切勿过度解读。",
+      "duplicate_horizon_warnings": [
+        "领域 weather 在 2026-12-21 有 2 条未结算预测指向同一窗口，计算 Brier 分时请避免重复计权。"
+      ]
+    },
+    "settlement_candidates": [
+      {
+        "id": "PRED-THK-3A362FEB",
+        "domain": "weather",
+        "claim": "未来 48 小时（至 2026-12-21）内，澳门实况气温曾 <=11.0°C 或 SMG/HKO 发出 >=1 项官方寒冷/强季候风警告。",
+        "probability": 0.45,
+        "horizon": "2026-12-21",
+        "days_left": 1,
+        "due_status": "imminent",
+        "due_label": "临近到期（剩 1 天）",
+        "criteria": "至 2026-12-21 23:59 前核对 SMG c_actual_brief.xml 最低气温 <=11.0°C 或 SMG/HKO warnsum 生效警告数 >=1；任一满足记 1，否则记 0。",
+        "evidence": [
+          "https://xml.smg.gov.mo/c_actual_brief.xml"
+        ],
+        "requires_human_admin": true
+      },
+      {
+        "id": "PRED-WX-20261219",
+        "domain": "weather",
+        "claim": "未来 48 小时（至 2026-12-21）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
+        "probability": 0.45,
+        "horizon": "2026-12-21",
+        "days_left": 1,
+        "due_status": "imminent",
+        "due_label": "临近到期（剩 1 天）",
+        "criteria": "至 2026-12-21 23:59 前以 SMG 警告 XML 或 HKO warnsum 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
+        "evidence": [
+          "https://xml.smg.gov.mo/c_actual_brief.xml",
+          "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=flw&lang=tc",
+          "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc"
+        ],
+        "requires_human_admin": true
+      }
+    ]
   }
 }
