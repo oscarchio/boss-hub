@@ -1,158 +1,158 @@
 {
  "IT之家": {
   "streak": 0,
-  "ok_total": 193,
+  "ok_total": 194,
   "fail_total": 0,
   "last_error": ""
  },
  "Solidot": {
   "streak": 0,
-  "ok_total": 193,
+  "ok_total": 194,
   "fail_total": 0,
   "last_error": ""
  },
  "量子位": {
   "streak": 0,
-  "ok_total": 192,
+  "ok_total": 193,
   "fail_total": 1,
   "last_error": ""
  },
  "36氪": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 188,
-  "fail_total": 3,
-  "last_error": ""
+  "fail_total": 4,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "少数派": {
   "streak": 0,
-  "ok_total": 193,
+  "ok_total": 194,
   "fail_total": 0,
   "last_error": ""
  },
  "Hugging Face": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 192,
-  "fail_total": 1,
-  "last_error": ""
+  "fail_total": 2,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "arXiv语音论文": {
-  "streak": 4,
+  "streak": 5,
   "ok_total": 111,
-  "fail_total": 27,
+  "fail_total": 28,
   "last_error": "空结果",
-  "opened": 1797707821566
+  "opened": 1797740227838
  },
  "FT中文网": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 191,
-  "fail_total": 2,
-  "last_error": ""
+  "fail_total": 3,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "BBC 中文": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 191,
-  "fail_total": 2,
-  "last_error": ""
+  "fail_total": 3,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "RTHK 國際": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 192,
-  "fail_total": 1,
-  "last_error": ""
+  "fail_total": 2,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "澳門政府新聞": {
   "streak": 0,
-  "ok_total": 191,
+  "ok_total": 192,
   "fail_total": 2,
   "last_error": ""
  },
  "澳門日報": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "澳廣視TDM": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "聚合·澳門": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "RTHK 本地": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 190,
-  "fail_total": 3,
-  "last_error": ""
+  "fail_total": 4,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "TVB新聞": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "明報": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "聚合·香港": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "聚合·珠海": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "聚合·横琴": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "聚合·广州": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 192,
-  "fail_total": 1,
-  "last_error": ""
+  "fail_total": 2,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "聚合·大湾区": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "行业·AI语音": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "行业·AI歌手": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "行业·对手动向": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 193,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "头条热榜": {
   "streak": 0,
-  "ok_total": 191,
+  "ok_total": 192,
   "fail_total": 0,
   "last_error": ""
  },
@@ -236,21 +236,21 @@
  },
  "Techmeme": {
   "streak": 0,
-  "ok_total": 185,
+  "ok_total": 186,
   "fail_total": 1,
   "last_error": ""
  },
  "xAI盯梢": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 186,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "Reuters科技": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 186,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "YT·Matt Wolfe": {
   "streak": 0,
@@ -271,22 +271,22 @@
   "last_error": ""
  },
  "行业·视频翻译配音": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 184,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "行业·AI Dubbing": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 182,
-  "fail_total": 1,
-  "last_error": ""
+  "fail_total": 2,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "行业·会议同传": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 182,
-  "fail_total": 1,
-  "last_error": ""
+  "fail_total": 2,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "YT·小Lin说": {
   "streak": 0,
@@ -307,42 +307,42 @@
   "last_error": ""
  },
  "聚合·深圳": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 174,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "民生·楼市": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 174,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "民生·交通通关": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 174,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "民生·澳门生活": {
-  "streak": 0,
+  "streak": 1,
   "ok_total": 174,
-  "fail_total": 0,
-  "last_error": ""
+  "fail_total": 1,
+  "last_error": "URLError: <urlopen error timed out>"
  },
  "arXiv·CL": {
-  "streak": 4,
+  "streak": 5,
   "ok_total": 93,
-  "fail_total": 27,
+  "fail_total": 28,
   "last_error": "空结果",
-  "opened": 1797707821566
+  "opened": 1797740227838
  },
  "arXiv·SD": {
-  "streak": 4,
+  "streak": 5,
   "ok_total": 93,
-  "fail_total": 27,
+  "fail_total": 28,
   "last_error": "空结果",
-  "opened": 1797707821566
+  "opened": 1797740227838
  },
  "Reddit·LocalLLaMA": {
   "streak": 3,
@@ -358,31 +358,31 @@
  },
  "ProductHunt": {
   "streak": 0,
-  "ok_total": 170,
+  "ok_total": 171,
   "fail_total": 0,
   "last_error": ""
  },
  "HN 技术风向": {
   "streak": 0,
-  "ok_total": 142,
+  "ok_total": 143,
   "fail_total": 0,
   "last_error": ""
  },
  "Lobsters": {
   "streak": 0,
-  "ok_total": 141,
+  "ok_total": 142,
   "fail_total": 1,
   "last_error": ""
  },
  "GitHub 日榜": {
   "streak": 0,
-  "ok_total": 142,
+  "ok_total": 143,
   "fail_total": 0,
   "last_error": ""
  },
  "香港政府新聞": {
   "streak": 0,
-  "ok_total": 127,
+  "ok_total": 128,
   "fail_total": 0,
   "last_error": ""
  }
