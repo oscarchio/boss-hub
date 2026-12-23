@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 15:57 (+08)",
+  "generated_at": "2026-12-23 16:09 (+08)",
   "overview": {
     "countdown": {
       "visible": true,
@@ -7983,7 +7983,7 @@
     "updated_at": "2026-12-23 15:50:42"
   },
   "deepread": {
-    "as_of": "2026-12-23 15:57",
+    "as_of": "2026-12-23 16:09",
     "has_data": true,
     "empty_reason": "",
     "dive_count": 3,
@@ -8232,7 +8232,7 @@
     "note": "以上深读由当前库内真实记录整理，事实与推断已分层标注；未核实或暂无音频的项目已如实说明。"
   },
   "transmissions": {
-    "as_of": "2026-12-23 15:57",
+    "as_of": "2026-12-23 16:09",
     "has_data": true,
     "empty_reason": "",
     "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
@@ -8441,6 +8441,18 @@
           "mean_brier": null,
           "precedents": [],
           "summary": "数据不足/未核实：当前库内该领域尚无已结算先例，不编造历史基准概率。"
+        },
+        "point_forecast": {
+          "status": "active",
+          "metric": "恒生指数（HSI）收盘点位",
+          "value": 22707.79,
+          "unit": "点",
+          "direction": "持平（以最新收盘为单点基准）",
+          "horizon": "2027-01-02",
+          "settlement_source": "香港交易所/公开行情收盘记录（人工核对）",
+          "basis": "以最新可核实收盘点位作为随机漫步基准点；不编造方向性涨幅。",
+          "range_allowed": false,
+          "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
         },
         "scenarios": {
           "probability_sum": 100,
@@ -8760,6 +8772,18 @@
           "mean_brier": null,
           "precedents": [],
           "summary": "数据不足/未核实：当前库内该领域尚无已结算先例，不编造历史基准概率。"
+        },
+        "point_forecast": {
+          "status": "active",
+          "metric": "USD/MOP 汇率",
+          "value": 8.0662,
+          "unit": "MOP/USD",
+          "direction": "持平（以最新公开快照为单点基准）",
+          "horizon": "2027-01-18",
+          "settlement_source": "澳门金融管理局/公开汇率页面（人工核对）",
+          "basis": "以最新公开汇率快照作为单点基准；到期由人工对照官方汇率记录结算。",
+          "range_allowed": false,
+          "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
         },
         "scenarios": {
           "probability_sum": 100,
@@ -9084,6 +9108,18 @@
           "precedents": [],
           "summary": "数据不足/未核实：当前库内该领域尚无已结算先例，不编造历史基准概率。"
         },
+        "point_forecast": {
+          "status": "active",
+          "metric": "澳门双考交表延期/改期公告数",
+          "value": 0,
+          "unit": "条",
+          "direction": "维持原定（0 条）",
+          "horizon": "2027-01-18",
+          "settlement_source": "gov.mo / fsm.gov.mo 官方公告（人工核对）",
+          "basis": "截至当前未检索到延期公告；单点值=0 条，到期按官网公告数量人工结算。",
+          "range_allowed": false,
+          "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
+        },
         "scenarios": {
           "probability_sum": 100,
           "optimistic": {
@@ -9261,7 +9297,7 @@
     ]
   },
   "inferences": {
-    "as_of": "2026-12-23 15:57",
+    "as_of": "2026-12-23 16:09",
     "count": 3,
     "has_data": true,
     "empty_reason": "",
@@ -9479,6 +9515,18 @@
           "在 2027-01-05 前检查主流商用 TTS 官方文档是否更新粤语支持与定价。",
           "用自有 20 句粤语样本复测人耳读法与耗时异常点。"
         ],
+        "point_forecast": {
+          "status": "active",
+          "metric": "未来 30 天新增付费 AI / 语音订阅支出",
+          "value": 0,
+          "unit": "元",
+          "direction": "零新增（0 元）",
+          "horizon": "2027-01-05",
+          "settlement_source": "个人订阅/账单记录（人工核对）",
+          "basis": "维持本地 Ming 零订阅路线；主预测是单一数字 0 元，到期按实际账单核对。",
+          "range_allowed": false,
+          "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
+        },
         "has_linked_prediction": false,
         "prediction_horizon": "2027-01-05",
         "updated_at": "2026-12-22 17:04"
@@ -9695,6 +9743,18 @@
           "在 2027-01-21 前核查 hengqin.gov.cn 是否发布保租房/产业扶持的正式申请指南（含名额与截止日）。",
           "核对 HK C&SD 最新月度失业率与物价，避免误用 World Bank 年度滞后数据。"
         ],
+        "point_forecast": {
+          "status": "active",
+          "metric": "横琴保障性租赁住房正式申报细则（带名额 + 申请入口）发布数",
+          "value": 0,
+          "unit": "份",
+          "direction": "未发布（0 份）",
+          "horizon": "2027-01-21",
+          "settlement_source": "横琴粤澳深度合作区官网（hengqin.gov.cn）",
+          "basis": "截至当前仅见政策解读、未见带名额与入口的申报细则；单点值=0 份，到期按官网计数人工结算。",
+          "range_allowed": false,
+          "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
+        },
         "has_linked_prediction": false,
         "prediction_horizon": "2027-01-21",
         "updated_at": "2026-12-22 17:04"
@@ -9879,6 +9939,18 @@
           "在 2026-12-23 前检查行政公职局与保安部队高等学校官网是否发布临时安排更新。",
           "逐项勾选预约回执上的证件、相片与缴费证明清单。"
         ],
+        "point_forecast": {
+          "status": "active",
+          "metric": "澳门双考交表延期 / 改期公告数",
+          "value": 0,
+          "unit": "条",
+          "direction": "维持原定（0 条）",
+          "horizon": "2026-12-23",
+          "settlement_source": "gov.mo / fsm.gov.mo 官方公告（人工核对）",
+          "basis": "截至当前未检索到延期公告；单点值=0 条，到期按官网公告数量人工结算。",
+          "range_allowed": false,
+          "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
+        },
         "has_linked_prediction": false,
         "prediction_horizon": "2026-12-23",
         "updated_at": "2026-12-22 17:04"
