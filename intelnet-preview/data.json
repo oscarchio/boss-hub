@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 15:53 (+08)",
+  "generated_at": "2026-12-23 15:57 (+08)",
   "overview": {
     "countdown": {
       "visible": true,
@@ -7983,7 +7983,7 @@
     "updated_at": "2026-12-23 15:50:42"
   },
   "deepread": {
-    "as_of": "2026-12-23 15:53",
+    "as_of": "2026-12-23 15:57",
     "has_data": true,
     "empty_reason": "",
     "dive_count": 3,
@@ -8232,7 +8232,7 @@
     "note": "以上深读由当前库内真实记录整理，事实与推断已分层标注；未核实或暂无音频的项目已如实说明。"
   },
   "transmissions": {
-    "as_of": "2026-12-23 15:53",
+    "as_of": "2026-12-23 15:57",
     "has_data": true,
     "empty_reason": "",
     "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
@@ -9261,7 +9261,7 @@
     ]
   },
   "inferences": {
-    "as_of": "2026-12-23 15:53",
+    "as_of": "2026-12-23 15:57",
     "count": 3,
     "has_data": true,
     "empty_reason": "",
