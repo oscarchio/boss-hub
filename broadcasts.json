@@ -1,6 +1,6 @@
 {
- "updated": "12-25 13:30",
- "count": 193,
+ "updated": "12-25 21:27",
+ "count": 195,
  "items": [
   {
    "date": "2026-12-25",
@@ -22,6 +22,20 @@
    "icon": "🌐",
    "html": "<h2>午报 · English足本（17 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 自家引擎生成（克隆 Andrew 声），质检 WER 3.41%</p>",
    "audio": "assets/audio/bc-2026-12-25-午报-en-full.mp3"
+  },
+  {
+   "date": "2026-12-25",
+   "meal": "晚报·粤语",
+   "icon": "🌅",
+   "html": "<h2>晚报 · 粤语足本（24 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 生成，质检 11.76%（large-v3 官尺）</p>",
+   "audio": "assets/audio/bc-2026-12-25-晚报-粤-full.mp3"
+  },
+  {
+   "date": "2026-12-25",
+   "meal": "晚报·English",
+   "icon": "🌐",
+   "html": "<h2>晚报 · English足本（16 分）</h2>\n<p>同普通话版同一截稿、同一内容。本地 M5 自家引擎生成（克隆 Andrew 声），质检 WER 12.61%</p>",
+   "audio": "assets/audio/bc-2026-12-25-晚报-en-full.mp3"
   },
   {
    "date": "2026-12-24",
