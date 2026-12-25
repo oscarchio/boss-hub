@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 22:30 (+08)",
+  "generated_at": "2026-12-26 02:52 (+08)",
   "overview": {
     "countdown": {
       "visible": false,
@@ -13,9 +13,10 @@
     },
     "top3_today": [
       {
-        "id": "IN-20261224-7d96a98e",
-        "title": "赋能大湾区全域数据流通新格局！粤澳、深港跨境数据验证平台正式对接",
-        "one_liner": "12月23日，粤澳跨境数据验证平台与深港跨境数据验证平台正式对接，标志粤港澳大湾区建成覆盖“9+2”城市群的跨境数据双向实时验证体系。粤澳平台自2022年启动，已接入六家银行数十个分支机构、可…",
+        "id": "IN-20261222-6cfbb31f",
+        "title": "习近平听取岑浩辉述职报告",
+        "pinned": false,
+        "one_liner": "12月21日，国家主席习近平在中南海瀛台会见来京述职的澳门特区行政长官岑浩辉，听取澳门形势与特区政府工作汇报。习近平肯定特区政府贯彻「一国两制」、推进公共行政改革与经济适度多元发展，并要求坚持…",
         "category": "大湾区",
         "ring_labels": [
           "澳门/社区",
@@ -24,16 +25,17 @@
         "impact_summary": "澳门/社区 / 大湾区/国家",
         "source_name": "横琴粤澳深度合作区官网动态",
         "source_origin_label": "一手官方",
-        "verification_code": "unverified_single",
-        "verification_label": "未核实 · 单一来源",
-        "updated_at": "2026-12-24 19:14",
-        "relation_to_me": "做一份《粤澳跨境数据验证平台接入指南》粤语语音版：把“数据不出境、结果可验证”的流程拆成3分钟粤语TTS短音频，配一页场景清单，面向澳门中小商户与银行客户经理，作为备考间隙的低成本引流小甜头。",
-        "counter_and_falsify": "易误判为数据可直接跨境传输：平台实为“验证”而非“传输”，仅返回核验结果，原始数据不出境；且粤澳平台2022年启动、深港2024年5月上线，接入需经指导部门与银行逐场景审批，落地周期长，勿按“一点接入”即全场景可用估算。",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969609.html"
+        "verification_code": "verified_single",
+        "verification_label": "已核实 · 单一来源",
+        "updated_at": "2026-12-22 12:52",
+        "relation_to_me": "把述职报道里「横琴深合区」关键词做成粤语TTS每日播报小栏目：每天3分钟，用粤语念横琴执委会官网新公告要点，附申报截止日提醒，面向澳门备考与跨境创业者，免费听、付费订阅政策日历。",
+        "counter_and_falsify": "易把述职报道当作横琴政策落地信号，忽略全文无具体条款、补贴额度或时间表；若据此判断合作区招商或跨境社保、置业政策已放宽，会误判窗口期。",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3968833.html"
       },
       {
         "id": "IN-20261223-ad73417c",
         "title": "“反詐程式”資料庫預警提示 延伸至“跨境支付通” 司警局與金管局深化協作 築牢跨境資金安全防線",
+        "pinned": false,
         "one_liner": "司警局与金管局深化“反诈骗联动机制”，配合“跨境支付通（内地—澳门）”于2026年12月14日上线，将本地“过数易”的诈骗账户预警延伸至跨境支付场景，转账时自动比对涉诈名单并弹出风险提示；首阶…",
         "category": "澳门双考",
         "ring_labels": [
@@ -53,6 +55,7 @@
       {
         "id": "IN-20261223-bff21ee6",
         "title": "金管局歡迎深港和粵澳跨境數據驗證平台正式接通",
+        "pinned": false,
         "one_liner": "广东省、深圳市、香港及澳门四地12月23日宣布，深港跨境数据验证平台与粤澳跨境数据验证平台正式接通，服务覆盖大湾区「9+2」所有城市。深港平台累计使用超60,000次，促成26亿港元个人及企业…",
         "category": "大湾区",
         "ring_labels": [
@@ -68,6 +71,193 @@
         "relation_to_me": "做一份《粤澳跨境数据验证平台·澳门小微商户接入速查包》：用粤语TTS录3分钟语音版，讲清「只验证不搬运」、首批仅信用卡/贷款场景、银行需接口改造，附澳门常见证件与材料清单，定价9.9澳门元引流，后续转接银行对接咨询。",
         "counter_and_falsify": "易误判为数据自由流动或征信互通，实则仅做跨境数据验证，不传输原始数据；银行需改造「一点接入」接口，首批仅信用卡、贷款场景，60,000次使用与26亿港元贷款不可外推为全行业规模。",
         "source_url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261223-4/"
+      }
+    ],
+    "visual_board": {
+      "key_metrics_table": [
+        {
+          "indicator": "澳门实况气温",
+          "value": "约 12°C",
+          "delta": "2 项本地警告",
+          "status": "关注",
+          "tone": "amber",
+          "bar_pct": 30,
+          "source": "官方气象"
+        },
+        {
+          "indicator": "USD / MOP",
+          "value": "8.0732",
+          "delta": "+0.03%",
+          "status": "平稳",
+          "tone": "cyan",
+          "bar_pct": 50,
+          "source": "汇率快照"
+        },
+        {
+          "indicator": "微软 (MSFT)",
+          "value": "466.63 USD",
+          "delta": "+1.40%",
+          "status": "走强",
+          "tone": "emerald",
+          "bar_pct": 61,
+          "source": "延迟行情"
+        },
+        {
+          "indicator": "民生有效信号",
+          "value": "53 / 60 条",
+          "delta": "样本不足（参考）",
+          "status": "样本不足（参考）",
+          "tone": "cyan",
+          "bar_pct": 88,
+          "source": "民生温度计"
+        },
+        {
+          "indicator": "近7日情报核实率",
+          "value": "3 / 120 条",
+          "delta": "2% 已核实",
+          "status": "持续核验",
+          "tone": "cyan",
+          "bar_pct": 10,
+          "source": "精选情报库"
+        },
+        {
+          "indicator": "可验证单点预测",
+          "value": "13 待验 / 2 已结",
+          "delta": "共 15 条有效",
+          "status": "人工核验",
+          "tone": "violet",
+          "bar_pct": 15,
+          "source": "预测台账"
+        }
+      ],
+      "causal_flow": {
+        "chain_id": "CHAIN-AI-COMPUTE-YUE",
+        "title": "AI 算力与港股科技背离 × 本地粤语语音成本线",
+        "corroboration_label": "跨域交叉（行情为单一延迟源）",
+        "trigger_node": "上游算力与开源权重",
+        "channel_lag": "模型量化与开源替代 · 1-3 个季",
+        "mid_node": "推理单位成本",
+        "impact_node": "本地 vs 云端方案选型",
+        "verify_date": "2027-01-02",
+        "countdown_label": "剩 7 天",
+        "point_forecast_label": "恒生指数（HSI）收盘点位: 22697.41 点",
+        "chains_count": 3
+      },
+      "track_heat": [
+        {
+          "track_label": "澳门双考与政务",
+          "active_count": 3,
+          "verified_count": 0,
+          "heat_pct": 12,
+          "latest_headline": "“反詐程式”資料庫預警提示 延伸至“跨境支付通” 司警局與金管局深化",
+          "latest_date": "2026-12-23"
+        },
+        {
+          "track_label": "大湾区与跨境金融",
+          "active_count": 29,
+          "verified_count": 3,
+          "heat_pct": 48,
+          "latest_headline": "琴澳跨境换乘一次搜全！“澳琴出行”28日上线",
+          "latest_date": "2026-12-25"
+        },
+        {
+          "track_label": "宏观与前沿智能",
+          "active_count": 61,
+          "verified_count": 0,
+          "heat_pct": 100,
+          "latest_headline": "What's New in Ruby 4.1",
+          "latest_date": "2026-12-25"
+        },
+        {
+          "track_label": "语音与开源技术",
+          "active_count": 14,
+          "verified_count": 0,
+          "heat_pct": 23,
+          "latest_headline": "Trying Nuance Audio's Glasses",
+          "latest_date": "2026-12-25"
+        },
+        {
+          "track_label": "一人公司与新需求",
+          "active_count": 13,
+          "verified_count": 0,
+          "heat_pct": 21,
+          "latest_headline": "Show HN: Open-source Pixel Art gam",
+          "latest_date": "2026-12-25"
+        }
+      ]
+    },
+    "solopreneur_digest": [
+      {
+        "id": "OPP-TTS_VOICE_LOCAL",
+        "track_label": "本地粤语语音与离线工具",
+        "headline": "本地粤语语音与离线工具",
+        "evidence_count": 14,
+        "verified_count": 0,
+        "updated_at": "2026-12-25",
+        "sample_signal": "Trying Nuance Audio's Glasses",
+        "source_name": "Hacker News 前沿与一人公司",
+        "source_url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+        "market_doing": "大厂与开源社区密集发布低延迟全双工语音及端侧轻量模型，通用英文配音工具竞争拥挤。",
+        "why_viral": "端侧推理成本骤降 90%+ 且无需上传隐私音频，创作者与门店对「零月租、地道方言」需求极强。",
+        "unserved_niche": "港澳餐饮/诊所/跨境小店的「粤英葡三语离线广播与电话应答微工具」（目前几乎无人做本地化免配置版）。",
+        "validation_plan": "14 天零付费验证：用现有开源语音合成 3 套门店样音，测试 5 家本地小店是否有真实试用询问；0 询问即止损。"
+      },
+      {
+        "id": "OPP-MACAU_GBA_COMPLIANCE",
+        "track_label": "澳琴政务、双考与跨境合规助手",
+        "headline": "澳琴政务、双考与跨境合规助手",
+        "evidence_count": 27,
+        "verified_count": 2,
+        "updated_at": "2026-12-25",
+        "sample_signal": "琴澳跨境换乘一次搜全！“澳琴出行”28日上线",
+        "source_name": "横琴粤澳深度合作区官网动态",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969809.html",
+        "market_doing": "官方公告分散在多部门网站与长篇 PDF，考生、跨境居民与小微企业靠微信群口耳相传。",
+        "why_viral": "截止日（如交表、补贴申报、跨境认证）具有强刚需与高焦虑属性，「省时防漏材料」最易在社群自发传播。",
+        "unserved_niche": "「澳琴政策截止日倒数 + 申报材料一页核对清单 + 双考每日自测」极简工具站（目前无结构化持续核验产品）。",
+        "validation_plan": "14 天零付费验证：统计双考题库与交表清单的收藏/导出留存率；连续两周无复访则收缩维护。"
+      }
+    ],
+    "evolution_pathway": [
+      {
+        "step": 1,
+        "title": "多源雷达与大厂技能嗅探",
+        "metric": "27 个活跃源 + 5 个大厂/新品观察位",
+        "progress_pct": 85,
+        "status_label": "运行中",
+        "next_goal": "人工试抓启用 Anthropic SKILL.md、Google AI 与 Product Hunt 新品热度源"
+      },
+      {
+        "step": 2,
+        "title": "漏斗降噪与独立簇交叉印证",
+        "metric": "活跃精选 120 条 · 近7日 120 条",
+        "progress_pct": 88,
+        "status_label": "运行中",
+        "next_goal": "对弱信号观察池触发二跳跨源追击，48h 获 ≥2 独立簇印证才升格"
+      },
+      {
+        "step": 3,
+        "title": "因果传导与单点值预测",
+        "metric": "3 条传导链 · 4 份推断案卷 · 13 条待验预测",
+        "progress_pct": 82,
+        "status_label": "已闭环",
+        "next_goal": "按定量阈值突破动态调整传导边权重与情景概率"
+      },
+      {
+        "step": 4,
+        "title": "人工结算与败局基准重校准",
+        "metric": "已结算 2 条（样本积累期）",
+        "progress_pct": 55,
+        "status_label": "进化建设中",
+        "next_goal": "每次预测失误写入尸检归因，自动向真实历史命中率做贝叶斯收缩"
+      },
+      {
+        "step": 5,
+        "title": "情报图书馆沉淀与一人公司立项",
+        "metric": "技能/方法卡 12 张 · 商机切口 4 个 · 课题 2 项",
+        "progress_pct": 78,
+        "status_label": "持续沉淀",
+        "next_goal": "把已验证高价值情报沉淀为可复用技能卡与 14 天零付费微项目"
       }
     ],
     "rings_meta": [
@@ -93,107 +283,6 @@
       }
     ],
     "thinking_cards": [
-      {
-        "id": "THK-weather-WX-HKO-WARN-WCOLD",
-        "ref_type": "weather",
-        "ref_id": "WX-HKO-WARN-WCOLD",
-        "title": "【HKO 官方警告】寒冷天氣警告 (WCOLD)",
-        "rings": [
-          "self",
-          "family",
-          "macau",
-          "gba_china"
-        ],
-        "ring_labels": [
-          "自身",
-          "家庭",
-          "澳门/社区",
-          "大湾区/国家"
-        ],
-        "impact_level": "关注",
-        "time_horizon": "即时",
-        "ring_summary": "澳门实况 12°C（自身→家庭→澳门→大湾区）：防风保暖与警告跟踪",
-        "ring_impacts": [
-          {
-            "ring": "self",
-            "label": "自身",
-            "hit": true,
-            "fact": "澳门官方实况：【HKO 官方警告】寒冷天氣警告 (WCOLD)。",
-            "inference": "偏冷潮湿体感明显，夜班后吹风易受凉或诱发心率波动。",
-            "unknown": "未来 48 小时最低温实际下探幅度需以 SMG 后续更新为准。",
-            "one_liner": "散步听播报加防风外套，护心率防受凉"
-          },
-          {
-            "ring": "family",
-            "label": "家庭",
-            "hit": true,
-            "fact": "香港天文台发出：寒冷天氣警告，发布时间 2026-12-25T16:20:00+08:00。",
-            "inference": "家中长者/孩子需留意保暖与室内通风，检查热水与常用感冒药。",
-            "unknown": "具体家庭成员外出日程未纳入系统。",
-            "one_liner": "提醒屋企人添衣、防潮保暖"
-          },
-          {
-            "ring": "macau",
-            "label": "澳门/社区",
-            "hit": true,
-            "fact": "SMG 观测时间 2026-12-25T16:20:00+08:00；強烈冬季季候風正影響廣東沿岸。同時，一道雲帶覆蓋廣東。 天氣轉冷，明日早晚市區最低氣溫約11度，新界部分地區及高地嚴寒。初時大致多雲，有一兩陣雨，日間漸轉天晴乾燥，最高氣溫約14度。吹清勁北風，離岸吹強風，高地達烈風程度。",
-            "inference": "若后续发出寒冷/季候风警告，双考通勤、室外活动与小商户晚间客流可能受影响。",
-            "unknown": "是否升级正式警告信号尚未确认。",
-            "one_liner": "留意 SMG 预警与 12/23 双考交表通勤"
-          },
-          {
-            "ring": "gba_china",
-            "label": "大湾区/国家",
-            "hit": true,
-            "fact": "香港 HKO 与澳门 SMG 同步监测广东沿岸冷空气过程。",
-            "inference": "冷锋/强季候风影响大湾区渡轮、大桥横风及短期用电取暖负荷。",
-            "unknown": "区域航运/渡轮实际停航比例尚未知。",
-            "one_liner": "跟踪珠江口风力与供暖/电力负荷"
-          },
-          {
-            "ring": "world",
-            "label": "世界",
-            "hit": false,
-            "fact": "属东亚冬季常规冷空气过程。",
-            "inference": "无全球级灾害或大宗商品冲击信号。",
-            "unknown": "北半球冬季极寒范围是否异常扩大待后续气象周报核实。",
-            "one_liner": "常规季节波动，无全球冲击"
-          }
-        ],
-        "micro": {
-          "summary": "【HKO 官方警告】寒冷天氣警告 (WCOLD)。香港天文台发出：寒冷天氣警告，发布时间 2026-12-25T16:20:00+08:00。",
-          "evidence": [
-            "SMG 官方实况（2026-12-25T16:20:00+08:00）",
-            "強烈冬季季候風正影響廣東沿岸。同時，一道雲帶覆蓋廣東。 天氣轉冷，明日早晚市區最低氣溫約11度，新界部分地區及高地嚴寒。初時大致多雲，有一兩陣雨，日間漸轉天晴乾燥，最高氣溫約14度。吹清勁北風，離岸吹強風，高地達烈風程度。"
-          ],
-          "sources": [
-            "https://www.hko.gov.hk/"
-          ],
-          "missing": "未来 48 小时 SMG 实测最低温极值与是否触发正式寒冷/强季候风警告。"
-        },
-        "macro": {
-          "summary": "冬季强季候风/冷锋南下是珠江口常见季节性事件，对电力负荷、健康医疗和线下消费存在短期传导。",
-          "trend": "12 月中下旬粤港澳进入气温波动期。",
-          "transmission": "冷空气南下 → 体感降温与风力增强 → 呼吸/心血管就医增加、夜间外摆与散步时段缩短、用电需求上升。",
-          "counter_evidence": "若冷锋减弱并迅速转为天晴干燥，体感压力将在 24–48 小时内缓解。"
-        },
-        "strategist": {
-          "stance": "短期把「保暖护心率 + 保持每日散步节奏」设为优先，持续盯住 SMG/HKO 是否挂出正式警告。",
-          "priority": "高（即时个人与家庭健康相关）",
-          "action_now": "今日散步（约 12°C）加防风外套并缩短顶风停留；提醒家人添衣；12/23 双考交表前一天复查天气。",
-          "avoid_action": "不要夜班后未保暖直接吹冷风，也不要把普通降温夸大为极端灾情。",
-          "confidence": "中",
-          "probability": 0.45,
-          "counter_evidence": "实况虽低至 12°C，但白昼回温或风力偏弱时未必达到正式警告标准。",
-          "invalidation": "至 2026-12-27 23:59 前以 SMG 官方气象页面 及 SMG/HKO 官方气象页面 为准；最低气温 >11.0°C 且无生效警告则预测记 0。",
-          "value_anchor": "个人健康底盘与家人舒适安全优先于户外硬扛。",
-          "disclaimer": "以上为个人行动建议与概率判断，天气警告以 SMG/HKO 官方发布为准。"
-        },
-        "divergence_note": "微观实况（12°C）尚未触发官方警告，但主观层因结合「夜班护心率 + 湿度 88%」把个人优先级上调为「高」。",
-        "source_url": "https://www.hko.gov.hk/",
-        "event_date": "2026-12-25T16:20",
-        "updated_at": "2026-12-25 22:29"
-      },
       {
         "id": "THK-geo-GEO-HQ-83351044",
         "ref_type": "geo",
@@ -286,14 +375,221 @@
           "confidence": "中",
           "probability": 0.62,
           "counter_evidence": "过往类似扶持办法常在解读后数月才落地首批名单。",
-          "invalidation": "至 2027-01-24，以 hengqin.gov.cn 或 gov.mo 公开正式文件为准；无 >=1 项执行/申请通知记 0。",
+          "invalidation": "至 2027-01-25，以 hengqin.gov.cn 或 gov.mo 公开正式文件为准；无 >=1 项执行/申请通知记 0。",
           "value_anchor": "以实际生活成本、通勤时间与家庭便利度为锚，不被概念性政策带节奏。",
           "disclaimer": "以上为有依据的主观判断与优先级建议，不构成房产或迁居保证。"
         },
         "divergence_note": "政策解读标题偏向利好，但主观层强调「解读 ≠ 房源兑现」，将当前行动降为「观察等待细则」。",
         "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3941239.html",
         "event_date": "",
-        "updated_at": "2026-12-25 22:27"
+        "driving_evidence_count": 3,
+        "is_stale": false,
+        "stale_label": "",
+        "updated_at": "2026-12-26 01:30"
+      },
+      {
+        "id": "THK-weather-WX-HKO-WARN-WCOLD",
+        "ref_type": "weather",
+        "ref_id": "WX-HKO-WARN-WCOLD",
+        "title": "【HKO 官方警告】寒冷天氣警告 (WCOLD)",
+        "rings": [
+          "self",
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "关注",
+        "time_horizon": "即时",
+        "ring_summary": "澳门实况 12°C（自身→家庭→澳门→大湾区）：防风保暖与警告跟踪",
+        "ring_impacts": [
+          {
+            "ring": "self",
+            "label": "自身",
+            "hit": true,
+            "fact": "澳门官方实况：【HKO 官方警告】寒冷天氣警告 (WCOLD)。",
+            "inference": "偏冷潮湿体感明显，夜班后吹风易受凉或诱发心率波动。",
+            "unknown": "未来 48 小时最低温实际下探幅度需以 SMG 后续更新为准。",
+            "one_liner": "散步听播报加防风外套，护心率防受凉"
+          },
+          {
+            "ring": "family",
+            "label": "家庭",
+            "hit": true,
+            "fact": "香港天文台发出：寒冷天氣警告，发布时间 2026-12-25T16:20:00+08:00。",
+            "inference": "家中长者/孩子需留意保暖与室内通风，检查热水与常用感冒药。",
+            "unknown": "具体家庭成员外出日程未纳入系统。",
+            "one_liner": "提醒屋企人添衣、防潮保暖"
+          },
+          {
+            "ring": "macau",
+            "label": "澳门/社区",
+            "hit": true,
+            "fact": "SMG 观测时间 2026-12-25T16:20:00+08:00；強烈冬季季候風正影響廣東沿岸。同時，一道雲帶覆蓋廣東。 天氣轉冷，明日早晚市區最低氣溫約11度，新界部分地區及高地嚴寒。初時大致多雲，有一兩陣雨，日間漸轉天晴乾燥，最高氣溫約14度。吹清勁北風，離岸吹強風，高地達烈風程度。",
+            "inference": "若后续发出寒冷/季候风警告，双考通勤、室外活动与小商户晚间客流可能受影响。",
+            "unknown": "是否升级正式警告信号尚未确认。",
+            "one_liner": "留意 SMG 预警与 12/23 双考交表通勤"
+          },
+          {
+            "ring": "gba_china",
+            "label": "大湾区/国家",
+            "hit": true,
+            "fact": "香港 HKO 与澳门 SMG 同步监测广东沿岸冷空气过程。",
+            "inference": "冷锋/强季候风影响大湾区渡轮、大桥横风及短期用电取暖负荷。",
+            "unknown": "区域航运/渡轮实际停航比例尚未知。",
+            "one_liner": "跟踪珠江口风力与供暖/电力负荷"
+          },
+          {
+            "ring": "world",
+            "label": "世界",
+            "hit": false,
+            "fact": "属东亚冬季常规冷空气过程。",
+            "inference": "无全球级灾害或大宗商品冲击信号。",
+            "unknown": "北半球冬季极寒范围是否异常扩大待后续气象周报核实。",
+            "one_liner": "常规季节波动，无全球冲击"
+          }
+        ],
+        "micro": {
+          "summary": "【HKO 官方警告】寒冷天氣警告 (WCOLD)。香港天文台发出：寒冷天氣警告，发布时间 2026-12-25T16:20:00+08:00。",
+          "evidence": [
+            "SMG 官方实况（2026-12-25T16:20:00+08:00）",
+            "強烈冬季季候風正影響廣東沿岸。同時，一道雲帶覆蓋廣東。 天氣轉冷，明日早晚市區最低氣溫約11度，新界部分地區及高地嚴寒。初時大致多雲，有一兩陣雨，日間漸轉天晴乾燥，最高氣溫約14度。吹清勁北風，離岸吹強風，高地達烈風程度。"
+          ],
+          "sources": [
+            "https://www.hko.gov.hk/"
+          ],
+          "missing": "未来 48 小时 SMG 实测最低温极值与是否触发正式寒冷/强季候风警告。"
+        },
+        "macro": {
+          "summary": "冬季强季候风/冷锋南下是珠江口常见季节性事件，对电力负荷、健康医疗和线下消费存在短期传导。",
+          "trend": "12 月中下旬粤港澳进入气温波动期。",
+          "transmission": "冷空气南下 → 体感降温与风力增强 → 呼吸/心血管就医增加、夜间外摆与散步时段缩短、用电需求上升。",
+          "counter_evidence": "若冷锋减弱并迅速转为天晴干燥，体感压力将在 24–48 小时内缓解。"
+        },
+        "strategist": {
+          "stance": "短期把「保暖护心率 + 保持每日散步节奏」设为优先，持续盯住 SMG/HKO 是否挂出正式警告。",
+          "priority": "高（即时个人与家庭健康相关）",
+          "action_now": "今日散步（约 12°C）加防风外套并缩短顶风停留；提醒家人添衣；12/23 双考交表前一天复查天气。",
+          "avoid_action": "不要夜班后未保暖直接吹冷风，也不要把普通降温夸大为极端灾情。",
+          "confidence": "中",
+          "probability": 0.45,
+          "counter_evidence": "实况虽低至 12°C，但白昼回温或风力偏弱时未必达到正式警告标准。",
+          "invalidation": "至 2026-12-28 23:59 前以 SMG 官方气象页面 及 SMG/HKO 官方气象页面 为准；最低气温 >11.0°C 且无生效警告则预测记 0。",
+          "value_anchor": "个人健康底盘与家人舒适安全优先于户外硬扛。",
+          "disclaimer": "以上为个人行动建议与概率判断，天气警告以 SMG/HKO 官方发布为准。"
+        },
+        "divergence_note": "微观实况（12°C）尚未触发官方警告，但主观层因结合「夜班护心率 + 湿度 88%」把个人优先级上调为「高」。",
+        "source_url": "https://www.hko.gov.hk/",
+        "event_date": "2026-12-25T16:20",
+        "driving_evidence_count": 3,
+        "is_stale": false,
+        "stale_label": "",
+        "updated_at": "2026-12-26 01:30"
+      },
+      {
+        "id": "THK-intel-IN-20261224-7d96a98e",
+        "ref_type": "intel",
+        "ref_id": "IN-20261224-7d96a98e",
+        "title": "赋能大湾区全域数据流通新格局！粤澳、深港跨境数据验证平台正式对接",
+        "rings": [
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
+        "ring_impacts": [
+          {
+            "ring": "self",
+            "label": "自身",
+            "hit": false,
+            "fact": "当前未检测到对「自身」环的直接事实关联。",
+            "inference": "暂无需针对此环行动。",
+            "unknown": "二阶影响与长期持续性尚待跟踪。",
+            "one_liner": "自身环：暂无直接影响"
+          },
+          {
+            "ring": "family",
+            "label": "家庭",
+            "hit": false,
+            "fact": "当前未检测到对「家庭」环的直接事实关联。",
+            "inference": "暂无需针对此环行动。",
+            "unknown": "二阶影响与长期持续性尚待跟踪。",
+            "one_liner": "家庭环：暂无直接影响"
+          },
+          {
+            "ring": "macau",
+            "label": "澳门/社区",
+            "hit": true,
+            "fact": "12月23日，粤澳跨境数据验证平台与深港跨境数据验证平台正式对接，标志粤港澳大湾区建成覆盖“9+2”城市群的跨境数据双向实时验证体系。粤澳平台自2022年启动，已接入六家银行数十个分支机构、可触达超2万个银行网点，累计对接超20个场景机构、",
+            "inference": "与「澳门/社区」环存在间接/潜在联动，需结合后续进展核实。",
+            "unknown": "二阶影响与长期持续性尚待跟踪。",
+            "one_liner": "澳门/社区环：需关注"
+          },
+          {
+            "ring": "gba_china",
+            "label": "大湾区/国家",
+            "hit": true,
+            "fact": "12月23日，粤澳跨境数据验证平台与深港跨境数据验证平台正式对接，标志粤港澳大湾区建成覆盖“9+2”城市群的跨境数据双向实时验证体系。粤澳平台自2022年启动，已接入六家银行数十个分支机构、可触达超2万个银行网点，累计对接超20个场景机构、",
+            "inference": "与「大湾区/国家」环存在间接/潜在联动，需结合后续进展核实。",
+            "unknown": "二阶影响与长期持续性尚待跟踪。",
+            "one_liner": "大湾区/国家环：需关注"
+          },
+          {
+            "ring": "world",
+            "label": "世界",
+            "hit": false,
+            "fact": "当前未检测到对「世界」环的直接事实关联。",
+            "inference": "暂无需针对此环行动。",
+            "unknown": "二阶影响与长期持续性尚待跟踪。",
+            "one_liner": "世界环：暂无直接影响"
+          }
+        ],
+        "micro": {
+          "summary": "12月23日，粤澳跨境数据验证平台与深港跨境数据验证平台正式对接，标志粤港澳大湾区建成覆盖“9+2”城市群的跨境数据双向实时验证体系。粤澳平台自2022年启动，已接入六家银行数十个分支机构、可触达超2万个银行网点，累计对接超20个场景机构、落地超10个业务场景。",
+          "evidence": [
+            "类型：intel",
+            "日期：2026-12-24"
+          ],
+          "sources": [
+            "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969609.html"
+          ],
+          "missing": "独立交叉来源与后续执行结果。"
+        },
+        "macro": {
+          "summary": "该事件主要落在 澳门/社区, 大湾区/国家 层级，属 短期 变量。",
+          "trend": "待结合同主题多期数据观察趋势。",
+          "transmission": "单点信号 → 多源验证 → 判断是否构成趋势拐点。",
+          "counter_evidence": "单一信源样本可能存在幸存者偏差或短期噪音。"
+        },
+        "strategist": {
+          "stance": "先归档并等待独立信源交叉验证，再决定是否投入精力或资金。",
+          "priority": "低",
+          "action_now": "标记重点来源并观察 7 天后续更新。",
+          "avoid_action": "不要基于单条未核实消息直接做重大决策。",
+          "confidence": "低",
+          "probability": 0.5,
+          "counter_evidence": "缺少第二家独立权威来源佐证。",
+          "invalidation": "若 7 天内无任何独立来源跟进或原链接失效则降级忽略。",
+          "value_anchor": "节省注意力，把精力留给高确定性且与个人/家庭强相关的事件。",
+          "disclaimer": "以上为有依据的主观判断与优先级建议，非事实保证。"
+        },
+        "divergence_note": "",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969609.html",
+        "event_date": "2026-12-24",
+        "driving_evidence_count": 1,
+        "is_stale": false,
+        "stale_label": "",
+        "updated_at": "2026-12-26 01:30"
       },
       {
         "id": "THK-weather-WX-HKO-WARN-WMSGNL",
@@ -394,103 +690,9 @@
         "divergence_note": "微观实况（12°C）尚未触发官方警告，但主观层因结合「夜班护心率 + 湿度 88%」把个人优先级上调为「高」。",
         "source_url": "https://www.hko.gov.hk/",
         "event_date": "2026-12-25T10:00",
-        "updated_at": "2026-12-25 22:27"
-      },
-      {
-        "id": "THK-intel-IN-20261224-7d96a98e",
-        "ref_type": "intel",
-        "ref_id": "IN-20261224-7d96a98e",
-        "title": "赋能大湾区全域数据流通新格局！粤澳、深港跨境数据验证平台正式对接",
-        "rings": [
-          "macau",
-          "gba_china"
-        ],
-        "ring_labels": [
-          "澳门/社区",
-          "大湾区/国家"
-        ],
-        "impact_level": "提示",
-        "time_horizon": "短期",
-        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
-        "ring_impacts": [
-          {
-            "ring": "self",
-            "label": "自身",
-            "hit": false,
-            "fact": "当前未检测到对「自身」环的直接事实关联。",
-            "inference": "暂无需针对此环行动。",
-            "unknown": "二阶影响与长期持续性尚待跟踪。",
-            "one_liner": "自身环：暂无直接影响"
-          },
-          {
-            "ring": "family",
-            "label": "家庭",
-            "hit": false,
-            "fact": "当前未检测到对「家庭」环的直接事实关联。",
-            "inference": "暂无需针对此环行动。",
-            "unknown": "二阶影响与长期持续性尚待跟踪。",
-            "one_liner": "家庭环：暂无直接影响"
-          },
-          {
-            "ring": "macau",
-            "label": "澳门/社区",
-            "hit": true,
-            "fact": "12月23日，粤澳跨境数据验证平台与深港跨境数据验证平台正式对接，标志粤港澳大湾区建成覆盖“9+2”城市群的跨境数据双向实时验证体系。粤澳平台自2022年启动，已接入六家银行数十个分支机构、可触达超2万个银行网点，累计对接超20个场景机构、",
-            "inference": "与「澳门/社区」环存在间接/潜在联动，需结合后续进展核实。",
-            "unknown": "二阶影响与长期持续性尚待跟踪。",
-            "one_liner": "澳门/社区环：需关注"
-          },
-          {
-            "ring": "gba_china",
-            "label": "大湾区/国家",
-            "hit": true,
-            "fact": "12月23日，粤澳跨境数据验证平台与深港跨境数据验证平台正式对接，标志粤港澳大湾区建成覆盖“9+2”城市群的跨境数据双向实时验证体系。粤澳平台自2022年启动，已接入六家银行数十个分支机构、可触达超2万个银行网点，累计对接超20个场景机构、",
-            "inference": "与「大湾区/国家」环存在间接/潜在联动，需结合后续进展核实。",
-            "unknown": "二阶影响与长期持续性尚待跟踪。",
-            "one_liner": "大湾区/国家环：需关注"
-          },
-          {
-            "ring": "world",
-            "label": "世界",
-            "hit": false,
-            "fact": "当前未检测到对「世界」环的直接事实关联。",
-            "inference": "暂无需针对此环行动。",
-            "unknown": "二阶影响与长期持续性尚待跟踪。",
-            "one_liner": "世界环：暂无直接影响"
-          }
-        ],
-        "micro": {
-          "summary": "12月23日，粤澳跨境数据验证平台与深港跨境数据验证平台正式对接，标志粤港澳大湾区建成覆盖“9+2”城市群的跨境数据双向实时验证体系。粤澳平台自2022年启动，已接入六家银行数十个分支机构、可触达超2万个银行网点，累计对接超20个场景机构、落地超10个业务场景。",
-          "evidence": [
-            "类型：intel",
-            "日期：2026-12-24"
-          ],
-          "sources": [
-            "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969609.html"
-          ],
-          "missing": "独立交叉来源与后续执行结果。"
-        },
-        "macro": {
-          "summary": "该事件主要落在 澳门/社区, 大湾区/国家 层级，属 短期 变量。",
-          "trend": "待结合同主题多期数据观察趋势。",
-          "transmission": "单点信号 → 多源验证 → 判断是否构成趋势拐点。",
-          "counter_evidence": "单一信源样本可能存在幸存者偏差或短期噪音。"
-        },
-        "strategist": {
-          "stance": "先归档并等待独立信源交叉验证，再决定是否投入精力或资金。",
-          "priority": "低",
-          "action_now": "标记重点来源并观察 7 天后续更新。",
-          "avoid_action": "不要基于单条未核实消息直接做重大决策。",
-          "confidence": "低",
-          "probability": 0.5,
-          "counter_evidence": "缺少第二家独立权威来源佐证。",
-          "invalidation": "若 7 天内无任何独立来源跟进或原链接失效则降级忽略。",
-          "value_anchor": "节省注意力，把精力留给高确定性且与个人/家庭强相关的事件。",
-          "disclaimer": "以上为有依据的主观判断与优先级建议，非事实保证。"
-        },
-        "divergence_note": "",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969609.html",
-        "event_date": "2026-12-24",
+        "driving_evidence_count": 3,
+        "is_stale": false,
+        "stale_label": "",
         "updated_at": "2026-12-25 22:27"
       }
     ],
@@ -550,41 +752,7 @@
         "source_name": "横琴粤澳深度合作区官网动态",
         "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969609.html",
         "verified": false,
-        "rings": [
-          "macau",
-          "gba_china"
-        ],
-        "ring_labels": [
-          "澳门/社区",
-          "大湾区/国家"
-        ],
-        "impact_level": "提示",
-        "time_horizon": "短期",
-        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
-        "corroboration_code": "single_source",
-        "corroboration_label": "单一来源",
-        "source_independence_label": "单一来源（待独立交叉）",
-        "corroborating_sources": []
-      },
-      {
-        "id": "IN-20261223-89dec2d0",
-        "date": "2026-12-23",
-        "category": "大湾区",
-        "title": "首次！集体一等功",
-        "fact": "横琴粤澳深度合作区官网发布「首次！集体一等功」动态，介绍分线管理落地：388项任务清零，「1个口岸+7个通道」建成运行，41项改革效能释放；构建「1+9+14+26+20」制度体系与五维一体监管，支撑一二线日均50万人次、13万辆车次流动；推出「澳门监造」标准衔接、一码溯源通关、粤澳联合一站式等举措。",
-        "sentiment": "正面，突出合作区分线管理与粤澳协同治理成效，属官方政务宣传口径。",
-        "trial_error": "易把「388项任务清零」「41项改革效能释放」当作可复制的通关效率指标，却忽略其依赖「1+9+14+26+20」制度体系与五维一体监管；缺澳门侧联检单位配合，单侧复制「一次放行」会卡在信息共享环节。",
-        "mental_model": "跨境分线管理的效率来自制度层级与联检互认，而非口岸硬件；评估此类改革须先核对对方是否有对等监管主体与数据共享授权。",
-        "sweetener_idea": "做一份《横琴分线管理通关速查》粤语语音版：把「一码溯源」「澳门监造」标准衔接、粤澳联合一站式等要点整理成3分钟粤语TTS音频+一页图文，供澳门备考者通勤听、跨境创业者转发，顺带引流到你的粤语TTS工具演示。",
-        "tags": [
-          "横琴",
-          "分线管理",
-          "粤澳合作",
-          "跨境通关"
-        ],
-        "source_name": "横琴粤澳深度合作区官网动态",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969187.html",
-        "verified": false,
+        "pinned": false,
         "rings": [
           "macau",
           "gba_china"
@@ -620,6 +788,7 @@
         "source_name": "横琴粤澳深度合作区官网动态",
         "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969809.html",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "macau",
@@ -639,106 +808,147 @@
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261223-ad73417c",
+        "id": "IN-20261223-e10fbf6d",
         "date": "2026-12-23",
-        "category": "澳门双考",
-        "title": "“反詐程式”資料庫預警提示 延伸至“跨境支付通” 司警局與金管局深化協作 築牢跨境資金安全防線",
-        "fact": "司警局与金管局深化“反诈骗联动机制”，配合“跨境支付通（内地—澳门）”于2026年12月14日上线，将本地“过数易”的诈骗账户预警延伸至跨境支付场景，转账时自动比对涉诈名单并弹出风险提示；首阶段有12间本澳银行参与。",
-        "sentiment": "正面，体现两地协作强化跨境资金安全防线，属务实防诈举措。",
-        "trial_error": "易误以为“跨境支付通”上线即全量覆盖预警，实际首阶段仅12间本澳银行参与，且提示为弹窗提醒而非自动拦截，收到提示后仍可继续转账，需自行中止并核实。",
-        "mental_model": "反诈预警本质是“名单比对+软提示”，覆盖范围取决于参与机构数量与名单更新时效，不能等同于资金冻结或强制拦截。",
-        "sweetener_idea": "做一份《跨境支付通反诈弹窗速查卡》粤语TTS音频版：把12间参与银行、弹窗出现后“先停手核实”三步、司警/金管局求助渠道录成3分钟粤语语音，免费放小红书与备考群引流，再卖9.9元澳门银行开户与转账避坑清单。",
+        "category": "语音与开源",
+        "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+        "fact": "Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive m...",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《NextDuplex: A Three-Tier Benchmark for Rea》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
+        "mental_model": "分类 语音与开源 条目先按时间线归档，待高相关或人工触发再精炼。",
+        "sweetener_idea": "暂列为 语音与开源 备选留痕：《NextDuplex: A Three-Tier Benchmark for Rea》，不占用播报主线名额。",
         "tags": [
-          "反诈骗",
-          "跨境支付",
-          "司警局",
-          "金管局"
+          "speech",
+          "audio",
+          "tool",
+          "ai",
+          "agent"
         ],
-        "source_name": "澳门特区政府新闻网",
-        "source_url": "https://www.gov.mo/zh-hant/news/1291066/",
+        "source_name": "arXiv 语音与音频论文 (cs.SD)",
+        "source_url": "https://arxiv.org/abs/2612.39541v1",
         "verified": false,
+        "pinned": false,
         "rings": [
-          "macau",
-          "gba_china"
-        ],
-        "ring_labels": [
-          "澳门/社区",
-          "大湾区/国家"
-        ],
-        "impact_level": "提示",
-        "time_horizon": "短期",
-        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
-        "corroboration_code": "single_source",
-        "corroboration_label": "单一来源",
-        "source_independence_label": "单一来源（待独立交叉）",
-        "corroborating_sources": []
-      },
-      {
-        "id": "IN-20261223-83cf3360",
-        "date": "2026-12-23",
-        "category": "大湾区",
-        "title": "中葡經貿中心促成中國電動兩輪車批量進入巴西配送市場",
-        "fact": "中葡经贸中心促成常州浩万新能源与巴西外卖运营商签署第二批100台电动两轮车合同，连同2026年9月首批100台，累计200台；中心提供需求核实、方案设计、商务谈判及仓储交付等全流程服务，方案在横琴谈成。",
-        "sentiment": "正面，体现澳门与横琴协同服务内地企业出海、对接葡语国家市场的成效。",
-        "trial_error": "误区是把“促成签约”当出海成功：首批100台仅收定金排产，第二批100台才验证复购；若忽略骑手单趟里程、载重、补能点与维修责任归属，配置与报价会失配，且客户无仓储、无力承担终端交付，交付成本易被低估。",
-        "mental_model": "出海复购不靠单笔成交，而靠把需求核实、配置报价、仓储交付与售后责任逐项落到客户经营流程；首单是压力测试，复单才证明方案可复用。",
-        "sweetener_idea": "把这条复购案例做成粤语TTS短视频：用澳门粤语讲“首单是压力测试、复单才证明方案可复用”，配中葡经贸中心全流程服务清单，挂横琴出海咨询引流，成本近零。",
-        "tags": [
-          "中葡经贸中心",
-          "横琴",
-          "企业出海",
-          "巴西"
-        ],
-        "source_name": "澳门特区政府新闻网",
-        "source_url": "https://www.gov.mo/zh-hant/news/1291036/",
-        "verified": false,
-        "rings": [
-          "macau",
-          "gba_china",
+          "self",
           "world"
         ],
         "ring_labels": [
-          "澳门/社区",
-          "大湾区/国家",
+          "自身",
           "世界"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 澳门/社区 → 大湾区/国家 → 世界（提示 · 短期）",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "source_independence_label": "单一来源（待独立交叉）",
         "corroborating_sources": []
       },
       {
-        "id": "IN-20261224-38d45d22",
+        "id": "IN-20261224-4c38b7b5",
         "date": "2026-12-24",
-        "category": "大湾区",
-        "title": "方明任橫琴粵澳深度合作區管委會副主任",
-        "fact": "横琴粤澳深度合作区执委会官网显示，珠海市委书记、广东省委横琴工委书记方明已任合作区管委会副主任。该消息由澳门特区政府新闻网于2026年12月24日发布，属合作区领导层人事变动信息。",
-        "sentiment": "中性偏正面，属常规政务人事公告，反映合作区治理架构持续调整。",
-        "trial_error": "仅凭执委会官网职务栏与澳门政府新闻网一条发布，就断定人事变动已生效，未核对广东省委组织部任免公告或管委会正式文件；且发布日期为2026年12月24日，属未来时间，存在日期错录或转载失真的风险，直接引用会误判时效。",
-        "mental_model": "跨境合作区人事信息须以两地官方任免文件交叉验证；官网职务栏更新常滞后或先行，单一来源不足以确认权责变化。",
-        "sweetener_idea": "把横琴管委会人事变动做成粤语TTS每日播报的固定栏目：每天抓取澳门政府新闻网与横琴官网职务栏，自动生成30秒粤语语音摘要，附官方来源链接与日期校验，供备考间隙收听，零成本起步。",
+        "category": "语音与开源",
+        "title": "Creating Music as a Go Player: a Process Reward Model of Music Generation",
+        "fact": "论文提出 MusicGo 过程奖励模型，借鉴围棋 AlphaGo 的时序差分学习，将稀疏的曲目级偏好转化为对音乐片段前缀的密集时序奖励，并发布首个音乐生成过程奖励模型数据集 MusPR；同时提出 PassGRPO，按乐段粒度更新策略以提升结构连贯性。",
+        "sentiment": "偏技术中性，属学术研究进展，对音乐生成与强化学习对齐有参考价值。",
+        "trial_error": "复现时容易把曲目级偏好直接当片段奖励，忽略TD自举的偏差累积；MusPR仅覆盖论文设定乐段粒度，换采样率或乐段切分即失效，且PassGRPO按乐段更新会放大局部错误。",
+        "mental_model": "稀疏结果信号可通过时序差分自举成密集过程奖励，但需控制自举偏差与粒度一致性，否则局部纠错反成噪声源。",
+        "sweetener_idea": "把 MusPR 的“过程奖励”思路做成粤语 TTS 小工具：用 TD 自举给长句分段打分，帮备考时快速筛出粤语朗读最顺的版本，先做单机脚本验证，不碰训练。",
         "tags": [
-          "横琴",
-          "粤澳合作",
-          "人事任命"
+          "音乐生成",
+          "过程奖励模型",
+          "强化学习",
+          "开源数据集"
         ],
-        "source_name": "澳门特区政府新闻网",
-        "source_url": "https://www.gov.mo/zh-hant/news/1291169/",
+        "source_name": "arXiv 语音与音频论文 (cs.SD)",
+        "source_url": "https://arxiv.org/abs/2612.41009v1",
         "verified": false,
+        "pinned": false,
         "rings": [
-          "macau",
-          "gba_china"
+          "self",
+          "world"
         ],
         "ring_labels": [
-          "澳门/社区",
-          "大湾区/国家"
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "长期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 长期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "source_independence_label": "单一来源（待独立交叉）",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261224-439a0231",
+        "date": "2026-12-24",
+        "category": "语音与开源",
+        "title": "RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction",
+        "fact": "RoboHEARD 是面向真实服务机器人场景的多说话人音视频语音识别数据集，使用六麦克风阵列与六摄像头采集，共 62.75 小时普通话多模态数据，涉及 91 名参与者、314 个会话，覆盖家庭陪伴与导航购物两类场景，并提供说话人身份、话语级起止时间戳与转写文本，同时建立离线与流式统一评测协议及基线系统。",
+        "sentiment": "中性偏正面，属学术数据集发布，聚焦多模态语音识别技术进展，无情绪化表达。",
+        "trial_error": "直接拿该数据集训练ASR易踩坑：62.75小时含机器人自噪声与回声、重叠语音、遮挡，若未按314会话划分训练/测试或忽略流式协议，离线指标虚高、上线掉点；六麦六摄同步与时间戳对齐也需先验证。",
+        "mental_model": "真实机器人多模态语料的价值不在时长，而在把自噪声、重叠、遮挡与移动耦合进同一采集链路，并配套离线/流式统一协议，才能暴露部署级失效。",
+        "sweetener_idea": "把 RoboHEARD 的 314 个会话按场景切成小样本，用澳门粤语短句做“机器人自噪声+重叠语音”压力测试清单，做成 1 页可复用的 TTS/ASR 选型打分表，供本地小团队免费试用后引流。",
+        "tags": [
+          "语音识别",
+          "多模态数据集",
+          "机器人交互",
+          "开源"
+        ],
+        "source_name": "arXiv 语音与音频论文 (cs.SD)",
+        "source_url": "https://arxiv.org/abs/2612.40614v1",
+        "verified": false,
+        "pinned": false,
+        "rings": [
+          "self",
+          "family",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "世界"
         ],
         "impact_level": "提示",
         "time_horizon": "短期",
-        "ring_summary": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期）",
+        "ring_summary": "涉及 自身 → 家庭 → 世界（提示 · 短期）",
+        "corroboration_code": "single_source",
+        "corroboration_label": "单一来源",
+        "source_independence_label": "单一来源（待独立交叉）",
+        "corroborating_sources": []
+      },
+      {
+        "id": "IN-20261224-e31da972",
+        "date": "2026-12-24",
+        "category": "语音与开源",
+        "title": "ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation",
+        "fact": "ACE Music v1 Flash 是文本生成歌曲模型，采用循环 Transformer，仅 1.95B 参数即可在默认深度执行 32 层，并支持 1/2/3 次循环；配合流匹配扩散 Transformer 与投机草稿器，可在 RTX 3080 Ti 或 M5 Max 笔记本上约 7 秒内开始流式输出音频。在 WildSongBench 上歌曲质量优于最强开源基线，代码、权重与演示已公开。",
+        "sentiment": "整体积极，强调开源可复现与消费级硬件可运行，属技术进展类中性偏正面信息。",
+        "trial_error": "复现时易误把“1.95B 参数”当成 32 层独立参数，实际是 8 层中间层循环复用；若按 32 层独立权重加载会显存翻倍。另需注意 1/2/3 次循环共用同一 checkpoint，训练时循环次数来自学习分布，固定循环数微调可能破坏多档能力。",
+        "mental_model": "参数效率不等于层数效率：用循环复用中间层换取深度，再用投机草稿器压缩首包延迟，是消费级设备上“深度—显存—时延”三角的通用解法。",
+        "sweetener_idea": "用 ACE Music v1 Flash 在本地 RTX 3080 Ti 上做“粤语歌词→30 秒歌曲小样”的免费网页工具，主打澳门考生/小商家：输入粤语词句，7 秒出音频，附粤拼标注与一键下载，作为引流小甜头。",
+        "tags": [
+          "音乐生成",
+          "开源模型",
+          "流式音频",
+          "循环Transformer"
+        ],
+        "source_name": "arXiv 语音与音频论文 (cs.SD)",
+        "source_url": "https://arxiv.org/abs/2612.40640v1",
+        "verified": false,
+        "pinned": false,
+        "rings": [
+          "self",
+          "world"
+        ],
+        "ring_labels": [
+          "自身",
+          "世界"
+        ],
+        "impact_level": "提示",
+        "time_horizon": "短期",
+        "ring_summary": "涉及 自身 → 世界（提示 · 短期）",
         "corroboration_code": "single_source",
         "corroboration_label": "单一来源",
         "source_independence_label": "单一来源（待独立交叉）",
@@ -755,7 +965,7 @@
         "confidence": "低",
         "confidence_reason": "证据中缺乏澳门与横琴的租金、房价、医疗设施数量、气候灾害历史等关键对比数据；仅有澳门宏观概况、低温提示及横琴单项政策，无法支撑居住成本与医疗便利的对比评估。",
         "created_at": "2026-12-19 11:46",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true
       },
       {
@@ -767,7 +977,7 @@
         "confidence": "低",
         "confidence_reason": "命中证据 1 条（基于已收录来源的基础整理，待交叉核查）",
         "created_at": "2026-12-19 11:34",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true
       },
       {
@@ -779,7 +989,7 @@
         "confidence": "低",
         "confidence_reason": "输入证据中仅包含澳门低温天气提示、行政长官述职、图书馆启用及香港楼宇维修招标等无关或边缘信息，完全缺乏澳门与横琴居住成本、住房、医疗、税制、身份政策等关键维度的数据；且维基百科等外部来源访问失败，无法补充核查。",
         "created_at": "2026-12-19 11:33",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true
       }
     ],
@@ -819,6 +1029,7 @@
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.41009v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -854,6 +1065,7 @@
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.40614v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "family",
@@ -891,6 +1103,7 @@
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.40640v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -926,6 +1139,7 @@
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.41032v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -961,6 +1175,7 @@
         "source_name": "arXiv 计算语言学 (cs.CL)",
         "source_url": "https://arxiv.org/abs/2612.41450v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -983,8 +1198,8 @@
         "category": "宏观与智能",
         "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
         "fact": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Looped Weight-Space Programming: LLM-Writt》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Looped Weight-Space Programming: LLM-Writt》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《Looped Weight-Space Programming: LLM-Writt》，不占用播报主线名额。",
         "tags": [
@@ -994,6 +1209,7 @@
         "source_name": "arXiv 计算语言学 (cs.CL)",
         "source_url": "https://arxiv.org/abs/2612.41432v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1014,8 +1230,8 @@
         "category": "宏观与智能",
         "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
         "fact": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Auditing LLM-as-a-Judge Biases in Decision》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Auditing LLM-as-a-Judge Biases in Decision》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《Auditing LLM-as-a-Judge Biases in Decision》，不占用播报主线名额。",
         "tags": [
@@ -1025,6 +1241,7 @@
         "source_name": "arXiv 计算语言学 (cs.CL)",
         "source_url": "https://arxiv.org/abs/2612.41429v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1045,8 +1262,8 @@
         "category": "宏观与智能",
         "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
         "fact": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has alre...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《WorldShop: Training-Free Scene Editing for》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《WorldShop: Training-Free Scene Editing for》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《WorldShop: Training-Free Scene Editing for》，不占用播报主线名额。",
         "tags": [
@@ -1056,6 +1273,7 @@
         "source_name": "arXiv 人工智能论文 (cs.AI)",
         "source_url": "https://arxiv.org/abs/2612.41455v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1076,8 +1294,8 @@
         "category": "宏观与智能",
         "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
         "fact": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《WAM Beats VLA on Most Tasks in a Controlle》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《WAM Beats VLA on Most Tasks in a Controlle》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《WAM Beats VLA on Most Tasks in a Controlle》，不占用播报主线名额。",
         "tags": [
@@ -1087,6 +1305,7 @@
         "source_name": "arXiv 人工智能论文 (cs.AI)",
         "source_url": "https://arxiv.org/abs/2612.41454v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1107,8 +1326,8 @@
         "category": "宏观与智能",
         "title": "Strongly Language-Centric Causal World Models",
         "fact": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define la...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Strongly Language-Centric Causal World Mod》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Strongly Language-Centric Causal World Mod》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《Strongly Language-Centric Causal World Mod》，不占用播报主线名额。",
         "tags": [
@@ -1118,6 +1337,7 @@
         "source_name": "arXiv 人工智能论文 (cs.AI)",
         "source_url": "https://arxiv.org/abs/2612.41447v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1138,8 +1358,8 @@
         "category": "一人公司",
         "title": "Show HN: Open-source Pixel Art games harness",
         "fact": "Connect your coding agent and create consistent and beautiful pixel art games. Over MCP it gets a reference book to look things up in; how it builds is up to it. Load more All 123 games How the list works The online editor The desktop app Source on GitHub Your...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Show HN: Open-source Pixel Art games harne》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Show HN: Open-source Pixel Art games harne》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 一人公司 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 一人公司 备选留痕：《Show HN: Open-source Pixel Art games harne》，不占用播报主线名额。",
         "tags": [
@@ -1151,6 +1371,7 @@
         "source_name": "Hacker News 前沿与一人公司",
         "source_url": "https://pixelart.studio/",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self"
         ],
@@ -1171,8 +1392,8 @@
         "category": "语音与开源",
         "title": "Trying Nuance Audio's Glasses",
         "fact": "I recently bought a pair of Nuance Audio I've never really looked after my hearing properly: Over the course of my lifetime it's been subjected to power tools, gunfire, rock concerts and a lot of loud music. I'm fortunate in that I've escaped tinnitus , but I...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Trying Nuance Audio's Glasses》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Trying Nuance Audio's Glasses》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 语音与开源 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 语音与开源 备选留痕：《Trying Nuance Audio's Glasses》，不占用播报主线名额。",
         "tags": [
@@ -1183,6 +1404,7 @@
         "source_name": "Hacker News 前沿与一人公司",
         "source_url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -1205,8 +1427,8 @@
         "category": "一人公司",
         "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
         "fact": "While describing the incident as serious and exceptional, the Finnish President emphasised that Finland is not facing any direct military threat. The object shot down by the Finnish Air Force over the Ostrobothnia region on Wednesday was very likely a Russian...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Object shot down by Finland \"highly likely》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Object shot down by Finland \"highly likely》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 一人公司 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 一人公司 备选留痕：《Object shot down by Finland \"highly likely》，不占用播报主线名额。",
         "tags": [
@@ -1216,6 +1438,7 @@
         "source_name": "Hacker News 前沿与一人公司",
         "source_url": "https://yle.fi/a/74-20264001",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -1251,6 +1474,7 @@
         "source_name": "横琴粤澳深度合作区官网动态",
         "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969809.html",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "macau",
@@ -1275,8 +1499,8 @@
         "category": "宏观与智能",
         "title": "What's New in Ruby 4.1",
         "fact": "Nithin Bekal As is the tradition, the next version of Ruby, 4.1.0, will be released today, on Christmas Day. This brings a few more stdlib methods and performance wins. (This is only a list of things I found most interesting about this release. If you’re looki...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《What's New in Ruby 4.1》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《What's New in Ruby 4.1》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《What's New in Ruby 4.1》，不占用播报主线名额。",
         "tags": [
@@ -1285,6 +1509,7 @@
         "source_name": "Hacker News 前沿与一人公司",
         "source_url": "https://nithinbekal.com/posts/ruby-4-1/",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self"
         ],
@@ -1315,9 +1540,10 @@
           "AT Protocol",
           "开源工具"
         ],
-        "source_name": "Simon Willison AI/LLM 工程笔记",
+        "source_name": "Simon Willison AI/智能分析工程笔记",
         "source_url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1351,6 +1577,7 @@
         "source_name": "Hacker News 前沿与一人公司",
         "source_url": "https://news.ycombinator.com/item?id=51039208",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "family",
@@ -1388,6 +1615,7 @@
         "source_name": "香港政府新闻网（综合）",
         "source_url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm",
         "verified": true,
+        "pinned": false,
         "rings": [
           "gba_china",
           "world"
@@ -1423,6 +1651,7 @@
         "source_name": "Hacker News 前沿与一人公司",
         "source_url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -1445,8 +1674,8 @@
         "category": "语音与开源",
         "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
         "fact": "Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive m...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《NextDuplex: A Three-Tier Benchmark for Rea》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《NextDuplex: A Three-Tier Benchmark for Rea》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 语音与开源 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 语音与开源 备选留痕：《NextDuplex: A Three-Tier Benchmark for Rea》，不占用播报主线名额。",
         "tags": [
@@ -1459,6 +1688,7 @@
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.39541v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -1494,6 +1724,7 @@
         "source_name": "横琴粤澳深度合作区官网动态",
         "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969609.html",
         "verified": false,
+        "pinned": false,
         "rings": [
           "macau",
           "gba_china"
@@ -1516,8 +1747,8 @@
         "category": "语音与开源",
         "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
         "fact": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle acoustic features are important for recognizing...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Improving Speech Recognition with Deep Cro》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Improving Speech Recognition with Deep Cro》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 语音与开源 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 语音与开源 备选留痕：《Improving Speech Recognition with Deep Cro》，不占用播报主线名额。",
         "tags": [
@@ -1529,6 +1760,7 @@
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.39586v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -1564,6 +1796,7 @@
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.39660v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -1586,8 +1819,8 @@
         "category": "语音与开源",
         "title": "ShiKuang: Autoregressive in Time, Parallel in Polyphony",
         "fact": "Doubling a melody in unison doubles the number of note-wise decoding steps without adding an onset. We introduce ShiKuang, which plans each onset autoregressively and generates simultaneous notes in parallel by masked diffusion. A supplied melody or bass guide...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《ShiKuang: Autoregressive in Time, Parallel》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《ShiKuang: Autoregressive in Time, Parallel》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 语音与开源 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 语音与开源 备选留痕：《ShiKuang: Autoregressive in Time, Parallel》，不占用播报主线名额。",
         "tags": [
@@ -1597,6 +1830,7 @@
         "source_name": "arXiv 语音与音频论文 (cs.SD)",
         "source_url": "https://arxiv.org/abs/2612.39052v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "self",
           "world"
@@ -1619,8 +1853,8 @@
         "category": "宏观与智能",
         "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
         "fact": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an off...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《WebsiteBench: Can AI Agents Rebuild Websit》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《WebsiteBench: Can AI Agents Rebuild Websit》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《WebsiteBench: Can AI Agents Rebuild Websit》，不占用播报主线名额。",
         "tags": [
@@ -1631,6 +1865,7 @@
         "source_name": "arXiv 计算语言学 (cs.CL)",
         "source_url": "https://arxiv.org/abs/2612.39766v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1651,8 +1886,8 @@
         "category": "宏观与智能",
         "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
         "fact": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Busy Agents Act Like Humans: Embedding Psy》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Busy Agents Act Like Humans: Embedding Psy》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《Busy Agents Act Like Humans: Embedding Psy》，不占用播报主线名额。",
         "tags": [
@@ -1662,6 +1897,7 @@
         "source_name": "arXiv 计算语言学 (cs.CL)",
         "source_url": "https://arxiv.org/abs/2612.39769v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1682,8 +1918,8 @@
         "category": "宏观与智能",
         "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
         "fact": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《MimicNow: Full-Coverage, Large-Scale Motio》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《MimicNow: Full-Coverage, Large-Scale Motio》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《MimicNow: Full-Coverage, Large-Scale Motio》，不占用播报主线名额。",
         "tags": [
@@ -1693,6 +1929,7 @@
         "source_name": "arXiv 人工智能论文 (cs.AI)",
         "source_url": "https://arxiv.org/abs/2612.39768v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1713,8 +1950,8 @@
         "category": "宏观与智能",
         "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
         "fact": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with no...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《Helpful to the User, Harmless to Others? A》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《Helpful to the User, Harmless to Others? A》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《Helpful to the User, Harmless to Others? A》，不占用播报主线名额。",
         "tags": [
@@ -1724,6 +1961,7 @@
         "source_name": "arXiv 人工智能论文 (cs.AI)",
         "source_url": "https://arxiv.org/abs/2612.39754v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1757,6 +1995,7 @@
         "source_name": "香港政府新闻网（综合）",
         "source_url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400434.htm",
         "verified": false,
+        "pinned": false,
         "rings": [
           "gba_china"
         ],
@@ -1777,8 +2016,8 @@
         "category": "宏观与智能",
         "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
         "fact": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive st...",
-        "sentiment": "中性/未接入智能分析语义判断",
-        "trial_error": "未对《DESA: Delivered-Energy Spectral Allocation》执行深度智能分析风险拆解，请核对原文关键条件与来源。",
+        "sentiment": "中性/未接入智能分析 语义判断",
+        "trial_error": "未对《DESA: Delivered-Energy Spectral Allocation》执行深度智能分析 风险拆解，请核对原文关键条件与来源。",
         "mental_model": "分类 宏观与智能 条目先按时间线归档，待高相关或人工触发再精炼。",
         "sweetener_idea": "暂列为 宏观与智能 备选留痕：《DESA: Delivered-Energy Spectral Allocation》，不占用播报主线名额。",
         "tags": [
@@ -1788,6 +2027,7 @@
         "source_name": "arXiv 计算语言学 (cs.CL)",
         "source_url": "https://arxiv.org/abs/2612.39741v1",
         "verified": false,
+        "pinned": false,
         "rings": [
           "world"
         ],
@@ -1893,7 +2133,7 @@
         "confidence": "低",
         "confidence_reason": "证据中缺乏澳门与横琴的租金、房价、医疗设施数量、气候灾害历史等关键对比数据；仅有澳门宏观概况、低温提示及横琴单项政策，无法支撑居住成本与医疗便利的对比评估。",
         "created_at": "2026-12-19 11:46",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true,
         "facts": [
           {
@@ -1982,7 +2222,7 @@
         "confidence": "低",
         "confidence_reason": "命中证据 1 条（基于已收录来源的基础整理，待交叉核查）",
         "created_at": "2026-12-19 11:34",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true,
         "facts": [
           {
@@ -2000,7 +2240,7 @@
         ],
         "unknowns": [
           "A: 本地情报库与公开检索命中证据少于 2 条，尚缺独立交叉验证。",
-          "C: 本次为基础整理模式（未调用智能分析深挖语义），建议结合一手来源复核。"
+          "C: 本次为基础整理模式（未调用智能分析 深挖语义），建议结合一手来源复核。"
         ],
         "next_steps": [
           "针对【目标与现状差距 / 核心能力拆解 / 高频踩坑/反例】补抓 1–2 个官方一手网页并填入 URL 重跑。",
@@ -2019,7 +2259,7 @@
         "confidence": "低",
         "confidence_reason": "输入证据中仅包含澳门低温天气提示、行政长官述职、图书馆启用及香港楼宇维修招标等无关或边缘信息，完全缺乏澳门与横琴居住成本、住房、医疗、税制、身份政策等关键维度的数据；且维基百科等外部来源访问失败，无法补充核查。",
         "created_at": "2026-12-19 11:33",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true,
         "facts": [
           {
@@ -4005,12 +4245,12 @@
     }
   },
   "predictions": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "total": 15,
     "open_count": 13,
     "resolved_count": 2,
-    "overdue_count": 4,
-    "pending_settlement_count": 4,
+    "overdue_count": 5,
+    "pending_settlement_count": 5,
     "mean_brier": 0.3125,
     "hit_rate": 0.5,
     "sample_warning": "当前已结算样本量仅 2 条（统计显著性通常需 100+ 条），Brier 分数与校准曲线仅作过程复盘参考，切勿过度解读。",
@@ -4040,7 +4280,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": true,
-        "days_left": -4,
+        "days_left": -5,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4079,7 +4319,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": true,
-        "days_left": -3,
+        "days_left": -4,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4118,7 +4358,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": true,
-        "days_left": -2,
+        "days_left": -3,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4157,7 +4397,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": true,
-        "days_left": -1,
+        "days_left": -2,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4195,8 +4435,8 @@
         "outcome": null,
         "computed_brier": null,
         "hit_state": null,
-        "overdue": false,
-        "days_left": 0,
+        "overdue": true,
+        "days_left": -1,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4235,7 +4475,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "days_left": 2,
+        "days_left": 1,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4274,7 +4514,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "days_left": 6,
+        "days_left": 5,
         "origin_label": "历史归档",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4305,7 +4545,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "days_left": 8,
+        "days_left": 7,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4334,7 +4574,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "days_left": 14,
+        "days_left": 13,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4363,7 +4603,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "days_left": 21,
+        "days_left": 20,
         "origin_label": "历史归档",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4392,7 +4632,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "days_left": 30,
+        "days_left": 29,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4428,7 +4668,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "days_left": 30,
+        "days_left": 29,
         "origin_label": "实时追踪",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4464,7 +4704,7 @@
         "computed_brier": null,
         "hit_state": null,
         "overdue": false,
-        "days_left": 65,
+        "days_left": 64,
         "origin_label": "历史归档",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4493,7 +4733,7 @@
         "computed_brier": 0.4225,
         "hit_state": "miss",
         "overdue": false,
-        "days_left": -31,
+        "days_left": -32,
         "origin_label": "历史归档",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -4524,7 +4764,7 @@
         "computed_brier": 0.2025,
         "hit_state": "hit",
         "overdue": false,
-        "days_left": -29,
+        "days_left": -30,
         "origin_label": "历史归档",
         "duplicate_window": false,
         "duplicate_note": "",
@@ -8025,6 +8265,7 @@
   },
   "podcast": {
     "available": false,
+    "is_stale": true,
     "date": "",
     "title": "",
     "segments": [],
@@ -8032,11 +8273,39 @@
     "updated_at": ""
   },
   "deepread": {
-    "as_of": "2026-12-25 22:30",
+    "as_of": "2026-12-26 02:52",
     "has_data": true,
     "empty_reason": "",
     "dive_count": 4,
     "dives": [
+      {
+        "id": "DR-THK-geo-GEO-HQ-83351044",
+        "source_kind": "五环三视角",
+        "title": "关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读",
+        "date": "2026-12-26 01:30",
+        "verified": true,
+        "confidence_label": "中",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3941239.html",
+        "rings": [
+          "self",
+          "family",
+          "macau",
+          "gba_china"
+        ],
+        "ring_labels": [
+          "自身",
+          "家庭",
+          "澳门/社区",
+          "大湾区/国家"
+        ],
+        "layers": {
+          "what_happened": "横琴官网公开政策解读：关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读。（依据：区域：横琴/澳琴；发布日期：原页未标日期（不填今天））",
+          "why_it_matters": "横琴持续以保障性租赁住房及产业扶持降低琴澳融合门槛，核心矛盾在于「政策解读多 vs 配套细则与实际入驻率滞后」。 传导：租赁住房政策 → 居住成本预期下降 → 人才与中小商户评估跨境布局 → 长期分流部分澳门居住压力。",
+          "personal_impact": "澳琴政策慢变量（自身→家庭→澳门→大湾区）：跟踪落地细则而非解读稿 判断：把它当成「需要核查落地细则的长期期权」，现阶段先做信息跟踪与成本对比，不急于做居住搬迁决策。",
+          "counter_and_falsify": "过往类似扶持办法常在解读后数月才落地首批名单。 ｜ 证伪线：至 2027-01-25，以 hengqin.gov.cn 或 gov.mo 公开正式文件为准；无 >=1 项执行/申请通知记 0。",
+          "next_action": "将正式申报指南、租金定价与通勤耗时列入月度跟踪清单；先聚焦澳门双考。"
+        }
+      },
       {
         "id": "DR-THK-weather-WX-HKO-WARN-WCOLD",
         "source_kind": "五环三视角",
@@ -8061,64 +8330,32 @@
           "what_happened": "【HKO 官方警告】寒冷天氣警告 (WCOLD)。香港天文台发出：寒冷天氣警告，发布时间 2026-12-25T16:20:00+08:00。（依据：SMG 官方实况（2026-12-25T16:20:00+08:00）；強烈冬季季候風正影響廣東沿岸。同時，一道雲帶覆蓋廣東。 天氣轉冷，明日早晚市區最低氣溫約11度，新界部分地區及高地嚴寒。初時大致多雲，有一兩陣雨，日間漸轉天晴乾燥，最高氣溫約14度。吹清勁北風，離岸吹強風，高地達烈風程度。）",
           "why_it_matters": "冬季强季候风/冷锋南下是珠江口常见季节性事件，对电力负荷、健康医疗和线下消费存在短期传导。 传导：冷空气南下 → 体感降温与风力增强 → 呼吸/心血管就医增加、夜间外摆与散步时段缩短、用电需求上升。",
           "personal_impact": "澳门实况 12°C（自身→家庭→澳门→大湾区）：防风保暖与警告跟踪 判断：短期把「保暖护心率 + 保持每日散步节奏」设为优先，持续盯住 SMG/HKO 是否挂出正式警告。",
-          "counter_and_falsify": "实况虽低至 12°C，但白昼回温或风力偏弱时未必达到正式警告标准。 ｜ 证伪线：至 2026-12-27 23:59 前以 SMG 官方气象页面 及 SMG/HKO 官方气象页面 为准；最低气温 >11.0°C 且无生效警告则预测记 0。",
+          "counter_and_falsify": "实况虽低至 12°C，但白昼回温或风力偏弱时未必达到正式警告标准。 ｜ 证伪线：至 2026-12-28 23:59 前以 SMG 官方气象页面 及 SMG/HKO 官方气象页面 为准；最低气温 >11.0°C 且无生效警告则预测记 0。",
           "next_action": "今日散步（约 12°C）加防风外套并缩短顶风停留；提醒家人添衣；12/23 双考交表前一天复查天气。"
         }
       },
       {
-        "id": "DR-THK-geo-GEO-HQ-83351044",
+        "id": "DR-THK-intel-IN-20261224-7d96a98e",
         "source_kind": "五环三视角",
-        "title": "关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读",
-        "date": "2026-12-25 22:27",
+        "title": "赋能大湾区全域数据流通新格局！粤澳、深港跨境数据验证平台正式对接",
+        "date": "2026-12-24",
         "verified": true,
-        "confidence_label": "中",
-        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/zwgk/zcjd/content/post_3941239.html",
+        "confidence_label": "低",
+        "source_url": "http://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3969609.html",
         "rings": [
-          "self",
-          "family",
           "macau",
           "gba_china"
         ],
         "ring_labels": [
-          "自身",
-          "家庭",
           "澳门/社区",
           "大湾区/国家"
         ],
         "layers": {
-          "what_happened": "横琴官网公开政策解读：关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读。（依据：区域：横琴/澳琴；发布日期：原页未标日期（不填今天））",
-          "why_it_matters": "横琴持续以保障性租赁住房及产业扶持降低琴澳融合门槛，核心矛盾在于「政策解读多 vs 配套细则与实际入驻率滞后」。 传导：租赁住房政策 → 居住成本预期下降 → 人才与中小商户评估跨境布局 → 长期分流部分澳门居住压力。",
-          "personal_impact": "澳琴政策慢变量（自身→家庭→澳门→大湾区）：跟踪落地细则而非解读稿 判断：把它当成「需要核查落地细则的长期期权」，现阶段先做信息跟踪与成本对比，不急于做居住搬迁决策。",
-          "counter_and_falsify": "过往类似扶持办法常在解读后数月才落地首批名单。 ｜ 证伪线：至 2027-01-24，以 hengqin.gov.cn 或 gov.mo 公开正式文件为准；无 >=1 项执行/申请通知记 0。",
-          "next_action": "将正式申报指南、租金定价与通勤耗时列入月度跟踪清单；先聚焦澳门双考。"
-        }
-      },
-      {
-        "id": "DR-THK-weather-WX-HKO-WARN-WMSGNL",
-        "source_kind": "五环三视角",
-        "title": "【HKO 官方警告】強烈季候風信號 (WMSGNL)",
-        "date": "2026-12-25T10:00",
-        "verified": true,
-        "confidence_label": "中",
-        "source_url": "https://www.hko.gov.hk/",
-        "rings": [
-          "self",
-          "family",
-          "macau",
-          "gba_china"
-        ],
-        "ring_labels": [
-          "自身",
-          "家庭",
-          "澳门/社区",
-          "大湾区/国家"
-        ],
-        "layers": {
-          "what_happened": "【HKO 官方警告】強烈季候風信號 (WMSGNL)。香港天文台发出：強烈季候風信號，发布时间 2026-12-25T10:00:00+08:00。（依据：SMG 官方实况（2026-12-25T10:00:00+08:00）；強烈冬季季候風正影響廣東沿岸。正午時分，本港各區氣溫普遍較昨日低六至八度。此外，一道雲帶覆蓋該區。 大致多雲。氣溫逐步下降至晚上市區最低約14度，新界部分地區寒冷。吹和緩至清勁偏北風，離岸吹強風，稍後高地達烈風程度。）",
-          "why_it_matters": "冬季强季候风/冷锋南下是珠江口常见季节性事件，对电力负荷、健康医疗和线下消费存在短期传导。 传导：冷空气南下 → 体感降温与风力增强 → 呼吸/心血管就医增加、夜间外摆与散步时段缩短、用电需求上升。",
-          "personal_impact": "澳门实况 12°C（自身→家庭→澳门→大湾区）：防风保暖与警告跟踪 判断：短期把「保暖护心率 + 保持每日散步节奏」设为优先，持续盯住 SMG/HKO 是否挂出正式警告。",
-          "counter_and_falsify": "实况虽低至 12°C，但白昼回温或风力偏弱时未必达到正式警告标准。 ｜ 证伪线：至 2026-12-27 23:59 前以 SMG 官方气象页面 及 SMG/HKO 官方气象页面 为准；最低气温 >11.0°C 且无生效警告则预测记 0。",
-          "next_action": "今日散步（约 12°C）加防风外套并缩短顶风停留；提醒家人添衣；12/23 双考交表前一天复查天气。"
+          "what_happened": "12月23日，粤澳跨境数据验证平台与深港跨境数据验证平台正式对接，标志粤港澳大湾区建成覆盖“9+2”城市群的跨境数据双向实时验证体系。粤澳平台自2022年启动，已接入六家银行数十个分支机构、可触达超2万个银行网点，累计对接超20个场景机构、落地超10个业务场景。（依据：类型：intel；日期：2026-12-24）",
+          "why_it_matters": "该事件主要落在 澳门/社区, 大湾区/国家 层级，属 短期 变量。 传导：单点信号 → 多源验证 → 判断是否构成趋势拐点。",
+          "personal_impact": "涉及 澳门/社区 → 大湾区/国家（提示 · 短期） 判断：先归档并等待独立信源交叉验证，再决定是否投入精力或资金。",
+          "counter_and_falsify": "缺少第二家独立权威来源佐证。 ｜ 证伪线：若 7 天内无任何独立来源跟进或原链接失效则降级忽略。",
+          "next_action": "标记重点来源并观察 7 天后续更新。"
         }
       },
       {
@@ -8152,7 +8389,7 @@
         "title": "澳门与珠海横琴居住成本、租金、医疗便利与气候风险对比调研简报",
         "confidence": "低",
         "created_at": "2026-12-19 11:46",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true,
         "summary": "基于现有公开证据，澳门与横琴在居住成本、租金、医疗便利及气候风险方面的直接对比数据严重不足。现有资料仅提供澳门宏观人口面积、低温天气提示、横琴口岸宠物通关便利化及债券市场政策等零散信息，未涉及两地租金水平、房价、医疗资源可及性及气候灾害风险的系统性统计。因此，本简报无法给出两地居住成本与医疗便利的量化对比结论，置信度低。"
       },
@@ -8161,7 +8398,7 @@
         "title": "基于本库情报深挖：Project Alicization Tec 初步调研",
         "confidence": "低",
         "created_at": "2026-12-19 11:34",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true,
         "summary": "针对「基于本库情报深挖：Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech」按【技能 / 个人成长路径】模板完成本地+公开检索，共命中 1 条可追溯证据。当前证据较有限，请重点核查未知项。"
       },
@@ -8170,29 +8407,18 @@
         "title": "澳门与珠海横琴居住成本、气候风险与医疗便利对比调研简报",
         "confidence": "低",
         "created_at": "2026-12-19 11:33",
-        "age_days": 6,
+        "age_days": 7,
         "is_stale_low_conf": true,
         "summary": "基于现有证据，仅能确认澳门在2026年12月出现低温天气（最低约8℃）及澳门特区政府发布了相关保暖提示；澳门新城A区新增一处公共图书馆设施。关于澳门与珠海横琴的居住成本、住房价格、医疗资源、税制身份政策及社群文化适配等核心对比维度，现有证据均未提供任何可引用数据或来源，无法形成有效对比。整体置信度低。"
       }
     ],
     "today_tip": {
-      "text": "今日散步（约 12°C）加防风外套并缩短顶风停留；提醒家人添衣；12/23 双考交表前一天复查天气。",
-      "source_title": "【HKO 官方警告】寒冷天氣警告 (WCOLD)",
+      "text": "将正式申报指南、租金定价与通勤耗时列入月度跟踪清单；先聚焦澳门双考。",
+      "source_title": "关于《横琴粤澳深度合作区保障性租赁住房管理办法》的政策解读",
       "source_kind": "五环三视角",
       "verified": true
     },
     "verifiable_judgements": [
-      {
-        "id": "PRED-WX-20261223",
-        "domain": "天气",
-        "target": "SMG/HKO 官方警告信号",
-        "claim": "未来 48 小时（至 2026-12-25）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
-        "probability": 0.18,
-        "horizon": "2026-12-25",
-        "days_left": 0,
-        "criteria": "至 2026-12-25 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
-        "status_label": "待结算"
-      },
       {
         "id": "PRED-WX-20261225",
         "domain": "天气",
@@ -8200,7 +8426,7 @@
         "claim": "未来 48 小时（至 2026-12-27）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-27",
-        "days_left": 2,
+        "days_left": 1,
         "criteria": "至 2026-12-27 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "status_label": "待结算"
       },
@@ -8211,7 +8437,7 @@
         "claim": "到 2026-12-31，至少一家主流商用 TTS（ElevenLabs/OpenAI/Azure/Google Cloud）官方文档明确将粤语（Cantonese / yue）列为支持语言",
         "probability": 0.6,
         "horizon": "2026-12-31",
-        "days_left": 6,
+        "days_left": 5,
         "criteria": "",
         "status_label": "待结算"
       },
@@ -8222,7 +8448,7 @@
         "claim": "恒生指数（hkHSI）在2027年1月2日或之前至少一个交易日收盘价高于2026年12月18日收盘价22006.64点。",
         "probability": 0.55,
         "horizon": "2027-01-02",
-        "days_left": 8,
+        "days_left": 7,
         "criteria": "以2026年12月18日恒指收盘价22006.64点为基准，若2026年12月21日至2027年1月2日期间任一交易日恒指收盘价高于22006.64点，则判定为成立；若期间所有交易日收盘价均不高于22006.64点，则判定为不成立。",
         "status_label": "待结算"
       },
@@ -8233,8 +8459,19 @@
         "claim": "至 2027-01-08，usQQQ 收盘价相对今日基准价（680.84）的涨跌幅落在 [-6%, +6%] 区间内。",
         "probability": 0.58,
         "horizon": "2027-01-08",
-        "days_left": 14,
+        "days_left": 13,
         "criteria": "以 2027-01-08 腾讯行情/公开收盘价为准，计算 (收盘 - 680.84) / 680.84；落在 [-6%, +6%] 记 1，否则记 0。",
+        "status_label": "待结算"
+      },
+      {
+        "id": "PRED-20261219-05",
+        "domain": "一人公司",
+        "target": "",
+        "claim": "1 周轻 MVP（功夫动物盲盒 × 星座/MBTI × 澳门粤语嘴硬心软分享卡）在 5–10 位朋友内测 3 天内自然转发率 >= 30%",
+        "probability": 0.45,
+        "horizon": "2027-01-15",
+        "days_left": 20,
+        "criteria": "",
         "status_label": "待结算"
       }
     ],
@@ -8246,7 +8483,7 @@
         "claim": "未来 48 小时（至 2026-12-21）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.45,
         "horizon": "2026-12-21",
-        "days_left": -4,
+        "days_left": -5,
         "criteria": "至 2026-12-21 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "status_label": "待结算"
       },
@@ -8257,7 +8494,7 @@
         "claim": "未来 48 小时（至 2026-12-22）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-22",
-        "days_left": -3,
+        "days_left": -4,
         "criteria": "至 2026-12-22 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "status_label": "待结算"
       },
@@ -8268,7 +8505,7 @@
         "claim": "未来 48 小时（至 2026-12-23）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-23",
-        "days_left": -2,
+        "days_left": -3,
         "criteria": "至 2026-12-23 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "status_label": "待结算"
       },
@@ -8279,8 +8516,19 @@
         "claim": "未来 48 小时（至 2026-12-24）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-24",
-        "days_left": -1,
+        "days_left": -2,
         "criteria": "至 2026-12-24 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
+        "status_label": "待结算"
+      },
+      {
+        "id": "PRED-WX-20261223",
+        "domain": "天气",
+        "target": "SMG/HKO 官方警告信号",
+        "claim": "未来 48 小时（至 2026-12-25）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
+        "probability": 0.18,
+        "horizon": "2026-12-25",
+        "days_left": -1,
+        "criteria": "至 2026-12-25 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "status_label": "待结算"
       }
     ],
@@ -8324,7 +8572,7 @@
     "note": "以上深读由当前库内真实记录整理，事实与推断已分层标注；未核实或暂无音频的项目已如实说明。"
   },
   "transmissions": {
-    "as_of": "2026-12-25 22:30",
+    "as_of": "2026-12-26 02:52",
     "has_data": true,
     "empty_reason": "",
     "causality_disclaimer": "以下传导路径为结构推演，相关不等于因果；行情为延迟快照，不构成投资建议。",
@@ -8372,9 +8620,9 @@
             "claim": "恒生指数（hkHSI）在2027年1月2日或之前至少一个交易日收盘价高于2026年12月18日收盘价22006.64点。",
             "probability": 0.55,
             "horizon": "2027-01-02",
-            "days_left": 8,
+            "days_left": 7,
             "due_status": "open",
-            "due_label": "剩 8 天",
+            "due_label": "剩 7 天",
             "criteria": "以2026年12月18日恒指收盘价22006.64点为基准，若2026年12月21日至2027年1月2日期间任一交易日恒指收盘价高于22006.64点，则判定为成立；若期间所有交易日收盘价均不高于22006.64点，则判定为不成立。"
           },
           {
@@ -8383,9 +8631,9 @@
             "claim": "至 2027-01-08，usQQQ 收盘价相对今日基准价（680.84）的涨跌幅落在 [-6%, +6%] 区间内。",
             "probability": 0.58,
             "horizon": "2027-01-08",
-            "days_left": 14,
+            "days_left": 13,
             "due_status": "open",
-            "due_label": "剩 14 天",
+            "due_label": "剩 13 天",
             "criteria": "以 2027-01-08 腾讯行情/公开收盘价为准，计算 (收盘 - 680.84) / 680.84；落在 [-6%, +6%] 记 1，否则记 0。"
           }
         ],
@@ -8553,8 +8801,8 @@
         },
         "verification_node": {
           "date": "2027-01-02",
-          "days_left": 8,
-          "countdown_label": "剩 8 天",
+          "days_left": 7,
+          "countdown_label": "剩 7 天",
           "metrics": [
             "hkHSI / usQQQ 官方收盘价相对基准区间表现",
             "主流商用 TTS 官方文档粤语定价更新",
@@ -8612,9 +8860,9 @@
             "claim": "未来 30 天（至 2027-01-24）内，香港官方最新一期失业率（HK C&SD 210-06101）较当前基线波动不超过 ±0.4 个百分点，且澳门 DSAL / gov.mo 发布 >=1 项官方就业或培训通告。",
             "probability": 0.68,
             "horizon": "2027-01-24",
-            "days_left": 30,
+            "days_left": 29,
             "due_status": "open",
-            "due_label": "剩 30 天",
+            "due_label": "剩 29 天",
             "criteria": "至 2027-01-24，核对 HK C&SD 210-06101 最新期失业率变动绝对值 <=0.4 个百分点且 DSAL/gov.mo 就业或培训通告 >=1 项；均满足记 1，否则记 0。"
           },
           {
@@ -8623,9 +8871,9 @@
             "claim": "未来 30 天（至 2027-01-24）内，横琴粤澳深合区或澳门特区政府发布至少 1 项与保障性租赁住房、跨境产业扶持或就业相关的官方执行通知。",
             "probability": 0.62,
             "horizon": "2027-01-24",
-            "days_left": 30,
+            "days_left": 29,
             "due_status": "open",
-            "due_label": "剩 30 天",
+            "due_label": "剩 29 天",
             "criteria": "至 2027-01-24，以 hengqin.gov.cn 或 gov.mo 公开新闻为准，出现 >=1 项具体执行/申报通知记 1，否则记 0。"
           }
         ],
@@ -8796,8 +9044,8 @@
         },
         "verification_node": {
           "date": "2027-01-24",
-          "days_left": 30,
-          "countdown_label": "剩 30 天",
+          "days_left": 29,
+          "countdown_label": "剩 29 天",
           "metrics": [
             "hengqin.gov.cn / gov.mo 是否新增正式执行或申报通告",
             "HK C&SD 210-06101 最新期失业率变动",
@@ -8855,9 +9103,9 @@
             "claim": "未来 30 天（至 2027-01-24）内，香港官方最新一期失业率（HK C&SD 210-06101）较当前基线波动不超过 ±0.4 个百分点，且澳门 DSAL / gov.mo 发布 >=1 项官方就业或培训通告。",
             "probability": 0.68,
             "horizon": "2027-01-24",
-            "days_left": 30,
+            "days_left": 29,
             "due_status": "open",
-            "due_label": "剩 30 天",
+            "due_label": "剩 29 天",
             "criteria": "至 2027-01-24，核对 HK C&SD 210-06101 最新期失业率变动绝对值 <=0.4 个百分点且 DSAL/gov.mo 就业或培训通告 >=1 项；均满足记 1，否则记 0。"
           },
           {
@@ -8866,9 +9114,9 @@
             "claim": "未来 30 天（至 2027-01-24）内，横琴粤澳深合区或澳门特区政府发布至少 1 项与保障性租赁住房、跨境产业扶持或就业相关的官方执行通知。",
             "probability": 0.62,
             "horizon": "2027-01-24",
-            "days_left": 30,
+            "days_left": 29,
             "due_status": "open",
-            "due_label": "剩 30 天",
+            "due_label": "剩 29 天",
             "criteria": "至 2027-01-24，以 hengqin.gov.cn 或 gov.mo 公开新闻为准，出现 >=1 项具体执行/申报通知记 1，否则记 0。"
           },
           {
@@ -8877,9 +9125,9 @@
             "claim": "到 2027-02-28，澳门保安部队第 36 届保安学员招考专页会更新为第 36 届正式常识测试范围（替代目前沿用的第 35 届页面）",
             "probability": 0.7,
             "horizon": "2027-02-28",
-            "days_left": 65,
+            "days_left": 64,
             "due_status": "open",
-            "due_label": "剩 65 天",
+            "due_label": "剩 64 天",
             "criteria": ""
           }
         ],
@@ -9057,8 +9305,8 @@
         },
         "verification_node": {
           "date": "2027-01-24",
-          "days_left": 30,
-          "countdown_label": "剩 30 天",
+          "days_left": 29,
+          "countdown_label": "剩 29 天",
           "metrics": [
             "gov.mo / hengqin.gov.cn 官方正式公告",
             "主要官方统计（CPI/失业率）期别变动",
@@ -9084,8 +9332,8 @@
       "total": 15,
       "open_count": 13,
       "resolved_count": 2,
-      "overdue_count": 4,
-      "imminent_count": 2,
+      "overdue_count": 5,
+      "imminent_count": 1,
       "mean_brier": 0.3125,
       "hit_rate": 0.5,
       "sample_warning": "当前已结算样本量仅 2 条（统计显著性通常需 100+ 条），Brier 分数与校准曲线仅作过程复盘参考，切勿过度解读。",
@@ -9098,9 +9346,9 @@
         "claim": "未来 48 小时（至 2026-12-21）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.45,
         "horizon": "2026-12-21",
-        "days_left": -4,
+        "days_left": -5,
         "due_status": "overdue",
-        "due_label": "已逾期 4 天",
+        "due_label": "已逾期 5 天",
         "criteria": "至 2026-12-21 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "evidence": [
           "https://www.smg.gov.mo/",
@@ -9115,9 +9363,9 @@
         "claim": "未来 48 小时（至 2026-12-22）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-22",
-        "days_left": -3,
+        "days_left": -4,
         "due_status": "overdue",
-        "due_label": "已逾期 3 天",
+        "due_label": "已逾期 4 天",
         "criteria": "至 2026-12-22 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "evidence": [
           "https://www.smg.gov.mo/",
@@ -9132,9 +9380,9 @@
         "claim": "未来 48 小时（至 2026-12-23）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-23",
-        "days_left": -2,
+        "days_left": -3,
         "due_status": "overdue",
-        "due_label": "已逾期 2 天",
+        "due_label": "已逾期 3 天",
         "criteria": "至 2026-12-23 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "evidence": [
           "https://www.smg.gov.mo/",
@@ -9149,9 +9397,9 @@
         "claim": "未来 48 小时（至 2026-12-24）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-24",
-        "days_left": -1,
+        "days_left": -2,
         "due_status": "overdue",
-        "due_label": "已逾期 1 天",
+        "due_label": "已逾期 2 天",
         "criteria": "至 2026-12-24 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "evidence": [
           "https://www.smg.gov.mo/",
@@ -9166,9 +9414,9 @@
         "claim": "未来 48 小时（至 2026-12-25）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-25",
-        "days_left": 0,
-        "due_status": "due_today",
-        "due_label": "今日到期",
+        "days_left": -1,
+        "due_status": "overdue",
+        "due_label": "已逾期 1 天",
         "criteria": "至 2026-12-25 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "evidence": [
           "https://www.smg.gov.mo/",
@@ -9183,9 +9431,9 @@
         "claim": "未来 48 小时（至 2026-12-27）内，香港天文台 HKO 或澳门 SMG 发出官方寒冷/强季候风/暴雨任一生效警告。",
         "probability": 0.18,
         "horizon": "2026-12-27",
-        "days_left": 2,
+        "days_left": 1,
         "due_status": "imminent",
-        "due_label": "临近到期（剩 2 天）",
+        "due_label": "临近到期（剩 1 天）",
         "criteria": "至 2026-12-27 23:59 前以 SMG 警告 或 HKO 官方气象页面 官方记录为准；生效警告数 >=1 记为 1，否则记为 0。",
         "evidence": [
           "https://www.smg.gov.mo/",
@@ -9197,7 +9445,7 @@
     ]
   },
   "inferences": {
-    "as_of": "2026-12-25 22:30",
+    "as_of": "2026-12-26 02:52",
     "count": 4,
     "has_data": true,
     "empty_reason": "",
@@ -9291,7 +9539,7 @@
             "refuting": [
               "警告有时提前解除"
             ],
-            "diagnostic_indicator": "至 2026-12-27，官方机构是否维持或升级警告级别"
+            "diagnostic_indicator": "至 2026-12-28，官方机构是否维持或升级警告级别"
           },
           {
             "id": "H2",
@@ -9323,12 +9571,12 @@
           "source_independence": "多机构独立印证（2 独立簇）",
           "causal_mechanism": "官方生效警告直接约束出行安全与户外活动。",
           "confidence": "高（官方实时警告）",
-          "horizon": "至 2026-12-27",
-          "expiry": "2026-12-27",
+          "horizon": "至 2026-12-28",
+          "expiry": "2026-12-28",
           "revision_trigger": "官方解除警告或发布升级指引时立即更新。"
         },
         "verification_probes": [
-          "在 2026-12-27 前核对官方机构警告存档。"
+          "在 2026-12-28 前核对官方机构警告存档。"
         ],
         "point_forecast": {
           "status": "active",
@@ -9336,19 +9584,19 @@
           "value": 0,
           "unit": "项",
           "direction": "无新增（0 项）",
-          "horizon": "2026-12-27",
+          "horizon": "2026-12-28",
           "settlement_source": "官方一手页面（人工核对）",
           "basis": "规则层暂无可校准的精确数值来源；以 0 项新增事件作为单点预测，到期人工核对。",
           "range_allowed": false,
           "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
         },
         "has_linked_prediction": false,
-        "prediction_horizon": "2026-12-27",
+        "prediction_horizon": "2026-12-28",
         "driving_evidence_count": 4,
         "is_stale": false,
         "stale_label": "",
-        "last_checked_at": "2026-12-25 22:29",
-        "updated_at": "2026-12-25 22:29"
+        "last_checked_at": "2026-12-26 01:30",
+        "updated_at": "2026-12-26 01:30"
       },
       {
         "id": "INF-AI-VOICE-ECON",
@@ -9510,7 +9758,7 @@
             "refuting": [
               "若闭源商用 API 推出极低价高品质粤语专版，本地部署优势将收窄"
             ],
-            "diagnostic_indicator": "至 2027-01-08，主流商用 TTS 是否新增官方粤语定价/自然度基准或本地实测是否失守"
+            "diagnostic_indicator": "至 2027-01-09，主流商用 TTS 是否新增官方粤语定价/自然度基准或本地实测是否失守"
           },
           {
             "id": "H2",
@@ -9554,12 +9802,12 @@
           "source_independence": "多机构独立印证（3 独立簇）",
           "causal_mechanism": "算力与开源权重降本→推理成本下降→本地小工具试错门槛趋零（相关≠行情因果）。",
           "confidence": "中等（技术线索与行情口径不同步，缺真实付费成交样本）",
-          "horizon": "至 2027-01-08",
-          "expiry": "2027-01-08",
+          "horizon": "至 2027-01-09",
+          "expiry": "2027-01-09",
           "revision_trigger": "若主流商用 API 官方粤语价大幅下降或自有粤语基准实测失稳，则调整技术路线。"
         },
         "verification_probes": [
-          "在 2027-01-08 前检查主流商用 TTS 官方文档是否更新粤语支持与定价。",
+          "在 2027-01-09 前检查主流商用 TTS 官方文档是否更新粤语支持与定价。",
           "用自有 20 句粤语样本复测人耳读法与耗时异常点。"
         ],
         "point_forecast": {
@@ -9568,19 +9816,19 @@
           "value": 0,
           "unit": "元",
           "direction": "零新增（0 元）",
-          "horizon": "2027-01-08",
+          "horizon": "2027-01-09",
           "settlement_source": "个人订阅/账单记录（人工核对）",
           "basis": "维持本地 Ming 零订阅路线；主预测是单一数字 0 元，到期按实际账单核对。",
           "range_allowed": false,
           "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
         },
         "has_linked_prediction": false,
-        "prediction_horizon": "2027-01-08",
+        "prediction_horizon": "2027-01-09",
         "driving_evidence_count": 10,
         "is_stale": false,
         "stale_label": "",
-        "last_checked_at": "2026-12-25 22:29",
-        "updated_at": "2026-12-25 22:27"
+        "last_checked_at": "2026-12-26 01:30",
+        "updated_at": "2026-12-26 01:30"
       },
       {
         "id": "INF-GBA-POLICY-COST",
@@ -9742,7 +9990,7 @@
             "refuting": [
               "年末亦可能集中发布一批执行通知抢节点"
             ],
-            "diagnostic_indicator": "至 2027-01-24，hengqin.gov.cn 或 gov.mo 是否出现含名额/截止日/申报入口的正式通告"
+            "diagnostic_indicator": "至 2027-01-25，hengqin.gov.cn 或 gov.mo 是否出现含名额/截止日/申报入口的正式通告"
           },
           {
             "id": "H2",
@@ -9786,12 +10034,12 @@
           "source_independence": "多机构独立印证（3 独立簇）",
           "causal_mechanism": "政策解读→部门细则→申报配额→实际租金/补贴变化，缺中间环节则无法兑现。",
           "confidence": "中（官方信源较可靠，但细则落地节奏与软信号体感仍缺口）",
-          "horizon": "至 2027-01-24",
-          "expiry": "2027-01-24",
-          "revision_trigger": "若 2027-01-24 前官网发布带具体名额、金额与截止日的执行通告，则升级为可执行红利。"
+          "horizon": "至 2027-01-25",
+          "expiry": "2027-01-25",
+          "revision_trigger": "若 2027-01-25 前官网发布带具体名额、金额与截止日的执行通告，则升级为可执行红利。"
         },
         "verification_probes": [
-          "在 2027-01-24 前核查 hengqin.gov.cn 是否发布保租房/产业扶持的正式申请指南（含名额与截止日）。",
+          "在 2027-01-25 前核查 hengqin.gov.cn 是否发布保租房/产业扶持的正式申请指南（含名额与截止日）。",
           "核对 HK C&SD 最新月度失业率与物价，避免误用 World Bank 年度滞后数据。"
         ],
         "point_forecast": {
@@ -9800,19 +10048,19 @@
           "value": 0,
           "unit": "份",
           "direction": "未发布（0 份）",
-          "horizon": "2027-01-24",
+          "horizon": "2027-01-25",
           "settlement_source": "横琴粤澳深度合作区官网（hengqin.gov.cn）",
           "basis": "截至当前仅见政策解读、未见带名额与入口的申报细则；单点值=0 份，到期按官网计数人工结算。",
           "range_allowed": false,
           "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
         },
         "has_linked_prediction": false,
-        "prediction_horizon": "2027-01-24",
+        "prediction_horizon": "2027-01-25",
         "driving_evidence_count": 10,
         "is_stale": false,
         "stale_label": "",
-        "last_checked_at": "2026-12-25 22:29",
-        "updated_at": "2026-12-25 22:27"
+        "last_checked_at": "2026-12-26 01:30",
+        "updated_at": "2026-12-26 01:30"
       },
       {
         "id": "INF-MACAU-EXAM-WINDOW",
@@ -9989,18 +10237,18 @@
           "action_now": "递交前再次对照官方预约回执核对地址、办公时间与证件原件。"
         },
         "evidence_card": {
-          "claim": "在 2027-01-01 截止前，双考交表与报名安排大概率维持原定窗口，无延期迹象",
+          "claim": "在 2027-01-02 截止前，双考交表与报名安排大概率维持原定窗口，无延期迹象",
           "evidence": "汇总 9 条双考与政务线索（多机构独立印证（2 独立簇））；未见延期公告",
           "counter_evidence": "临近窗口期存在排队拥堵、补件要求或地址混淆风险。",
           "source_independence": "多机构独立印证（2 独立簇）",
           "causal_mechanism": "官方招考时程由法定公告锁定，非突发不可抗力极少临时更改；沉默信号支撑原计划执行。",
           "confidence": "中高（无反常延期信号，但涉及个人截止事项仍需人工核对一手原页）",
-          "horizon": "至 2027-01-01",
-          "expiry": "2027-01-01",
-          "revision_trigger": "若 2027-01-01 前官网出现延期、改地点或特别安排公告，立即切换为 H2 应急预案。"
+          "horizon": "至 2027-01-02",
+          "expiry": "2027-01-02",
+          "revision_trigger": "若 2027-01-02 前官网出现延期、改地点或特别安排公告，立即切换为 H2 应急预案。"
         },
         "verification_probes": [
-          "在 2027-01-01 前检查行政公职局与保安部队高等学校官网是否发布临时安排更新。",
+          "在 2027-01-02 前检查行政公职局与保安部队高等学校官网是否发布临时安排更新。",
           "逐项勾选预约回执上的证件、相片与缴费证明清单。"
         ],
         "point_forecast": {
@@ -10009,19 +10257,19 @@
           "value": 0,
           "unit": "条",
           "direction": "维持原定（0 条）",
-          "horizon": "2027-01-01",
+          "horizon": "2027-01-02",
           "settlement_source": "gov.mo / fsm.gov.mo 官方公告（人工核对）",
           "basis": "截至当前未检索到延期公告；单点值=0 条，到期按官网公告数量人工结算。",
           "range_allowed": false,
           "precision_note": "主预测必须是单一数字；区间/情景只作说明，不作为结算值。"
         },
         "has_linked_prediction": false,
-        "prediction_horizon": "2027-01-01",
+        "prediction_horizon": "2027-01-02",
         "driving_evidence_count": 8,
         "is_stale": false,
         "stale_label": "",
-        "last_checked_at": "2026-12-25 22:29",
-        "updated_at": "2026-12-25 22:27"
+        "last_checked_at": "2026-12-26 01:30",
+        "updated_at": "2026-12-26 01:30"
       }
     ]
   }
